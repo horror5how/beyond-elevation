@@ -33,11 +33,11 @@ Independent restaurants order the way they always have: a 10pm voicemail, a text
 
 ### 2. Online ordering and order guides (Cut+Dry, entrée.NET)
 
-The cheapest order to process is the one the chef types in themselves. Cut+Dry offers "24/7 digital ordering, intelligent search, and smarter product discovery" and says it will "Centralize customer data, notes, pricing, and ordering activity in one place" for sales reps. NECS sells entrée.NET, an online ordering add on whose catalog and inventory post from the entrée ERP. The test before you switch any of this on is simple: does the portal show the customer's own contract price and order guide, pulled live from the ERP? If it shows a list price, your credit desk will pay for it later.
+The cheapest order to process is the one the chef types in themselves. Cut+Dry offers "24/7 digital ordering, intelligent search, and smarter product discovery" and says it will "Centralize customer data, notes, pricing, and ordering activity in one place" for sales reps. NECS sells entrée.NET, an online ordering add on whose catalogue and inventory post from the entrée ERP. The test before you switch any of this on is simple: does the portal show the customer's own contract price and order guide, pulled live from the ERP? If it shows a list price, your credit desk will pay for it later.
 
 ### 3. The ERP as the spine: catch weight and customer pricing (NECS entrée)
 
-Everything joins to the ERP. NECS says entrée is "Trusted by 500+ distributors for nearly four decades," with features including "Catch weight & lot tracking," "Customer pricing & promotions," "Accounts receivable & payable," "Role-based dashboards" and "Enhanced APIs & Integrations." The 2 lines that matter most in food are catch weight and customer pricing. Order a case of beef at one weight and ship it at another, and it has to be invoiced at the weight on the scale, not the weight on the order. If anyone on your team rekeys scale weights into invoices, that gap costs you margin every day. Whatever ERP you run, ask the vendor 2 questions in writing: can an outside system write orders in, and does the ERP send an event when an order, a weight or a price changes?
+Everything joins to the ERP. NECS says entrée is "Trusted by 500+ distributors for nearly four decades." Its feature list includes "Catch weight & lot tracking," "Customer pricing & promotions," "Accounts receivable & payable," "Role-based dashboards" and "Enhanced APIs & Integrations." The 2 lines that matter most in food are catch weight and customer pricing. Order a case of beef at one weight and ship it at another, and it has to be invoiced at the weight on the scale, not the weight on the order. If anyone on your team rekeys scale weights into invoices, that gap costs you margin every day. Whatever ERP you run, ask the vendor 2 questions in writing: can an outside system write orders in, and does the ERP send an event when an order, a weight or a price changes?
 
 ### 4. Lot tracking and the FDA traceability rule
 
@@ -45,7 +45,7 @@ The FDA's Food Traceability Rule, under the Food Safety Modernization Act, requi
 
 ### 5. Routes, manifests and proof of delivery (Descartes)
 
-Descartes sells routing software it describes as something that "lowers costs, enhances delivery precision, and saves time." It also sells mobile apps for "Proof of Delivery, tracking and driver workflows," and live ETAs that "Lower inbound calls." Its food service page says the software can "Handle fluctuating orders and tight windows with precise, real-time routing." The connection that pays is the one between the driver's app and the ERP. A short, a refusal or a damaged case recorded at the dock should become a credit memo without a phone call, a paper note and a clerk. If credits still start with a driver's handwriting, this gap is open.
+Descartes sells routing software it describes as something that "lowers costs, enhances delivery precision, and saves time." It also sells mobile apps for "Proof of Delivery, tracking and driver workflows," plus live ETAs that "Lower inbound calls," and its food service page says the software can "Handle fluctuating orders and tight windows with precise, real-time routing." The connection that pays is the one between the driver's app and the ERP. A short, a refusal or a damaged case recorded at the dock should become a credit memo without a phone call, a paper note and a clerk. If credits still start with a driver's handwriting, this gap is open.
 
 ### 6. Invoices, credits and collections (Cut+Dry Pay)
 

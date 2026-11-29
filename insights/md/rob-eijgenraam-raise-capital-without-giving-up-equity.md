@@ -61,7 +61,7 @@ The second lesson is that the token must have a real use for the people who buy 
 
 Rob has also learned that investors don't arrive automatically, even when the company is strong. That's why his team first tests the interest of verified crypto investors before a company pays for a full campaign.
 
-The final lesson is that the work doesn't end when the sale closes, because people keep buying and selling the token afterwards. As a result, TokenMinds keeps supporting its clients after the sale, with ongoing marketing and trading support.
+The final lesson is that the work doesn't end when the sale closes, because people keep buying and selling the token afterwards. That's why TokenMinds keeps supporting its clients after the sale, with ongoing marketing and trading support.
 
 For founders who want to raise capital and keep their equity, these four lessons are a practical place to start. A company can check each of them before it spends any money, and this is also where Rob and his team begin with every new client.
 

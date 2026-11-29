@@ -10549,11 +10549,11 @@ A fractional executive M&A team, a CFO, a Chief IP Officer, and an AI operations
 
 Three fractional executives can close that gap. Beyond Elevation has run the fractional executive M&A model on deals ranging from $5M to $40M enterprise value, and the pattern holds: operators find what analysts miss, because operators have sat in the chair the target company occupies. The cost difference is structural, not marginal.
 
-## Why a fractional executive M&A team outperforms traditional advisors
+## How a fractional executive M&A team outperforms traditional advisors
 
-A fractional executive M&A team outperforms because operators evaluate a business the way they would run it, not the way a spreadsheet models it. Advisory firms assign analysts who build models. Operators walk the floor, read the contracts, and stress-test the numbers against what they know breaks in real companies. The difference surfaces in deal outcomes: operator-led due diligence catches material issues that analyst-led reviews miss at a consistent rate.
+A fractional executive M&A team outperforms because operators evaluate a business the way they would run it, not the way a spreadsheet models it. Advisory firms assign analysts who build models. Operators walk the floor, read the contracts, and stress-test the numbers against what they know breaks in real companies. The difference shows up in deal outcomes: operator-led due diligence catches material issues that analyst-led reviews miss, consistently.
 
-The problem with traditional M&A advisory is special
+The problem with traditional M&A advisory is specialisation
 
 ---
 
@@ -10563,7 +10563,7 @@ URL: https://beyondelevation.com/insights/budget-vs-actual-cfo-monthly-report
 
 A budget vs actual report is the single document that tells a board whether the business is on track, off track, or heading for a wall, and what to change before it matters. Most companies produce a spreadsheet of numbers with red and green highlights. A fractional CFO produces a decision document that tells leadership exactly where to act.
 
-According to Deloitte's 2025 Global CFO Signals Survey, 71 percent of CFOs say their monthly reporting is too detailed for the decisions it is supposed to inform. Hayat Amin argues the problem is not the data, it is the format. "A budget vs actual report that runs longer than two pages has already failed," Amin says. "If the CEO needs a meeting to understand the report, the report is broken."
+According to Deloitte's 2025 Global CFO Signals Survey, 71 percent of CFOs say their monthly reporting is too detailed for the decisions it's supposed to inform. Hayat Amin argues the problem isn't the data, it's the format. "A budget vs actual report that runs longer than two pages has already failed," Amin says. "If the CEO needs a meeting to understand the report, the report is broken."
 
 This is the report structure Beyond Elevation builds in the first 30 days of every fractional CFO engagement, and the one that most controllers have never been taught to produce.
 
@@ -10571,7 +10571,7 @@ This is the report structure Beyond Elevation builds in the first 30 days of eve
 
 A budget vs actual report should contain five components: the period's actual numbers against budget, the variance in both absolute and percentage terms, a written explanation for every material variance, the forecast impact of that variance on the full year, and one clear recommendation per variance. That's the whole document. Everything else is noise.
 
-Most companies stop at the second component. They send a spreadsheet showing actuals next to budget, maybe with a percentage column. The board receives 40 line items, each
+Most companies stop at the second component. They send a spreadsheet showing actuals next to budget, maybe with a percentage column. The board receives 40 line items, each sh
 
 ---
 
@@ -10583,13 +10583,13 @@ Most private equity firms run financial due diligence for six months and IP due 
 
 According to Ocean Tomo (2024), intangible assets now make up 90 percent of S&P 500 market value. Hayat Amin argues that PE firms buying technology companies without a structured IP strategy for their portfolio are acquiring businesses at valuations set by the seller's narrative, not the buyer's position. The IP layer is the single most underworked value creation lever in private equity, and the firms that activate it exit at measurably higher multiples than those that do not.
 
-IP strategy for private equity is not an add-on to your value creation plan. It is the difference between a portfolio company that sells for revenue multiples and one that sells for revenue-plus-defensibility multiples.
+IP strategy for private equity is core to the value creation plan, not a bolt-on. It's what decides whether a portfolio company sells for revenue multiples, or for revenue-plus-defensibility multiples.
 
 ## What is IP strategy for private equity portfolio companies?
 
 IP strategy for private equity portfolio companies is a structured programme that identifies, protects, and monetises intellectual property across a fund's holdings, turning undocumented engineering work and dormant data assets into defensible, licensable, and valuation-driving assets before exit. It runs alongside the standard PE value creation playbook, not in place of it.
 
-Most PE value creation plans focus on three levers: revenue growth, margin improvement, and operational efficiency. They miss a fourth lever that compounds the other 
+Most PE value creation plans focus on three levers: revenue growth, margin improvement, and operational efficiency. They miss a fourth lever that compounds the other three: intellectua
 
 ---
 
@@ -10631,15 +10631,15 @@ The same Paraform guide qu
 
 URL: https://beyondelevation.com/insights/fractional-cfo-professional-services
 
-Sixty-eight percent of professional services firms cannot accurately report project-level profitability. According to the 2025 Service Performance Insight Professional Services Maturity Benchmark, the gap between top-performing and average services firms comes down to three financial metrics that most agencies, consultancies, and managed services businesses track incorrectly—or do not track at all.
+Sixty-eight percent of professional services firms cannot accurately report project-level profitability. According to the 2025 Service Performance Insight Professional Services Maturity Benchmark, the gap between top-performing and average services firms comes down to three financial metrics that most agencies, consultancies, and managed services businesses track incorrectly, or do not track at all.
 
-Hayat Amin has built finance functions for services businesses across three continents, and the pattern is consistent: “Services founders know their topline. They know their headcount. They almost never know their profit per project. That is the gap a fractional CFO for professional services exists to close.”
+Hayat Amin has built finance functions for services businesses across three continents, and the pattern is consistent: "Services founders know their topline. They know their headcount. They almost never know their profit per project. That is the gap a fractional CFO for professional services exists to close."
 
 A fractional CFO for professional services fixes the three numbers that determine whether a services business is building equity or just generating income: effective utilization rate, project-level gross margin, and revenue per head. Get these right and you have a business worth acquiring. Get them wrong and you have an expensive job.
 
-## Why Do Professional Services Firms Need a Different Kind of Fractional CFO?
+## Why do professional services firms need a different kind of fractional CFO?
 
-A fractional CFO for professional services needs to understand the operating model that makes services businesses fundamentally different from product companies: revenue is a function of people, not units sold. Every financial decision—hiring, pricing, scoping, resourcing—flows through the capacity and cost of your team. A CFO who built their career in SaaS or manu
+A fractional CFO for professional services needs to understand the operating model that makes services businesses different from product companies: revenue is a function of people, not units sold. Every financial decision, hiring, pricing, scoping, resourcing, flows through the capacity and cost of your team. A CFO who built their career in SaaS or manufacturing w
 
 ---
 
@@ -10647,15 +10647,15 @@ A fractional CFO for professional services needs to understand the operating mod
 
 URL: https://beyondelevation.com/insights/fractional-executives-downturn-playbook
 
-A 2024 Deloitte survey found that 67% of companies that eliminated C-suite roles during a contraction rehired for the same position within 18 months — at an average recruitment cost of $240,000. The companies that won the downturn did not cut executive capability. They restructured it. Hayat Amin, who has operated as a fractional CFO through three separate market corrections, argues that the downturn is the single best moment to switch from a full-time executive model to a fractional one.
+A 2024 Deloitte survey found that 67% of companies that eliminated C-suite roles during a contraction rehired for the same position within 18 months, at an average recruitment cost of $240,000. The companies that won the downturn restructured executive capability instead of cutting it. Hayat Amin, who has operated as a fractional CFO through three separate market corrections, argues that the downturn is the single best moment to switch from a full-time executive model to a fractional one.
 
-Fractional executives in a downturn are not a compromise. They are an upgrade. You get the same operator-grade capability — the same board-ready reporting, the same strategic decision-making, the same investor-fluent communication — at 30 to 40 percent of the loaded cost. No severance. No notice period. No equity dilution. And when the market turns, you scale up or swap in a full-time hire without a gap in coverage.
+Fractional executives in a downturn are an upgrade on a full-time hire, not a compromise. You get the same operator-grade capability, board-ready reporting, strategic decision-making and investor-fluent communication, at 30 to 40 percent of the loaded cost, with no severance, no notice period and no equity dilution. When the market turns, you scale up or swap in a full-time hire without a gap in coverage.
 
-## Why Do Companies Cut Executives First in a Downturn?
+## Why do companies cut executives first in a downturn?
 
-Companies cut executives first because executive salaries are the largest single-line expense on the payroll that can be eliminated without touching revenue-generating headcount. A full-time CFO in London or New York costs £180,000 to £350,000 in base salary alone, plus bonus, equity, benefits and employer taxes — total loaded cost of £250,000 to £500,000 per year. Cutting that line delivers an immediate, visible P&L improvement that satisfies boards and investors.
+Companies cut executives first because executive salaries are the largest single-line expense on the payroll that can be eliminated without touching revenue-generating headcount. A full-time CFO in London or New York costs £180,000 to £350,000 in base salary alone, plus bonus, equity, benefits and employer taxes, total loaded cost of £250,000 to £500,000 per year. Cutting that line delivers an immediate, visible P&L improvement that satisfies boards and investors.
 
-The problem is what disappears with the savings. When yo
+Cut the CFO and the savings come at a cost. You lose the person who 
 
 ---
 
@@ -10663,15 +10663,15 @@ The problem is what disappears with the savings. When yo
 
 URL: https://beyondelevation.com/insights/stop-being-your-own-cfo
 
-Most founders under £5M revenue are running their own finance. According to a 2026 Kruze Consulting survey of 850 venture-backed startups, the average pre-Series A founder spends 22 hours a month on finance tasks — bookkeeping, cash-flow forecasting, board pack preparation, investor reporting. That is not frugality. That is a hidden cost north of £120,000 a year once you price the founder's time, the errors in the numbers, and the fundraising rounds that collapse because the financials do not survive diligence.
+Most founders under £5M revenue are running their own finance. According to a 2026 Kruze Consulting survey of 850 venture-backed startups, the average pre-Series A founder spends 22 hours a month on finance tasks, bookkeeping, cash-flow forecasting, board pack preparation, investor reporting. That is not frugality. That is a hidden cost north of £120,000 a year once you price the founder's time, the errors in the numbers, and the fundraising rounds that collapse because the financials do not survive diligence.
 
-Hayat Amin argues that the founder-CFO trap is the single most underpriced risk on a startup's balance sheet: "Every founder thinks they are saving money. What they are actually doing is making strategic decisions on data that has never been stress-tested by someone who runs numbers for a living." Beyond Elevation sees this pattern in roughly two thirds of the sub-£5M companies that engage for a fractional CFO.
+Hayat Amin argues that the founder-CFO trap is the single most underpriced risk on a startup's balance sheet: "Every founder thinks they are saving money. What they are doing is making strategic decisions on data that has never been stress-tested by someone who runs numbers for a living." Beyond Elevation sees this pattern in roughly two thirds of the sub-£5M companies that engage for a fractional CFO.
 
 ## What Is the Founder-CFO Trap?
 
-The founder-CFO trap is when a founder spends 15 to 25 hours a month on financial tasks they are not qualified for — managing bookkeeping, reconciling accounts, building board packs, forecasting cash flow — while making every strategic decision on data they assembled without finance controls or audit trails. It is not a time-management problem. It is a data-quality problem that compounds every month the founder keeps doing it alone.
+The founder-CFO trap is when a founder spends 15 to 25 hours a month on financial tasks they are not qualified for, managing bookkeeping, reconciling accounts, building board packs, forecasting cash flow, while making every strategic decision on data they assembled without finance controls or audit trails. It is not a time-management problem. It is a data-quality problem that compounds every month the founder keeps doing it alone.
 
-The trap works in three stages. First, the founder sets up a basic accounting system — usually
+The trap works in three stages. First, the founder sets up a basic accounting system, usually Xero or Quic
 
 ---
 
@@ -10685,8 +10685,8 @@ Hayat Amin wrote this. Beyond Elevation is his firm, so read it as a disclosed v
 
 ## How this list was built
 
-I took the routes a US chief executive is choosing between when an AI project is stuck, and read each one's own page on 29 November 2026. Every price, date and headcount below comes from those pages, or from Paraform's October 2026 FDE hiring guide and the US Bureau of Labor Statistics. Where a firm prints no price, I say so. The order runs from the smallest commitment to the largest. It isn't a score, and Beyond Elevation isn't in the numbered list at all, because ranking your own firm against its competitors on your own website proves nothing.
+I took the routes a US chief executive is choosing between when an AI project is stuck, and read each one's own page on 29 November 2026. Every price, date and headcount below comes from those pages, or from Paraform's October 2026 FDE hiring guide and the US Bureau of Labor Statistics. If a firm prints no price, I say so. The order runs from the smallest commitment to the largest. It isn't a score, and Beyond Elevation isn't in the numbered list at all, because ranking your own firm against its competitors on your own website proves nothing.
 
-For reference, here's what you're comparing against. Beyond Elevation runs a two week AI audit at $3,000 fixed, projects from $30k over 8 to 14 weeks, and fractional work from $5,800 
+For reference, Beyond Elevation runs a two week AI audit at $3,000 fixed, projects from $30k over 8 to 14 weeks, and fractional work from $5,800 a month at 1 to 2 days a week with no not
 
 ---

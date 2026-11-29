@@ -15,9 +15,9 @@ Hayat Amin wrote this. Beyond Elevation is his firm, so read it as a disclosed v
 
 ## How this list was built
 
-I took the routes a US chief executive is choosing between when an AI project is stuck, and read each one's own page on 29 November 2026. Every price, date and headcount below comes from those pages, or from Paraform's October 2026 FDE hiring guide and the US Bureau of Labor Statistics. Where a firm prints no price, I say so. The order runs from the smallest commitment to the largest. It isn't a score, and Beyond Elevation isn't in the numbered list at all, because ranking your own firm against its competitors on your own website proves nothing.
+I took the routes a US chief executive is choosing between when an AI project is stuck, and read each one's own page on 29 November 2026. Every price, date and headcount below comes from those pages, or from Paraform's October 2026 FDE hiring guide and the US Bureau of Labor Statistics. If a firm prints no price, I say so. The order runs from the smallest commitment to the largest. It isn't a score, and Beyond Elevation isn't in the numbered list at all, because ranking your own firm against its competitors on your own website proves nothing.
 
-For reference, here's what you're comparing against. Beyond Elevation runs a two week AI audit at $3,000 fixed, projects from $30k over 8 to 14 weeks, and fractional work from $5,800 a month at 1 to 2 days a week with no notice period. The client keeps the code, agents, accounts and docs.
+For reference, Beyond Elevation runs a two week AI audit at $3,000 fixed, projects from $30k over 8 to 14 weeks, and fractional work from $5,800 a month at 1 to 2 days a week with no notice period. The client keeps the code, agents, accounts and docs.
 
 ## 8 Beyond Elevation alternatives, compared
 
@@ -69,11 +69,11 @@ Forward deployed engineer is Palantir's term, and Palantir is the single biggest
 
 Best for: a large organisation ready to run its operations on Palantir's platform. Wrong for: a company that wants AI built into the tools it already owns, and wants to own what gets built.
 
-## Where Beyond Elevation is the wrong choice
+## When Beyond Elevation is the wrong choice
 
 If you run on Salesforce, a Salesforce partner will know Agentforce better than we do. If you've already chosen one model maker and have the budget for its services arm, go direct. If you need 5 engineers for a year, hire them or use Toptal. And if the job is a single Zapier step, do it this afternoon. We fit a narrower case: a company where the systems don't talk to each other, the pilot stalled, and the CEO wants one senior person to decide what to build first, build it inside the existing stack and hand it over.
 
-## What to do this week, before you call anyone
+## Do this before you call anyone
 
 - Write the problem in one sentence with a number in it, such as "3 people retype 400 orders a week from email into the ERP".
 
