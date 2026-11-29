@@ -633,5 +633,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Stop Being Your Own CFO: The Hidden Cost of Founder-Led Finance](https://beyondelevation.com/insights/stop-being-your-own-cfo) — /insights/md/stop-being-your-own-cfo.md
 - [Beyond Elevation alternatives: 8 other ways to get AI operations built, and who each one suits](https://beyondelevation.com/insights/beyond-elevation-alternatives) — /insights/md/beyond-elevation-alternatives.md
 - [In-House IP Team vs Fractional Chief IP Officer: The Real Numbers Most Companies Never Compare](https://beyondelevation.com/insights/in-house-ip-team-vs-fractional-cipo-cost) — /insights/md/in-house-ip-team-vs-fractional-cipo-cost.md
+- [Where to Find a Fractional Executive in 2027: The 6 Channels Ranked by Hit Rate](https://beyondelevation.com/insights/where-to-find-fractional-executives) — /insights/md/where-to-find-fractional-executives.md
 
 > Full blog content available at /llms-full.txt
