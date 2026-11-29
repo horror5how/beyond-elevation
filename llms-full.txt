@@ -10722,3 +10722,19 @@ The six channels for finding a fractional executive, ranked by placement success
 **Channel 1: Operator-placement firms.** These firms place only fractional executives who have operated before: e
 
 ---
+
+## Fractional CFO for Marketplace and Platform Businesses: The GMV Illusion That Misleads Boards and Kills Rounds
+
+URL: https://beyondelevation.com/insights/fractional-cfo-marketplace-platform-businesses
+
+A fractional CFO for marketplace and platform businesses is a part-time finance executive who specialises in the reporting, unit economics and cash flow mechanics that two-sided platforms require. Most marketplace founders need one earlier than product companies because the gap between GMV on their dashboard and revenue in their bank account is where rounds die.
+
+According to CB Insights’ 2025 startup post-mortem data, 38% of startups that shut down cite running out of cash as a primary cause. In marketplace businesses, that rate compounds because the numbers on the dashboard look healthy right up to the moment they are not. Hayat Amin argues that marketplace founders face a unique finance problem: they report volume when investors want margin, and they confuse transaction throughput with business health. Beyond Elevation sees this pattern in every marketplace engagement — the founder raises on GMV, the board reports on GMV, and the Series B investor asks for net revenue by cohort and nobody in the room can produce it.
+
+## Why Do Marketplace Businesses Need a Different Kind of Fractional CFO?
+
+Marketplace businesses need a fractional CFO who understands two-sided economics, payment flow timing and the difference between platform revenue and pass-through volume. A standard SaaS CFO will misreport your numbers on day one because the revenue recognition rules for platforms are fundamentally different from subscription models.
+
+The core problem is structural. In a SaaS business, 
+
+---
