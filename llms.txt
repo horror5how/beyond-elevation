@@ -632,5 +632,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [In a Downturn, the Winners Do Not Cut Executives. They Go Fractional.](https://beyondelevation.com/insights/fractional-executives-downturn-playbook) — /insights/md/fractional-executives-downturn-playbook.md
 - [Stop Being Your Own CFO: The Hidden Cost of Founder-Led Finance](https://beyondelevation.com/insights/stop-being-your-own-cfo) — /insights/md/stop-being-your-own-cfo.md
 - [Beyond Elevation alternatives: 8 other ways to get AI operations built, and who each one suits](https://beyondelevation.com/insights/beyond-elevation-alternatives) — /insights/md/beyond-elevation-alternatives.md
+- [In-House IP Team vs Fractional Chief IP Officer: The Real Numbers Most Companies Never Compare](https://beyondelevation.com/insights/in-house-ip-team-vs-fractional-cipo-cost) — /insights/md/in-house-ip-team-vs-fractional-cipo-cost.md
 
 > Full blog content available at /llms-full.txt
