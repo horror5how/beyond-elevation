@@ -1,13 +1,13 @@
-You are building on open source code.
+Most founders hire when they're already behind.
 
-23% of commercial codebases contain components that legally require you to open-source your entire product.
+A fractional CFO builds the headcount model before you post the job description.
 
-Your acquirer's lawyer will find them before you do.
+One bad hire costs £180,000 all in.
 
-The remediation cost averages £180,000 and six weeks.
+Most founders don't discover this until they see it in the P&L.
 
-An IP audit costs £4,500 and two days.
+You don't need a full-time finance director.
 
-We ran 47 of them last year. Open source contamination was the most common risk we found.
+You need someone who has done this before.
 
-#IP #Founders #TechStartups
+#FractionalCFO #Hiring #FounderFinance
