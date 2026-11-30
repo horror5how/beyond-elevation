@@ -1,17 +1,22 @@
-Your company spent £180,000 on software engineering last year.
+Most companies have been running AI for 12 months.
 
-You claimed £0 of it back.
+83% cannot tell you if it is working.
 
-RDEC pays you 20% of qualifying R&D spend as a cash credit against your corporation tax bill.
+They measure inputs.
+Subscriptions bought. Prompts run. Tools deployed.
 
-£180,000 in eligible costs = £36,000 back.
+They do not measure outputs.
+Decisions accelerated. Errors caught. Hours reclaimed.
 
-Most founders skip it because they think R&D means lab coats.
+The 3 KPIs that actually work:
 
-It doesn't. Iterating on your product qualifies.
+Time-to-decision: hours cut from each decision cycle by AI.
 
-The window is 2 years from your accounting year-end.
+Error escape rate: mistakes AI caught before humans did.
 
-December 2024 year-end? The deadline is this month.
+Revenue per FTE: is each person generating more than 6 months ago?
 
-#FractionalCFO #RDTaxCredits #UKFounders
+No baseline numbers means no answers.
+That is an operations design problem, not an AI problem.
+
+#AIOperations #FractionalCFO #AIStrategy
