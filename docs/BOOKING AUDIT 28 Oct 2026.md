@@ -74,3 +74,9 @@ Live at the start: `/api/slots?s=call` 587 slots in Asia/Dubai (first 24 Nov 10:
 Note for Hayat (not a code fault): Mail HQ moved its home zone to Cape Town on 19 Nov, but both links have no zone of their own, so the engine uses his Google Calendar's zone, which is still Asia/Dubai. The page therefore offers 09:00-23:00 Dubai, which is 07:00-21:00 in Cape Town. Changing the calendar's zone in Google, or setting a zone on the link in Mail HQ, moves it; this pass changes no settings.
 
 Still open: `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:221`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`: on a cold instance with Mail HQ unreachable the submit checks against built-in 09:00-18:00 and can refuse an evening slot as taken); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set).
+
+## cto-weekly, 30 Nov 2026
+
+Live at the start: `/api/slots?s=call` 576 slots in Asia/Dubai (first 30 Nov 07:30 UTC, last 30 Dec 18:30 UTC = 22:30 Dubai, matching the link's 09:00-23:00 hours), `/call` 200 with `book.js?v=8`, deploys green. No change to `lib/`, `api/`, `assets/book.js` or `call/` since 24 Nov, so no code change this week.
+
+Still open (unchanged): `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:221`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); the zone note from 24 Nov (links follow the Google Calendar zone, still Asia/Dubai, while Mail HQ's home zone is Cape Town).
