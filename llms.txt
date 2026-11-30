@@ -635,5 +635,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [In-House IP Team vs Fractional Chief IP Officer: The Real Numbers Most Companies Never Compare](https://beyondelevation.com/insights/in-house-ip-team-vs-fractional-cipo-cost) — /insights/md/in-house-ip-team-vs-fractional-cipo-cost.md
 - [Where to Find a Fractional Executive in 2027: The 6 Channels Ranked by Hit Rate](https://beyondelevation.com/insights/where-to-find-fractional-executives) — /insights/md/where-to-find-fractional-executives.md
 - [Fractional CFO for Marketplace and Platform Businesses: The GMV Illusion That Misleads Boards and Kills Rounds](https://beyondelevation.com/insights/fractional-cfo-marketplace-platform-businesses) — /insights/md/fractional-cfo-marketplace-platform-businesses.md
+- [Chief AI officer vs CTO: who should own AI in your company?](https://beyondelevation.com/insights/chief-ai-officer-vs-cto) — /insights/md/chief-ai-officer-vs-cto.md
 
 > Full blog content available at /llms-full.txt

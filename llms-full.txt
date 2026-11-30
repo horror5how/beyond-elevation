@@ -10738,3 +10738,21 @@ Marketplace businesses need a fractional CFO who understands two-sided economics
 The core problem is structural. In a SaaS business, 
 
 ---
+
+## Chief AI officer vs CTO: who should own AI in your company?
+
+URL: https://beyondelevation.com/insights/chief-ai-officer-vs-cto
+
+A chief AI officer owns what AI should do for the business and whether it's paying back. A CTO owns the technology the business runs on. Most small and mid sized companies don't need both seats: they need the CTO or the COO to own AI with a named budget, and one person who can build it into the systems you already run.
+
+Hayat Amin wrote this. He spent twenty years in technology as a CFO, sold three companies and now works as a forward deployed engineer, so he's sat in the board meetings where this question gets asked and in the code where the answer gets built.
+
+## The chief AI officer's job, and the CTO's
+
+The cleanest definition I've found is the US government's. In April 2025 the White House told federal agencies their chief AI officers are there to promote AI adoption for lower risk uses, manage the risk on higher impact ones, and advise on AI investments and spending, acting as change agents rather than running layers of bureaucracy. That's a business seat. It sits across sales, finance, operations and legal, and it answers for a return.
+
+A CTO's seat is the platform: architecture, security, uptime, the engineering team and the roadmap for your own product. The Bureau of Labor Statistics files CTOs with computer and information systems managers, a group with a median pay of $175,140 in May 2025. That's the person who keeps the lights on. Asking them to also find the 9 places AI saves money in finance and operations is asking for a second job.
+
+## Chief AI officers are no
+
+---
