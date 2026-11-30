@@ -10774,3 +10774,19 @@ This is not SaaS finance with a GPU line item bolted on. The entire cost structu
 AI company finance differs from SaaS finance in three structural ways: cost of revenue is dominated by compute rather than headcount, gross margins swing with model efficiency rather than staying flat at 75 to 85 percent, and revenue recognition gets complicated by usage-based pricing that does not
 
 ---
+
+## Defensive vs Offensive IP Strategy: 90% of Patent Holders Leave Revenue on the Table
+
+URL: https://beyondelevation.com/insights/defensive-vs-offensive-ip-strategy
+
+Nine out of ten patent-holding companies use their intellectual property for one thing: keeping competitors out. They file, they maintain, they pay prosecution fees — and their patents sit in a drawer generating zero revenue. Hayat Amin argues this is the single most expensive default in corporate IP: a portfolio built purely for defence is a cost centre disguised as a strategy.
+
+According to the 2025 Ocean Tomo Intangible Asset Market Value Study, intangible assets represent 90% of S&P 500 market value. Yet the majority of companies treat their largest asset class as a legal shield rather than a revenue engine. The difference between defensive and offensive IP strategy is not academic — it is the difference between a patent portfolio that costs you money and one that makes it.
+
+## What Is Defensive IP Strategy?
+
+Defensive IP strategy uses patents, trade secrets, and copyrights to prevent competitors from copying your innovations. It creates legal barriers around your core technology, deters infringement, and strengthens your negotiating position when a larger player tries to enter your market. Defence is the baseline — without it, everything else falls apart.
+
+The mechanics are straightforward. You identify your core innovations, file patents to protect them, and use those patents to block competitors from practising the same technology. If someone infringes, you have standing to enforce. If a larger company considers entering your space, your portfolio makes the legal cost 
+
+---
