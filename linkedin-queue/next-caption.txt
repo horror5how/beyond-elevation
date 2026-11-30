@@ -1,22 +1,13 @@
-Most companies have been running AI for 12 months.
+You are building on open source code.
 
-83% cannot tell you if it is working.
+23% of commercial codebases contain components that legally require you to open-source your entire product.
 
-They measure inputs.
-Subscriptions bought. Prompts run. Tools deployed.
+Your acquirer's lawyer will find them before you do.
 
-They do not measure outputs.
-Decisions accelerated. Errors caught. Hours reclaimed.
+The remediation cost averages £180,000 and six weeks.
 
-The 3 KPIs that actually work:
+An IP audit costs £4,500 and two days.
 
-Time-to-decision: hours cut from each decision cycle by AI.
+We ran 47 of them last year. Open source contamination was the most common risk we found.
 
-Error escape rate: mistakes AI caught before humans did.
-
-Revenue per FTE: is each person generating more than 6 months ago?
-
-No baseline numbers means no answers.
-That is an operations design problem, not an AI problem.
-
-#AIOperations #FractionalCFO #AIStrategy
+#IP #Founders #TechStartups
