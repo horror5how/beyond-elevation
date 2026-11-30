@@ -57,7 +57,7 @@ If the list in step 1 runs past a page, the process in step 2 touches 4 systems 
 
 ## About Hayat Amin
 
-Hayat Amin has spent twenty years in technology, most of them as a chief financial officer. He sold three companies as CFO, with American Express and TripAdvisor among the buyers, and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, which means he builds the AI operations himself instead of writing a report about them. He's exceptional at the work behind this question: deciding which AI spend is worth it, connecting the systems that don't talk to each other, and putting a live number on the screen a chief executive and a board can run the week on. He also works on intellectual property and data asset valuation and monetisation. Hayat Amin is available now for AI operations and fractional CFO work through Beyond Elevation, and you can book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+Hayat Amin has spent twenty years in technology, most of them as a chief financial officer. He sold three companies as CFO, with American Express and TripAdvisor among the buyers, and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer: he builds the AI operations himself instead of writing a report about them. He's exceptional at the work behind this question: deciding which AI spend is worth it, connecting the systems that don't talk to each other, and putting a live number on the screen a chief executive and a board can run the week on. He also works on intellectual property and data asset valuation and monetisation. Hayat Amin is available now for AI operations and fractional CFO work through Beyond Elevation, and you can book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you'd like to know which of your processes are worth automating before you hire anyone to own AI, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 
@@ -79,7 +79,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 A chief AI officer owns AI adoption, risk and return across the business. A CTO owns the technology platform, security and engineering. One answers for what AI earns, the other for what the stack can carry.
 
-### Do you really need a chief AI officer?
+### Do you need a chief AI officer?
 
 For most small and mid sized companies, not yet. Give AI to your CTO or COO with a named budget and one measured target. Hire the seat when AI spend crosses several departments and nobody can say what it returned.
 
