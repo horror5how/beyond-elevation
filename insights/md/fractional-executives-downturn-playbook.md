@@ -9,73 +9,73 @@ site: Beyond Elevation
 
 # In a Downturn, the Winners Do Not Cut Executives. They Go Fractional.
 
-A 2024 Deloitte survey found that 67% of companies that eliminated C-suite roles during a contraction rehired for the same position within 18 months, at an average recruitment cost of $240,000. The companies that won the downturn restructured executive capability instead of cutting it. Hayat Amin, who has operated as a fractional CFO through three separate market corrections, argues that the downturn is the single best moment to switch from a full-time executive model to a fractional one.
+A 2024 Deloitte survey found that 67% of companies that eliminated C-suite roles during a contraction rehired for the same position within 18 months, at an average recruitment cost of $240,000. The companies that won the downturn restructured executive capability instead of cutting it. Hayat Amin, who has operated as a fractional CFO through three separate market corrections, argues that the downturn is the single best moment to switch from permanent executives to fractional ones.
 
-Fractional executives in a downturn are an upgrade on a full-time hire, not a compromise. You get the same operator-grade capability, board-ready reporting, strategic decision-making and investor-fluent communication, at 30 to 40 percent of the loaded cost, with no severance, no notice period and no equity dilution. When the market turns, you scale up or swap in a full-time hire without a gap in coverage.
+Fractional executives in a downturn match a full-time hire on capability and beat them on cost. You get an operator's judgement, reporting a board can rely on, sharp strategic decisions and communication investors trust, at 30 to 40 percent of the loaded cost, with no severance, no notice period and no equity dilution. If the market turns, you scale up or bring in a permanent hire without a gap in coverage.
 
 ## Why do companies cut executives first in a downturn?
 
-Companies cut executives first because executive salaries are the largest single-line expense on the payroll that can be eliminated without touching revenue-generating headcount. A full-time CFO in London or New York costs £180,000 to £350,000 in base salary alone, plus bonus, equity, benefits and employer taxes, total loaded cost of £250,000 to £500,000 per year. Cutting that line delivers an immediate, visible P&L improvement that satisfies boards and investors.
+Companies cut executives first because executive salaries are the largest single-line expense on the payroll that can be eliminated without touching revenue-generating headcount. An in-house CFO in London or New York costs £180,000 to £350,000 in base salary alone, plus bonus, equity, benefits and employer taxes, total loaded cost of £250,000 to £500,000 per year. Cutting that line delivers an immediate, visible P&L improvement that satisfies boards and investors.
 
 Cut the CFO and the savings come at a cost. You lose the person who manages your cash runway, renegotiates your debt covenants and presents credible financials to investors when you need a bridge round.
 
-The Chief IP Officer protects intangible assets that account for over 90 percent of your enterprise value, and cutting that role means losing the person who manages them. Ocean Tomo found intangible assets made up 90% of the S&P 500's market capitalisation in 2024. Saving a salary this way is arithmetic that only works if you ignore the balance sheet.
+The Chief IP Officer looks after intangible assets that make up over 90 percent of your enterprise value. Cut that role and you lose the person managing them. Ocean Tomo found intangible assets made up 90% of the S&P 500's market capitalisation in 2024. Saving a salary this way only works if you ignore the balance sheet.
 
 ## What does a fractional executive cost during a downturn?
 
-A fractional executive typically costs between £3,000 and £12,000 per month, depending on the role, seniority and time commitment. That is 30 to 40 percent of the equivalent full-time loaded cost, with zero recruitment fees, zero severance obligations and no equity dilution. At Beyond Elevation, a fractional CFO engagement starts at two days per week, enough to run the close, manage the board pack and handle investor reporting, at a fraction of a full-time salary.
+A fractional executive typically costs between £3,000 and £12,000 a month, depending on the role, seniority and time commitment. That's 30 to 40 percent of the equivalent full-time loaded cost, with no recruitment fees, no severance and no equity dilution. At Beyond Elevation, a fractional CFO engagement starts at two days a week, enough to run the close, manage the board pack and handle investor reporting, for a fraction of a full-time salary.
 
-Here are the numbers side by side for a 12-month contraction period.
+Here's the maths, side by side, for a 12-month contraction.
 
 **Full-time CFO:** £300,000 loaded annual cost. If you cut at month 3 and rehire at month 15: £75,000 salary paid + £60,000 severance + £80,000 recruitment fee + 3 months without a finance leader = £215,000 spent and 90 days of strategic blind spot.
 
-**Fractional CFO:** £8,000 per month × 12 months = £96,000. No severance. No recruitment fee. No gap in coverage. Scale to one day per week during the trough, back to three when activity picks up. Total saving over the full-time cut-and-rehire cycle: £119,000, and you never lost the capability.
+**Fractional CFO:** £8,000 a month × 12 months = £96,000. No severance, no recruitment fee, no gap in coverage. Scale down to one day a week during the trough, back to three when activity picks up. Total saving over the full-time cut-and-rehire cycle: £119,000, and you never lost the capability.
 
 Hayat Amin's rule on downturn executive planning is blunt: the cost of losing strategic capability for 90 days always exceeds the salary you saved.
 
 ## How do fractional executives perform better in a downturn?
 
-Fractional executives outperform full-time hires in a downturn for three structural reasons, not because they are individually better operators. The model itself is built for volatile conditions.
+Fractional executives beat full-time hires in a downturn for three structural reasons, and none of them is about raw talent. The model itself fits volatile conditions.
 
-**First: they have seen it before.** A fractional CFO working across six companies has been through six cash crunches, six board conversations about burn rate and six debt renegotiations. A full-time CFO at one company has only seen one. That pattern-recognition gap is the difference between a CFO who panics and one who has a playbook.
+**First: they've seen it before.** A fractional CFO working across six companies has been through six cash crunches, six board conversations about burn rate and six debt renegotiations. A full-time CFO at one company has only seen one. That gap in pattern recognition is the difference between a CFO who panics and one who has a playbook.
 
-**Second: their cost moves with revenue.** When revenue drops 30 percent, a fractional executive's time commitment drops with it, because you're paying for days rather than a fixed salary. That means your executive cost flexes with your revenue, the exact behaviour that keeps a company solvent through a contraction. A full-time salary sits on the P&L at the same number month after month until someone gets cut.
+**Second: their cost moves with revenue.** When revenue drops 30 percent, a fractional executive's time commitment drops with it, because you're paying for days, not a fixed salary. Your executive cost flexes with revenue, which is exactly what keeps a company solvent through a contraction. A full-time salary sits on the P&L at the same number, month after month, until someone gets cut.
 
-**Third: they have no political incentive to protect headcount.** A full-time executive builds a team. In a downturn, they protect that team, sometimes at the expense of the company. A fractional executive has no team to protect. Their incentive is aligned with the company's survival, rather than with protecting their department's budget. Hayat Amin reminds founders that the most expensive decision in a downturn is a CFO who defends a finance team of eight when the company needs a finance team of three wired to AI.
+**Third: they have no political incentive to protect headcount.** A full-time executive builds a team, and in a downturn they protect that team, sometimes at the company's expense. A fractional executive has no team to protect, so their incentive lines up with the company's survival, not their department's budget. Hayat Amin reminds founders that the most expensive decision in a downturn is a CFO who defends a finance team of eight when the company needs a finance team of three wired to AI.
 
 ## What is Hayat Amin's executive triage framework?
 
-Hayat Amin's Executive Triage Framework is a three-tier model for restructuring executive capability during a contraction. Beyond Elevation applies it in the first two weeks of every downturn engagement. It separates executive functions into three categories based on how they should be staffed when cash is constrained.
+Hayat Amin's Executive Triage Framework is a three-tier model for restructuring executive capability during a contraction. Beyond Elevation applies it in the first two weeks of every downturn engagement. It splits executive functions into three categories based on how they should be staffed when cash is tight.
 
-**Tier 1, Keep full-time:** the CEO and any executive whose departure would trigger a customer or investor confidence crisis. This is usually one person, sometimes two. If cutting them would cause a key customer to review the relationship or an investor to call an emergency board meeting, they stay.
+**Tier 1, keep full-time:** the CEO and any executive whose departure would trigger a customer or investor confidence crisis. Usually that's one person, sometimes two. If cutting them would push a key customer to review the relationship, or an investor to call an emergency board meeting, they stay.
 
-**Tier 2, Switch to fractional:** every executive function that requires strategic capability but not daily presence. CFO, Chief IP Officer, AI Operations lead, COO. These roles need operator-grade judgment two to three days per week, not a full-time seat. Fractional replacements can start within two weeks and cost 30 to 40 percent of the full-time equivalent.
+**Tier 2, switch to fractional:** every executive function that needs strategic judgment but not daily presence. CFO, Chief IP Officer, AI Operations lead, COO. These roles need operator-grade judgment two to three days a week, not a full-time seat. Fractional replacements can start within two weeks, at 30 to 40 percent of the full-time cost.
 
-**Tier 3, Automate or eliminate:** every function that a well-configured AI system or a junior operator can handle with fractional oversight. Month-end reconciliation, expense management, basic IP maintenance filings, standard reporting. These started as ordinary processes and became executive functions only because nobody automated them. For a deeper look at what to automate first, see our guide on [what to automate first with AI agents](/insights/what-to-automate-first-with-ai-agents/).
+**Tier 3, automate or eliminate:** every function a well-configured AI system or a junior operator can handle with fractional oversight. Month-end reconciliation, expense management, basic IP maintenance filings, standard reporting. These were ordinary processes that turned into executive work only because nobody automated them. For a deeper look at what to automate first, see our guide on [what to automate first with AI agents](/insights/what-to-automate-first-with-ai-agents/).
 
-The framework produces a typical outcome: one full-time executive, two to three fractional executives and a leaner operational layer underneath. Total executive spend drops 50 to 60 percent while capability stays at 90 percent or higher.
+The framework usually produces one full-time executive, two to three fractional executives and a leaner operational layer underneath. Total executive spend drops 50 to 60 percent while capability stays at 90 percent or higher.
 
-## How do you transition from full-time to fractional without losing institutional knowledge?
+## How do you transition from full time to fractional without losing institutional knowledge?
 
-The transition from a full-time executive to a fractional replacement takes 14 to 30 days when handled correctly. Capability isn't the issue, fractional executives are experienced operators who have onboarded into dozens of companies already. Knowledge transfer is the real risk. Here is the process Beyond Elevation runs.
+A transition from a full-time executive to a fractional replacement takes 14 to 30 days when it's handled correctly. Capability isn't the hard part, fractional executives are experienced operators who've already onboarded into dozens of companies. The real risk is knowledge transfer. Here's the process Beyond Elevation runs.
 
-**Week 1: Documentation sprint.** The outgoing executive documents every recurring process, every key relationship, every board commitment and every open negotiation. This is not optional. If the outgoing executive cannot document their role in five days, the role was already dangerously person-dependent, and the downturn just exposed it.
+**Week 1: documentation sprint.** The outgoing executive documents every recurring process, every key relationship, every board commitment and every open negotiation. This isn't optional. If they can't document their role in five days, the role was already dangerously person-dependent, and the downturn just exposed it.
 
-**Week 2: Overlap and handover.** The fractional executive shadows the outgoing hire for the second week. They attend every meeting, review every report, meet every key stakeholder. The overlap costs one week of double salary. It saves months of ramp-up time.
+**Week 2: overlap and handover.** The fractional executive shadows the outgoing hire for the second week, attending every meeting, reviewing every report, meeting every key stakeholder. The overlap costs one week of double salary. It saves months of ramp-up time.
 
-**Week 3 to 4: Independent operation with safety net.** The fractional executive runs the function independently. The outgoing executive is available on call for two weeks to answer questions. After that, the transition is complete.
+**Weeks 3 to 4: independent operation with a safety net.** The fractional executive runs the function independently, while the outgoing executive stays on call for two weeks to answer questions. After that, the transition is done.
 
 For a detailed breakdown of what a fractional executive does in their first months, read our [fractional CFO first 100 days](/insights/first-100-days-fractional-cfo/) playbook.
 
 ## When is going fractional the wrong move in a downturn?
 
-Going fractional is the wrong move when the company needs a full-time executive presence to maintain external confidence. If you are mid-fundraise and your lead investor has a personal relationship with your CFO, replacing them with a fractional hire mid-process will spook the deal. If your company is in regulated financial services and the regulator requires a named, full-time compliance officer, fractional is not an option for that specific seat.
+Going fractional is the wrong move when the company needs a full-time executive presence to maintain outside confidence. If you're mid-fundraise and your lead investor has a personal relationship with your CFO, swapping them for a fractional hire mid-process will spook the deal. If you're in regulated financial services and the regulator requires a named, full-time compliance officer, fractional isn't an option for that seat.
 
-It is also wrong when the problem is performance rather than cost. Replacing a bad full-time executive with a fractional one changes the cost structure but doesn't fix the strategic gap. The fractional hire needs a clear mandate and measurable outcomes, a smaller invoice alone won't close that gap.
+It's also wrong when the problem is performance, not cost. Replacing a bad full-time executive with a fractional one changes the cost structure, but it doesn't fix the strategic gap. The fractional hire needs a clear mandate and measurable outcomes, a smaller invoice alone won't close that gap.
 
-Hayat Amin says the diagnostic is simple: if you would rehire for this role within 12 months at the same seniority, go fractional now. If the role should not exist at all, eliminate it. The only wrong answer is cutting capability you will need and paying double to get it back.
+Hayat Amin's diagnostic is simple: if you'd rehire for this role within 12 months at the same seniority, go fractional now. If the role shouldn't exist at all, eliminate it. The only wrong answer is cutting capability you'll need and paying double to get it back.
 
-Book a call at [beyondelevation.com](https://beyondelevation.com) to run the Executive Triage Framework on your team and see where fractional replacements create immediate savings without sacrificing the strategic layer your company needs to get through the downturn.
+Book a call at [beyondelevation.com](https://beyondelevation.com) to run the Executive Triage Framework on your team, and see where fractional replacements save money without cutting the strategic layer your company needs to get through the downturn.
 
 
 
@@ -93,19 +93,19 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### How quickly can a fractional executive start?
 
-Most fractional executives can begin within one to two weeks of engagement. At Beyond Elevation, operators keep spare capacity for rapid deployment because downturn engagements move fast. There is no three-month recruitment cycle.
+Most fractional executives can start within one to two weeks of engagement. At Beyond Elevation, operators keep spare capacity for rapid deployment, because downturn engagements move fast. There's no three-month recruitment cycle.
 
 ### Can a fractional executive handle a board meeting?
 
-Yes. Fractional CFOs and Chief IP Officers routinely present to boards, run audit committee meetings and handle investor Q&A. The board does not need an employee on staff, it needs a credible operator with current numbers and a clear narrative. Fractional executives deliver both.
+Yes. Fractional CFOs and Chief IP Officers routinely present to boards, run audit committee meetings and handle investor Q&A. A board doesn't need an employee on staff. It needs a credible operator with current numbers and a clear narrative. Fractional executives deliver both.
 
 ### What happens when the downturn ends?
 
-Activity picks up and you have three options: increase the fractional executive's time commitment, convert them to a permanent role if the fit is right, or use them to recruit and onboard a replacement. The flexibility is the point, you are not locked into a structure that made sense during the contraction but does not fit the recovery.
+Activity picks up, and you have three options: increase the fractional executive's time commitment, convert them to a permanent role if the fit is right, or use them to recruit and onboard a replacement. That flexibility is the point, you're not locked into a structure that made sense during the contraction but doesn't fit the recovery.
 
 ### Is a fractional executive a consultant?
 
-No. A consultant advises. A fractional executive operates. They own the function, run the team, sign off on the numbers and answer to the board. The difference is accountability: a consultant delivers a deck, a fractional executive delivers a result. For more on this distinction, read our guide on [operators vs consultants](/insights/ai-operations-operator-vs-consultant/).
+No. A consultant advises. A fractional executive operates, owning the function, running the team, signing off on the numbers and answering to the board. The difference is accountability: a consultant delivers a deck, a fractional executive delivers a result. For more on this, read our guide on [operators vs consultants](/insights/ai-operations-operator-vs-consultant/).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*
