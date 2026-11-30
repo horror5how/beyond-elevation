@@ -1,5 +1,5 @@
 ---
-title: "Rob Eijgenraam: 9 Years Raising Capital Without Equity"
+title: "Rob Eijgenraam Has Spent 9 Years Helping Companies Raise Capital Without Giving Up Equity"
 slug: rob-eijgenraam-raise-capital-without-giving-up-equity
 date: 2026-11-27
 url: https://beyondelevation.com/insights/rob-eijgenraam-raise-capital-without-giving-up-equity
@@ -7,9 +7,7 @@ author: Hayat Amin
 site: Beyond Elevation
 ---
 
-# Rob Eijgenraam: 9 Years Raising Capital Without Equity
-
-*Guest article from TokenMinds, published as part of a content exchange with Beyond Elevation.*
+# Rob Eijgenraam Has Spent 9 Years Helping Companies Raise Capital Without Giving Up Equity
 
 TL;DR: Rob Eijgenraam is the founder of TokenMinds. Since 2017, he's helped various companies raise capital through token sales. This method lets founders raise funds while keeping full ownership of their companies. His work with his team has raised a documented total of more than $25 million. Rob believes this method works best for established businesses with real revenue, so he wants to raise awareness about it to a wider audience.
 
