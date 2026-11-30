@@ -10758,3 +10758,19 @@ A CTO's seat is the platform: architecture, security, uptime, the engineering te
 ## Chief AI officers are no
 
 ---
+
+## Fractional CFO for AI Companies: The Metrics Investors Track That Didn't Exist Two Years Ago
+
+URL: https://beyondelevation.com/insights/fractional-cfo-ai-companies
+
+AI companies burn cash on GPU clusters the way SaaS companies burn it on sales reps — except nobody taught your CFO how to model inference margins. According to a 2026 Bessemer Venture Partners report, 61 percent of AI startups that raised Series A had no gross margin visibility at the model level. That is not a finance gap. That is a valuation trap.
+
+Hayat Amin argues that AI startups do not have a revenue problem — they have a margin architecture problem. The revenue shows up. But when investors pull the unit economics apart, most AI companies cannot explain what it costs to serve a single customer query. A [fractional CFO](/insights/fractional-cfo-cost-2026/) for AI companies exists to solve exactly this: building the financial instrumentation that turns GPU spend into investor-grade metrics.
+
+This is not SaaS finance with a GPU line item bolted on. The entire cost structure, revenue model, and investor expectation set is different. A fractional CFO who has only run SaaS playbooks will misclassify your largest cost centre, misreport your margins, and present a board deck that makes investors ask the wrong questions.
+
+## What Makes AI Company Finance Different From SaaS Finance?
+
+AI company finance differs from SaaS finance in three structural ways: cost of revenue is dominated by compute rather than headcount, gross margins swing with model efficiency rather than staying flat at 75 to 85 percent, and revenue recognition gets complicated by usage-based pricing that does not
+
+---

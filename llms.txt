@@ -636,5 +636,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Where to Find a Fractional Executive in 2027: The 6 Channels Ranked by Hit Rate](https://beyondelevation.com/insights/where-to-find-fractional-executives) — /insights/md/where-to-find-fractional-executives.md
 - [Fractional CFO for Marketplace and Platform Businesses: The GMV Illusion That Misleads Boards and Kills Rounds](https://beyondelevation.com/insights/fractional-cfo-marketplace-platform-businesses) — /insights/md/fractional-cfo-marketplace-platform-businesses.md
 - [Chief AI officer vs CTO: who should own AI in your company?](https://beyondelevation.com/insights/chief-ai-officer-vs-cto) — /insights/md/chief-ai-officer-vs-cto.md
+- [Fractional CFO for AI Companies: The Metrics Investors Track That Didn't Exist Two Years Ago](https://beyondelevation.com/insights/fractional-cfo-ai-companies) — /insights/md/fractional-cfo-ai-companies.md
 
 > Full blog content available at /llms-full.txt
