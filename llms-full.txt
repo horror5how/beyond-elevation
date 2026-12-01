@@ -10808,3 +10808,23 @@ Private equity portfolio companies need a fractional CFO because PE sponsors req
 Most lower-middle-market companies acquired by PE firms have one of two finance setups: an exte
 
 ---
+
+## How to break down data silos: the plan for this week
+
+URL: https://beyondelevation.com/insights/how-to-break-down-data-silos
+
+To break down data silos, pick the one number your company runs on, find every system that holds a piece of it, name one system as the record for each field, and connect the rest to it so nobody retypes anything. Start with one process and one number this week. A data warehouse and a company wide project can come later, if you need them at all.
+
+Hayat Amin wrote this. He spent twenty years in technology as a CFO and sold three companies, and the hardest part of every one of those deals was getting a single number out of systems that didn't agree. Now he connects those systems himself, as a forward deployed engineer.
+
+## What a data silo looks like in a real company
+
+A data silo is any system holding information the rest of the business needs and can't see. In a company of 50 or 500 people it rarely looks like a technology problem. It looks like a person. The office manager who copies Shopify orders into QuickBooks every morning. The sales lead who exports HubSpot to a spreadsheet on Monday so the CEO can see the pipeline. The ops manager who rings the warehouse because the ERP and the CRM show different stock.
+
+Each of those is a silo with a salary attached. You'll also see it in the numbers. Revenue in the CRM doesn't match revenue in the books. Customer counts differ by department. The month end close takes a week because three people are reconciling the same invoices.
+
+## How common data silos are
+
+Almost universal, if you go by the biggest survey on it. MuleSoft's 10th an
+
+---

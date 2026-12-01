@@ -639,5 +639,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional CFO for AI Companies: The Metrics Investors Track That Didn't Exist Two Years Ago](https://beyondelevation.com/insights/fractional-cfo-ai-companies) — /insights/md/fractional-cfo-ai-companies.md
 - [Defensive vs Offensive IP Strategy: 90% of Patent Holders Leave Revenue on the Table](https://beyondelevation.com/insights/defensive-vs-offensive-ip-strategy) — /insights/md/defensive-vs-offensive-ip-strategy.md
 - [Fractional CFO for Private Equity: The Smartest Hire Most Sponsors Still Have Not Made](https://beyondelevation.com/insights/fractional-cfo-private-equity-portfolio) — /insights/md/fractional-cfo-private-equity-portfolio.md
+- [How to break down data silos: the plan for this week](https://beyondelevation.com/insights/how-to-break-down-data-silos) — /insights/md/how-to-break-down-data-silos.md
 
 > Full blog content available at /llms-full.txt
