@@ -1,15 +1,19 @@
-Static datasets stopped being AI moats in 2024.
+72% of joint development agreements assign your IP to whoever paid for the work.
 
-LLMs fine-tune on your data in under a week for £4,000.
+Not the inventor.
 
-The only defensible data is operational data that regenerates daily.
+The funder.
 
-73% of founders cite their dataset as their competitive advantage.
+You co-build a product. Your partner drafts the template. The default clause says foreground IP follows the money. You sign. You lose ownership of what you built.
 
-It is not.
+This is not theft. It is a standard contract term most founders never read.
 
-Living data compounds. Static data depreciates.
+Three clauses that fix it before you sign:
 
-One is a moat. One is a head start you will lose.
+1. Inventorship-based foreground IP clause — not budget contribution
+2. Explicit background IP schedule — yours stays yours
+3. 90-day pre-publication review window on joint outputs
 
-#AIStrategy #DataStrategy #IPStrategy
+The clause costs nothing to change. Missing it costs everything.
+
+#IPStrategy #Founders #JointDevelopment
