@@ -11,9 +11,9 @@ site: Beyond Elevation
 
 An in-house IP team costs between £280,000 and £400,000 per year when you add salaries, benefits, tools and outside counsel. A fractional Chief IP Officer delivering the same outcomes runs between £36,000 and £72,000 annually. That's a five-to-one cost gap, and most boards never work it out until they've already committed to the expensive option.
 
- Glassdoor's 2026 UK compensation data puts the average Head of IP salary at £120,000 to £175,000 before benefits. Bonus and employer National Insurance add another 25 to 35 percent on top. Hayat Amin has built IP functions both ways, full-time inside companies approaching IPO, and fractional for growth-stage operators. He says the salary line is the least surprising cost. The real expense sits in the infrastructure most boards forget to budget.
+ Glassdoor's 2026 UK compensation data puts the average Head of IP salary at £120,000 to £175,000 before benefits. Bonus and employer National Insurance add another 25 to 35 percent on top. Hayat Amin has built IP functions two ways: full-time inside companies approaching IPO, and fractional for growth-stage operators. He says the salary line is the least surprising cost. The real expense sits in the infrastructure most boards forget to budget.
 
- ## What an in-house IP team costs in 2026
+ ## In-house IP team costs in 2026
 
  A fully resourced in-house IP function costs between £280,000 and £400,000 per year for companies managing 10 to 50 patents. That total covers three layers, people, tools and external counsel, and most companies underestimate it by 40 percent because they budget only the first layer.
 
@@ -21,7 +21,7 @@ An in-house IP team costs between £280,000 and £400,000 per year when you add 
 
  **Tools.** Patent analytics platforms like PatSnap, Orbit Intelligence or Derwent Innovation cost £15,000 to £45,000 per year depending on seats and modules. Add IP management software for docketing and renewals at £8,000 to £20,000. Total tools: £23,000 to £65,000.
 
- **Outside counsel.** Even with an in-house team, prosecution, filing and office action responses still require external patent attorneys. Budget £40,000 to £80,000 a year for 5 to 10 new filings and ongoing prosecution. Hiring in-house doesn't eliminate outside counsel spend, it redirects it, and that surprises most boards.
+ **Outside counsel.** Even with an in-house team, prosecution, filing and office action responses still require external patent attorneys. Budget £40,000 to £80,000 a year for 5 to 10 new filings and ongoing prosecution. Hiring in-house redirects outside counsel spend rather than eliminating it, and that surprises most boards.
 
  Hayat Amin's rule on in-house IP headcount is blunt: if you cannot point to £5 million in annual licensing revenue or more than 50 active patent assets, an in-house team spends 70 percent of its time on administration and 30 percent on strategy. A fractional operator inverts that ratio.
 

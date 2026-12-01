@@ -13,7 +13,7 @@ site: Beyond Elevation
 
 The six most effective channels for finding a fractional executive are, in order: operator-placement firms, founder referral networks, private equity talent pools, industry-specific fractional platforms, executive search firms, and generalist job boards. The hit rate between channel one and channel six differs by more than 10x.
 
-## What Are the 6 Channels for Finding a Fractional Executive, Ranked?
+## What are the 6 channels for finding a fractional executive, ranked?
 
 The six channels for finding a fractional executive, ranked by placement success rate, are operator-placement firms at 78% engagement success past 12 months, founder networks at 65%, PE talent pools at 60%, specialist platforms at 45%, traditional search firms at 32%, and job boards at 18%. Each channel attracts a different candidate pool, and the wrong channel fills the seat with someone who looks right on paper but cannot operate.
 
@@ -89,7 +89,7 @@ Yes. Most fractional executives work with two to four companies concurrently, de
 
 ### Can a fractional executive become a permanent hire later?
 
-Roughly 20% of fractional engagements convert to permanent roles. The advantage of starting fractional is that both sides have worked together under real conditions before making a permanent commitment. If conversion is a possibility, confirm that the placement agreement allows it and understand any conversion fee. [The 4-Signal Test](/insights/when-to-replace-fractional-executive-full-time/) helps determine when conversion makes economic sense versus continuing fractional.
+Roughly 20% of fractional engagements convert to full-time roles. The advantage of starting fractional is that both sides have worked together under real conditions before making a full-time commitment. If conversion is a possibility, confirm that the placement agreement allows it and understand any conversion fee. [The 4-Signal Test](/insights/when-to-replace-fractional-executive-full-time/) helps determine when conversion makes economic sense versus continuing fractional.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

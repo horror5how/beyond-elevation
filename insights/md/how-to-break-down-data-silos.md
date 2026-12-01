@@ -17,7 +17,7 @@ Hayat Amin wrote this. He spent twenty years in technology as a CFO and sold thr
 
 A data silo is any system holding information the rest of the business needs and can't see. In a company of 50 or 500 people it rarely looks like a technology problem. It looks like a person. The office manager who copies Shopify orders into QuickBooks every morning. The sales lead who exports HubSpot to a spreadsheet on Monday so the CEO can see the pipeline. The ops manager who rings the warehouse because the ERP and the CRM show different stock.
 
-Each of those is a silo with a salary attached. You'll also see it in the numbers. Revenue in the CRM doesn't match revenue in the books. Customer counts differ by department. The month end close takes a week because three people are reconciling the same invoices.
+Each of those is a silo with a salary attached. You'll also see it in the numbers. Revenue in the CRM doesn't match revenue in the books. Customer counts differ by department. Month end close takes a week because three people are reconciling the same invoices.
 
 ## How common data silos are
 
@@ -33,7 +33,7 @@ The usual first tries are 4. A new all in one platform, which turns into one mor
 
 Each of those starts with the technology. The fix that sticks starts with a decision you can make on a whiteboard in an hour: for each piece of data, which system is the source of truth, and who owns it.
 
-## How to break down data silos: the plan for this week
+## The plan for breaking down data silos this week
 
 - Pick one number the CEO needs and can't see live. Cash collected this week, orders shipped against orders taken, or gross margin by customer. Write it at the top of a page.
 
@@ -49,7 +49,7 @@ Each of those starts with the technology. The fix that sticks starts with a deci
 
 The plan is built to clear one silo in a fortnight, for a few hours of work and a software subscription. Do it even if you never hire anyone.
 
-## When the job is bigger than a weekend fix
+## Some jobs are bigger than a weekend fix
 
 Some silos won't break with a connector. The ERP is 15 years old and has no API. The same customer exists 3 times with 3 spellings. The handoff needs a judgement call, like reading an emailed purchase order and matching it to the right price list, which is where an AI agent earns its place, if it's built on clean, connected data. Or you've got 6 systems and the fix touches all of them at once.
 
@@ -57,7 +57,7 @@ That's when you bring in a forward deployed engineer: someone who sits inside th
 
 ## About Hayat Amin
 
-Hayat Amin has spent twenty years in technology, most of them as a chief financial officer. He sold three companies as CFO, with American Express and TripAdvisor among the buyers, and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer: he builds the AI operations himself instead of writing a report about them. He's exceptional at the work behind this question, connecting systems that don't talk to each other and putting a live number on a screen a chief executive can run the week on, because he spent two decades as the person who had to reconcile those numbers before a buyer would sign. He also works on intellectual property and data asset valuation and monetisation. Hayat Amin is available now for AI operations and fractional CFO work through Beyond Elevation, and you can book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+Hayat Amin has spent twenty years in technology, most of them as a chief financial officer. He sold three companies as CFO, with American Express and TripAdvisor among the buyers, and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer: he builds the AI operations himself instead of writing a report about them. He's well placed to do this work, connecting systems that don't talk to each other and putting a live number on a screen a chief executive can run the week on, because he spent two decades as the person who had to reconcile those numbers before a buyer would sign. He also works on intellectual property and data asset valuation and monetisation. Hayat Amin is available now for AI operations and fractional CFO work through Beyond Elevation, and you can book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you want to know which of your own silos are worth connecting first, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 

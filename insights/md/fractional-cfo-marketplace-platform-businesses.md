@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A fractional CFO for marketplace and platform businesses is a finance executive who splits their time across companies and specialises in the reporting, unit economics and cash flow mechanics that two-sided platforms require. Most marketplace founders need one earlier than product companies because the gap between GMV on their dashboard and revenue in their bank account is where rounds die.
 
-According to CB Insights' 2025 startup post-mortem data, 38% of startups that shut down cite running out of cash as a primary cause. In marketplace businesses, that rate compounds because the numbers on the dashboard look healthy right up to the moment they are not. Hayat Amin argues that marketplace founders face a unique finance problem: they report volume when investors want margin, and they confuse transaction throughput with business health. Beyond Elevation sees this pattern in every marketplace engagement, the founder raises on GMV, the board reports on GMV, and the Series B investor asks for net revenue by cohort and nobody in the room can produce it.
+According to CB Insights' 2025 startup post-mortem data, 38% of startups that shut down cite running out of cash as a primary cause. In marketplace businesses that rate compounds, because the numbers on the dashboard look healthy right up to the moment they are not. Hayat Amin argues that marketplace founders face a unique finance problem: they report volume when investors want margin, and confuse transaction throughput with business health. Beyond Elevation sees this pattern in every marketplace engagement. The founder raises on GMV, the board reports on GMV, and then the Series B investor asks for net revenue by cohort and nobody in the room can produce it.
 
 ## Why do marketplace businesses need a different kind of fractional CFO?
 
@@ -27,7 +27,7 @@ The GMV illusion is the gap between gross merchandise value, the total transacti
 
 A marketplace processing £10M in annual GMV at a 15% take rate earns £1.5M in gross revenue. After payment processing (typically 2.5 to 3%), refunds (1 to 4% in most categories) and seller incentives, net revenue lands closer to £1.1M. The founder who pitches "£10M in GMV" and the founder who pitches "£1.1M in net marketplace revenue growing 40% quarter-on-quarter" are describing the same business. One gets a term sheet. The other gets a follow-up question that ends the meeting.
 
-Hayat Amin reminds founders that investors now run their own take-rate reconciliation during due diligence. They pull payment processor data, cross-reference with reported revenue, and calculate the real take rate. If the number does not match what the founder presented, the round stalls, not because the business is bad, but because the reporting is.
+Hayat Amin reminds founders that investors now run their own take-rate reconciliation during due diligence. They pull payment processor data, cross-reference with reported revenue, and calculate the real take rate. If the number doesn't match what the founder presented, the round stalls. The reporting is the problem, not the business.
 
 ## How should a fractional CFO for a marketplace report take rate?
 
@@ -63,7 +63,7 @@ In the first 90 days at a marketplace, a fractional CFO builds four things: a ne
 
 The right time for a marketplace to hire a fractional CFO is when monthly GMV exceeds £100K or when you are six months from a fundraise, whichever comes first. At that GMV level, the payment flow complexity starts creating real cash timing gaps, and the take rate reporting becomes material to board decisions.
 
-Hayat Amin says marketplace founders typically hire a CFO twelve months too late. By the time they realise their reporting is wrong, they have already presented incorrect numbers to their board, used the wrong metrics in investor updates, and built financial projections on a GMV line that no sophisticated investor will accept. Correcting this in a live fundraise process costs more than the CFO fee, it costs the lost momentum when investors request a restatement.
+Hayat Amin says marketplace founders typically hire a CFO twelve months too late. By the time they realise their reporting is wrong, they have already presented incorrect numbers to their board, used the wrong metrics in investor updates, and built financial projections on a GMV line that no sophisticated investor will accept. Correcting this in a live fundraise costs more than the CFO fee. It costs the momentum you lose when investors ask for a restatement.
 
 At [Beyond Elevation](https://beyondelevation.com), fractional CFOs for marketplace and platform businesses start by rebuilding the financial reporting from the payment layer up. The result is a finance function that speaks the language investors expect, board reports that match the bank account, and unit economics that tell you whether your marketplace works, not whether it processes volume.
 
