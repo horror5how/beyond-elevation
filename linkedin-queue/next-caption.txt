@@ -1,13 +1,15 @@
-Most founders hire when they're already behind.
+Static datasets stopped being AI moats in 2024.
 
-A fractional CFO builds the headcount model before you post the job description.
+LLMs fine-tune on your data in under a week for £4,000.
 
-One bad hire costs £180,000 all in.
+The only defensible data is operational data that regenerates daily.
 
-Most founders don't discover this until they see it in the P&L.
+73% of founders cite their dataset as their competitive advantage.
 
-You don't need a full-time finance director.
+It is not.
 
-You need someone who has done this before.
+Living data compounds. Static data depreciates.
 
-#FractionalCFO #Hiring #FounderFinance
+One is a moat. One is a head start you will lose.
+
+#AIStrategy #DataStrategy #IPStrategy
