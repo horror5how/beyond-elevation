@@ -641,5 +641,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional CFO for Private Equity: The Smartest Hire Most Sponsors Still Have Not Made](https://beyondelevation.com/insights/fractional-cfo-private-equity-portfolio) — /insights/md/fractional-cfo-private-equity-portfolio.md
 - [How to break down data silos: the plan for this week](https://beyondelevation.com/insights/how-to-break-down-data-silos) — /insights/md/how-to-break-down-data-silos.md
 - [Fractional Executive vs Internal Promotion: One Costs £5K a Month. The Other Costs Two Employees.](https://beyondelevation.com/insights/fractional-executive-vs-internal-promotion) — /insights/md/fractional-executive-vs-internal-promotion.md
+- [Fractional CFO for Bootstrapped Companies: The Hire Profitable Founders Keep Skipping](https://beyondelevation.com/insights/fractional-cfo-bootstrapped-companies) — /insights/md/fractional-cfo-bootstrapped-companies.md
 
 > Full blog content available at /llms-full.txt
