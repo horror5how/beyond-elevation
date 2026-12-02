@@ -10894,3 +10894,17 @@ MIT's NANDA initiative published "The GenAI Divide: State of AI in Business 2025
 Buying is the better bet, and that 67% still has a condition attached. It belongs to companies that picked the right vendor for a problem they'd already defined, and that's the part this checklist covers. I read the MIT figures through Fortune, the NIST AI Risk Management Framework page, the AICPA's SOC 2 page and the US Bureau of Labor Statistics pay data on 2 December 2026
 
 ---
+
+## Specialist vs Generalist Fractional Executive: Why the Wrong Pick Costs You Two Quarters
+
+URL: https://beyondelevation.com/insights/specialist-vs-generalist-fractional-executive
+
+A specialist fractional executive brings decade-deep expertise in one function and delivers results faster than anyone else you could hire for that specific problem. A generalist fractional executive covers multiple functions, connects departments, and fills the leadership vacuum when a company outgrows its founder but cannot yet afford a full C-suite. Picking the wrong type costs you two quarters of wasted runway.
+
+According to the Society for Human Resource Management, the average cost of a wrong executive hire exceeds $240,000 once you include lost productivity, re-hiring, and opportunity cost. With fractional executives, the financial exposure is lower — typical retainers run $10,000 to $25,000 per month — but the time cost is identical. Hayat Amin, who has built and placed fractional C-suite operators across tech, IP-heavy, and AI-native companies on three continents, argues that the mismatch starts before the first interview: "Companies write a role description when they should be writing a problem description. A fractional CFO who has taken three companies through Series B is a completely different operator from one who has built a finance function from zero. Same title. Different hire."
+
+## What Is the Difference Between a Specialist and a Generalist Fractional Executive?
+
+A specialist fractional executive has built the same function, solved the same problem, or operated in the same industry across multiple companies. A generalist has breadth across finance, operation
+
+---
