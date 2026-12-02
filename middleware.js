@@ -14,7 +14,7 @@ const CRAWLERS = [
   [/google-extended/i, 'google-extended'], [/googlebot|google-inspectiontool/i, 'googlebot'], [/bingbot/i, 'bingbot'],
   [/applebot-extended/i, 'applebot-extended'], [/applebot/i, 'applebot'],
   [/amzn-searchbot/i, 'amzn-searchbot'], [/amazonbot/i, 'amazonbot'],
-  [/meta-externalagent|facebookexternalhit/i, 'meta-externalagent'], [/bytespider/i, 'bytespider'], [/ccbot/i, 'ccbot'],
+  [/meta-externalfetcher/i, 'meta-externalfetcher'], [/meta-externalagent|facebookexternalhit/i, 'meta-externalagent'], [/bytespider/i, 'bytespider'], [/ccbot/i, 'ccbot'],
   [/duckassistbot|duckduckbot/i, 'duckduckbot'], [/youbot/i, 'youbot'], [/cohere-ai/i, 'cohere-ai'],
   [/mistralai-user/i, 'mistralai-user'], [/yandexbot/i, 'yandexbot'],
   [/ahrefsbot|semrushbot|mj12bot|dotbot/i, 'seo-tools'],
@@ -84,7 +84,9 @@ export default async function middleware(req, context) {
     const p = fetch('https://topelevens.com/api/ref', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ host: bot, path: url.pathname, cls: 'crawl', site: 'beyondelevation.com' }),
+      body: JSON.stringify({ host: bot, path: url.pathname, cls: 'crawl', site: 'beyondelevation.com',
+        // IP goes to the verifier only (real vs fake ChatGPT); it is never stored.
+        ip: (req.headers.get('x-forwarded-for') || '').split(',')[0].trim() }),
     }).catch(() => {});
     if (context && context.waitUntil) context.waitUntil(p);
   }
