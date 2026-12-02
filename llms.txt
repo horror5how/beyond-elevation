@@ -646,5 +646,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AI vendor evaluation checklist: 10 questions to ask before you sign](https://beyondelevation.com/insights/ai-vendor-evaluation-checklist) — /insights/md/ai-vendor-evaluation-checklist.md
 - [Specialist vs Generalist Fractional Executive: Why the Wrong Pick Costs You Two Quarters](https://beyondelevation.com/insights/specialist-vs-generalist-fractional-executive) — /insights/md/specialist-vs-generalist-fractional-executive.md
 - [How Much Does a Fractional CFO Cost in the UK in 2026? Day Rates, Retainers and When You Need One](https://beyondelevation.com/insights/fractional-cfo-cost-uk-2026) — /insights/md/fractional-cfo-cost-uk-2026.md
+- [Most Patent Licensing Deals Are Lost Before the First Meeting. These 7 Clauses Decide Who Wins.](https://beyondelevation.com/insights/patent-licensing-negotiation-7-clauses) — /insights/md/patent-licensing-negotiation-7-clauses.md
 
 > Full blog content available at /llms-full.txt
