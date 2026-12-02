@@ -10878,3 +10878,19 @@ IP strategy matters to a CEO because intellectual property directly drives three
 The mistake most CEOs make is treating IP as a legal function. It is not. It is a business function that happens to involve legal instruments. When IP reports to the general counsel, it gets filed, maintained, and forgotten. When IP reports to 
 
 ---
+
+## AI vendor evaluation checklist: 10 questions to ask before you sign
+
+URL: https://beyondelevation.com/insights/ai-vendor-evaluation-checklist
+
+An AI vendor evaluation checklist is 10 questions you ask every vendor before you sign: what problem it fixes in numbers, whether it works on your data, which systems it touches, who implements it, what it costs in year two, where your data goes, how you'll measure it, how it's governed, how you leave, and who you can call.
+
+Hayat Amin wrote this. He spent twenty years as a technology CFO, sold three companies, and now builds AI operations inside companies as a forward deployed engineer, so he's sat on both sides of the vendor table: signing the contract, then making the thing work in the systems a company already runs.
+
+## Why the vendor choice matters more than the model
+
+MIT's NANDA initiative published "The GenAI Divide: State of AI in Business 2025", built on 150 interviews with leaders, a survey of 350 employees and 300 public AI deployments. Fortune's write up quotes its headline: a 95% failure rate for enterprise AI solutions. The same report found that tools bought from specialised vendors, together with partnerships, succeed about 67% of the time, while internal builds succeed only a third as often.
+
+Buying is the better bet, and that 67% still has a condition attached. It belongs to companies that picked the right vendor for a problem they'd already defined, and that's the part this checklist covers. I read the MIT figures through Fortune, the NIST AI Risk Management Framework page, the AICPA's SOC 2 page and the US Bureau of Labor Statistics pay data on 2 December
+
+---

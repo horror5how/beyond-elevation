@@ -643,5 +643,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional Executive vs Internal Promotion: One Costs £5K a Month. The Other Costs Two Employees.](https://beyondelevation.com/insights/fractional-executive-vs-internal-promotion) — /insights/md/fractional-executive-vs-internal-promotion.md
 - [Fractional CFO for Bootstrapped Companies: The Hire Profitable Founders Keep Skipping](https://beyondelevation.com/insights/fractional-cfo-bootstrapped-companies) — /insights/md/fractional-cfo-bootstrapped-companies.md
 - [IP Strategy for CEOs: You Own Intellectual Property Worth Six Figures and Cannot Name It](https://beyondelevation.com/insights/ip-strategy-for-ceos) — /insights/md/ip-strategy-for-ceos.md
+- [AI vendor evaluation checklist: 10 questions to ask before you sign](https://beyondelevation.com/insights/ai-vendor-evaluation-checklist) — /insights/md/ai-vendor-evaluation-checklist.md
 
 > Full blog content available at /llms-full.txt
