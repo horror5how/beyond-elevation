@@ -388,7 +388,7 @@
         '</div>' +
       '</div></div>' +
     '</div>' +
-    '<a href="/#how">Pricing</a>' +
+    '<a href="/call">Book a call now</a>' +
     '<a href="/#comparison">Why us</a>' +
     '<a href="/case-studies">Results</a>' +
     '<a href="/insights">Insights</a>' +
