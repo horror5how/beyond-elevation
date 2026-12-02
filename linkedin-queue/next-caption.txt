@@ -1,19 +1,15 @@
-72% of UK tech founders own licensable IP.
+Most companies treat AI as an IT project.
 
-4% are collecting royalties from it.
+The ones that will win in 2027 treat it as a business function.
 
-That gap is not a knowledge problem.
+61% of AI projects never reach production.
 
-It is a structure problem.
+Not because the model failed. Because nobody owned the rollout.
 
-Before you can licence your IP you need three things:
+An AI Operations function owns the roadmap, measures whether it worked, and ships the next thing.
 
-A licensor of record. A defensible valuation. A form licence agreement.
+Your December planning question: who owns your company's AI roadmap?
 
-Most founders start with the phone call to a potential partner.
+If the answer is a job title without KPIs, you have an IT project. Not a function.
 
-Then the other side extracts the terms before you do.
-
-Build the structure first. Then make the call.
-
-#IPStrategy #Licensing #FractionalCIPO
+#AIOperations #FractionalLeadership #BeyondElevation
