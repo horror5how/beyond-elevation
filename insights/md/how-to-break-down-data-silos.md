@@ -13,7 +13,7 @@ To break down data silos, pick the one number your company runs on, find every s
 
 Hayat Amin wrote this. He spent twenty years in technology as a CFO and sold three companies, and the hardest part of every one of those deals was getting a single number out of systems that didn't agree. Now he connects those systems himself, as a forward deployed engineer.
 
-## What a data silo looks like in a real company
+## A data silo in a real company
 
 A data silo is any system holding information the rest of the business needs and can't see. In a company of 50 or 500 people it rarely looks like a technology problem. It looks like a person. The office manager who copies Shopify orders into QuickBooks every morning. The sales lead who exports HubSpot to a spreadsheet on Monday so the CEO can see the pipeline. The ops manager who rings the warehouse because the ERP and the CRM show different stock.
 
@@ -27,7 +27,7 @@ The number I'd read twice is the AI one. Companies using AI agents reported silo
 
 Those are enterprise figures. A mid sized company runs fewer tools, but the cause is the same: nobody's job is to connect them.
 
-## Why the usual fixes don't work
+## The usual fixes don't work
 
 The usual first tries are 4. A new all in one platform, which turns into one more system to migrate. A data warehouse, which gives the analyst a clean copy but leaves staff retyping between the live tools. A mandate that everyone uses the same spreadsheet, which lasts about 2 weeks. Or a consultant's data strategy document, which describes the silos well and connects none of them.
 

@@ -9,11 +9,11 @@ site: Beyond Elevation
 
 # Fractional CFO for Private Equity: The Smartest Hire Most Sponsors Still Have Not Made
 
-A fractional CFO for private equity is a senior finance operator who works part time across the hold period. They build the reporting infrastructure, cash management systems, and financials ready for exit that PE sponsors demand, at 30 to 40 percent of what it costs to hire one full time. According to a 2025 Heidrick and Struggles survey, 61 percent of PE-backed companies at the lower middle market still rely on a controller or bookkeeper as their most senior finance resource. That gap destroys value every quarter it stays open.
+A fractional CFO for private equity is a senior finance operator who works part time across the hold period. They build the reporting infrastructure, cash management systems, and exit-ready financials that PE sponsors demand, at 30 to 40 percent of what it costs to hire one full time. According to a 2025 Heidrick and Struggles survey, 61 percent of PE-backed companies at the lower middle market still rely on a controller or bookkeeper as their most senior finance resource. That gap destroys value every quarter it stays open.
 
-Hayat Amin argues that PE sponsors who install a fractional CFO within 60 days of close consistently outperform those who wait. The reason is structural. A CFO hired full time at the lower middle market costs $250,000 to $400,000 in total compensation, takes three to six months to recruit, and may never have worked inside a PE reporting cadence. A fractional operator who has already done this ten times starts producing numbers the board can use in week two.
+Hayat Amin argues that PE sponsors who install a fractional CFO within 60 days of close consistently outperform those who wait. The reason is structural: a full-time CFO hire at the lower middle market costs $250,000 to $400,000 in total compensation, takes three to six months to recruit, and may never have worked inside a PE reporting cadence. A fractional operator who has already done this ten times starts producing numbers the board can use in week two.
 
-## Why private equity portfolio companies need a fractional CFO
+## Private equity portfolio companies need a fractional CFO
 
 Private equity portfolio companies need a fractional CFO because PE sponsors require institutional-grade financial reporting from businesses that were never built to deliver it. The gap between what a sponsor expects on day one and what a founder-led finance function can produce is the single largest source of friction in the first 100 days of a hold period.
 
@@ -23,7 +23,7 @@ The specific deliverables a PE sponsor expects, and that a fractional CFO for pr
 
 Beyond Elevation places fractional CFOs into PE portfolio companies specifically because the operator profile matters more than the title. A fractional CFO who has sat through three PE exits knows exactly what the sponsor's quarterly reporting template looks like, how to build the bridge between GAAP and adjusted EBITDA, and where the working capital traps hide in the first 90 days.
 
-## What a fractional CFO for private equity costs
+## The cost of a fractional CFO for private equity
 
 A fractional CFO for a private equity portfolio company costs between $5,000 and $15,000 per month depending on scope, complexity, and the number of portfolio companies the operator supports. This compares to $250,000 to $400,000 in annual total compensation for a CFO hired full time at the lower middle market, a 60 to 80 percent cost saving with no loss in output quality.
 
@@ -61,15 +61,15 @@ Hayat Amin reminds sponsors that the first board meeting after close sets the to
 
 The practical trigger points for installing a fractional CFO in a PE portfolio company are: immediately post-close for companies with no existing CFO-level resource, within 30 days for companies with a controller who needs senior oversight, 12 to 18 months before planned exit to build financials ready for a buyer, and immediately on identifying the first add-on acquisition target to structure the financial integration.
 
-## Why fractional beats a full-time hire for most PE portfolio companies
+## Fractional beats a full time hire for most PE portfolio companies
 
-The fractional model fits PE portfolio companies better than a full-time hire, for three reasons beyond cost.
+The fractional model fits PE portfolio companies better than a full time hire, for three reasons beyond cost.
 
-**Flexibility across the hold period.** A PE hold period typically runs three to seven years. The finance needs at acquisition differ from the needs during growth, which differ from the needs at exit. A fractional CFO scales up and down with the business cycle. A full-time CFO costs the same in a quiet quarter as in a transformational one.
+**Flexibility across the hold period.** A PE hold period typically runs three to seven years. The finance needs at acquisition differ from the needs during growth, which differ from the needs at exit. A fractional CFO scales up and down with the business cycle. A full time CFO costs the same in a quiet quarter as in a transformational one.
 
 **Cross-portfolio pattern recognition.** A fractional CFO who works across multiple portfolio companies sees patterns a single-company CFO never will. They know which working capital levers work in which sectors, which reporting formats sponsors read, and which financial red flags show up in every add-on integration. Beyond Elevation operators bring this cross-portfolio intelligence to every engagement.
 
-**No exit risk.** When the hold period ends and the company is sold, a full-time CFO faces redundancy or needs to be retained at extra cost. A fractional CFO's engagement naturally concludes with the exit. The transition is built into the model, not an expensive afterthought.
+**No exit risk.** When the hold period ends and the company is sold, a full time CFO faces redundancy or needs to be retained at extra cost. A fractional CFO's engagement naturally concludes with the exit. The transition is built into the model, not an expensive afterthought.
 
 Book a call at [beyondelevation.com](https://beyondelevation.com) to run the PE Portfolio Finance Readiness Scorecard on your next acquisition before the first board meeting.
 
@@ -101,7 +101,7 @@ The ideal time is during or immediately after acquisition close. The finance fun
 
 ### What's the difference between a fractional CFO and an interim CFO for PE?
 
-An interim CFO fills a vacancy temporarily and maintains existing systems until a permanent hire arrives. A fractional CFO builds the finance function as an ongoing operator who works part-time across the full hold period. For PE portfolio companies, fractional is almost always the better model because the finance needs change across the hold period and the engagement scales with them.
+An interim CFO fills a vacancy temporarily and maintains existing systems until a permanent hire arrives. A fractional CFO builds the finance function as an ongoing operator who works part time across the full hold period. For PE portfolio companies, fractional is almost always the better model because the finance needs change across the hold period and the engagement scales with them.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

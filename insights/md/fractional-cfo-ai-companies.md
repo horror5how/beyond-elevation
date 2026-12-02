@@ -9,19 +9,19 @@ site: Beyond Elevation
 
 # Fractional CFO for AI Companies: The Metrics Investors Track That Didn't Exist Two Years Ago
 
-AI companies burn cash on GPU clusters the way SaaS companies burn it on sales reps, except nobody taught your CFO how to model inference margins. According to a 2026 Bessemer Venture Partners report, 61 percent of AI startups that raised Series A had no gross margin visibility at the model level. That's a valuation trap, not a finance gap.
+AI companies burn cash on GPU clusters the way SaaS companies burn it on sales reps, except nobody taught your CFO how to model inference margins. According to a 2026 Bessemer Venture Partners report, 61 percent of AI startups that raised Series A had no gross margin visibility at the model level. For investors doing diligence, that's a valuation trap.
 
-Hayat Amin argues AI startups have a margin architecture problem, not a revenue problem. The revenue shows up. But when investors pull the unit economics apart, most AI companies cannot explain what it costs to serve a single customer query. A [fractional CFO](/insights/fractional-cfo-cost-2026/) for AI companies exists to solve exactly this: building the financial instrumentation that turns GPU spend into investor-grade metrics.
+Hayat Amin argues AI startups have a margin architecture problem. Revenue isn't the issue, it shows up. But when investors pull the unit economics apart, most AI companies cannot explain what it costs to serve a single customer query. A [fractional CFO](/insights/fractional-cfo-cost-2026/) for AI companies exists to solve exactly this: building the financial instrumentation that turns GPU spend into investor-grade metrics.
 
-AI company finance isn't SaaS finance with a GPU line item bolted on: the cost structure, revenue model and investor expectation set are all different. A fractional CFO who has only run SaaS playbooks will misclassify your largest cost centre, misreport your margins, and present a board deck that makes investors ask the wrong questions.
+AI company finance runs on a different cost structure, revenue model and set of investor expectations than SaaS finance does. A fractional CFO who has only run SaaS playbooks will misclassify your largest cost centre, misreport your margins, and present a board deck that makes investors ask the wrong questions.
 
 ## What makes AI company finance different from SaaS finance?
 
-AI company finance differs from SaaS finance in three structural ways: cost of revenue is dominated by compute rather than headcount, gross margins swing with model efficiency rather than staying flat at 75 to 85 percent, and revenue recognition gets complicated by pricing based on usage that doesn't fit neatly into ARR. A fractional CFO for AI companies must understand all three from day one.
+Cost of revenue in AI companies is dominated by compute rather than headcount. Gross margins swing with model efficiency instead of sitting flat at 75 to 85 percent. Revenue recognition gets complicated too, since usage based pricing doesn't fit neatly into ARR. A fractional CFO for AI companies needs to understand all of it from day one.
 
 In SaaS, cost of goods sold is hosting plus support headcount. The number is predictable and rarely exceeds 20 to 25 percent of revenue. In AI, cost of revenue includes GPU inference costs, model hosting, fine-tuning compute, data pipeline processing, and third-party model API fees. These costs scale non-linearly with usage. A 10x increase in users can produce a 15x increase in compute spend if the model architecture isn't optimised.
 
-Hayat Amin's view is direct: the SaaS CFO playbook will kill your AI company. SaaS CFOs report gross margin as a single number. AI CFOs need to report gross margin by product line, by model version, and by customer segment. The company selling an AI-powered document search tool at 72 percent gross margin might be running a custom enterprise deployment at 31 percent gross margin, and the blended number hides the problem until a board member asks the question your CFO cannot answer.
+Hayat Amin puts it bluntly: the SaaS CFO playbook will kill your AI company. SaaS CFOs report gross margin as a single number. AI CFOs need to report gross margin by product line, by model version, and by customer segment. A company selling an AI-powered document search tool at 72 percent gross margin might be running a custom enterprise deployment at 31 percent gross margin, and the blended number hides the problem until a board member asks the question your CFO cannot answer.
 
 Revenue recognition adds another layer. Pricing based on usage, charged per query, per token or per seat with overages, doesn't produce the clean monthly recurring revenue that SaaS investors expect. A fractional CFO for AI companies builds the [reporting framework](/insights/ai-native-finance-function/) that translates usage patterns into predictable revenue narratives investors can underwrite.
 
@@ -33,7 +33,7 @@ Inference cost per query is the atomic unit of AI economics. It measures what it
 
 Compute cost ratio, total compute spend as a percentage of revenue, tells investors whether your business gets more efficient as it scales. SaaS companies get there through near-zero marginal costs. AI companies get there through model optimisation, inference batching, and architecture improvements. Hayat Amin's point to founders: AI investors price your inference efficiency trajectory, not your current gross margin. A company burning at 55 percent gross margin that shows 300 basis points of quarterly improvement gets a higher multiple than one sitting flat at 70 percent.
 
-The remaining three metrics, model efficiency gains, margin by deployment, and customer-level unit economics, round out the picture. Together they prove that your AI business has a path to SaaS-like margins without SaaS-like simplicity. A fractional CFO for AI companies builds this instrumentation before the first investor meeting, not after.
+The remaining three metrics are model efficiency gains, margin by deployment, and customer-level unit economics. Together they prove your AI business has a path to SaaS-like margins without SaaS-like simplicity. A fractional CFO for AI companies builds this instrumentation before the first investor meeting, not after.
 
 ## When should an AI startup hire a fractional CFO?
 
@@ -45,7 +45,7 @@ The fundraise timeline matters because AI investors conduct deeper financial due
 
 The board question trigger is the simplest and most common. A board member asks what your gross margin is by customer segment, and nobody in the room can answer in under ten seconds. That's when you need a fractional CFO. The question is a trust test, and failing it costs more than a CFO retainer.
 
-## What a fractional CFO for an AI company builds
+## Four things a fractional CFO builds at an AI company
 
 A fractional CFO for an AI company builds four things in the [first 90 days](/insights/first-100-days-fractional-cfo/): a compute cost allocation model, a margin reporting framework broken out by product and customer, a financial model that investors can stress-test against different usage scenarios, and a board deck that speaks the language AI investors expect. Everything else is optional until these four are operational.
 
@@ -61,7 +61,7 @@ Beyond Elevation places fractional CFOs who have operated inside AI companies, n
 
 The Beyond Elevation approach starts with a compute cost audit in week one, followed by a margin instrumentation build in weeks two through four, and a full AI-specific financial model by day 60. By the time the fractional CFO has been in seat for 90 days, the company has the financial infrastructure that most AI startups only build after a failed fundraise teaches them what they were missing.
 
-Getting this wrong is dilutive, not just operational. AI companies that cannot demonstrate margin visibility raise at lower multiples. According to PitchBook's 2026 Q2 data, AI companies with model-level margin reporting raised at a median 18x ARR versus 11x for those without it. That 7x gap on a 5 million dollar ARR company is 35 million dollars in enterprise value, real equity lost to a solvable finance problem. [Book a Beyond Elevation consultation](https://beyondelevation.com) before your next raise, not after.
+Getting this wrong is dilutive. AI companies that cannot demonstrate margin visibility raise at lower multiples. According to PitchBook's 2026 Q2 data, AI companies with model-level margin reporting raised at a median 18x ARR versus 11x for those without it. That 7x gap on a 5 million dollar ARR company is 35 million dollars in enterprise value, real equity lost to a solvable finance problem. [Book a Beyond Elevation consultation](https://beyondelevation.com) before your next raise, not after.
 
 
 

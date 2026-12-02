@@ -13,17 +13,17 @@ IP strategy for CEOs is the gap between what a company owns and what a company e
 
 This is the 20-minute briefing that closes the gap: what your company owns, what it is worth, what it should be earning, and the single decision that changes all three.
 
-## Why Does IP Strategy Matter to a CEO?
+## Why does IP strategy matter to a CEO?
 
 IP strategy matters to a CEO because intellectual property directly drives three numbers that determine company value: exit multiple, defensibility score in investor diligence, and licensing revenue potential. A CEO who ignores IP is ignoring the largest asset class on the balance sheet. Companies with patents are 10.2 times more likely to secure early-stage funding, and IP-protected companies exit at multiples 24 to 41 percent higher than unprotected peers.
 
-The mistake most CEOs make is treating IP as a legal function. It is not. It is a business function that happens to involve legal instruments. When IP reports to the general counsel, it gets filed, maintained, and forgotten. When IP reports to the CEO or a Chief IP Officer, it gets monetised, structured, and leveraged in every negotiation from fundraising to M&A.
+Most CEOs treat IP as a legal function. It is not, it is a business function that happens to involve legal instruments. If IP reports to the general counsel, it gets filed, maintained, and forgotten. If it reports to the CEO or a Chief IP Officer, it gets monetised, structured, and put to work in every negotiation from fundraising to M&A.
 
 Hayat Amin argues that the worst thing a CEO can do is delegate IP entirely to outside counsel. Outside counsel bills by the hour and files by the page. Neither incentive aligns with building a portfolio that generates revenue. The CEO does not need to understand claim construction or prosecution strategy. The CEO needs to know three things: what the company owns, what it is worth, and what it should be earning.
 
-## What Intellectual Property Does Your Company Actually Own?
+## What intellectual property does your company own?
 
-Most companies own four to six types of protectable IP, and the CEO can name one or two at best. The full inventory includes patents, trade secrets, proprietary data, copyrighted code, trademarks, documented processes, and proprietary training methodologies. Hayat Amin's CEO IP Audit — a five-question diagnostic Beyond Elevation runs in the first meeting with every new client — consistently uncovers 30 to 60 percent more protectable assets than the CEO expected.
+Most companies own four to six types of protectable IP, and the CEO can name one or two at best. The full inventory includes patents, trade secrets, proprietary data, copyrighted code, trademarks, documented processes, and proprietary training methodologies. Hayat Amin's CEO IP Audit, a five-question diagnostic Beyond Elevation runs in the first meeting with every new client, consistently uncovers 30 to 60 percent more protectable assets than the CEO expected.
 
 The five questions in the audit:
 
@@ -37,7 +37,7 @@ The five questions in the audit:
 
 **5. What have you built that you could license to a non-competitor?** This is the revenue question most CEOs never ask. If your technology solves a problem in one industry, it usually solves an adjacent problem in another. Licensing optionality is where IP strategy turns from cost centre to revenue line.
 
-## How Is Unmanaged IP Costing You Money Right Now?
+## How is unmanaged IP costing you money right now?
 
 Unmanaged IP costs money in three ways: missed revenue, lower valuations, and preventable risk. The average technology company with more than 10 granted patents leaves between &pound;200K and &pound;1.2M in annual licensing revenue on the table because nobody has mapped the portfolio against the market. Hayat Amin proved this at scale: restructuring a portfolio of patents into licensable clusters turned a dormant filing cabinet into eight figures of recurring royalty revenue.
 
@@ -45,9 +45,9 @@ Unmanaged IP costs money in three ways: missed revenue, lower valuations, and pr
 
 **Lower valuations.** Investors and acquirers discount companies with weak or disorganised IP. The diligence question is not &ldquo;do you have patents?&rdquo; It is &ldquo;do you have a strategy?&rdquo; A portfolio of 20 patents with no licensing history, no claim charts, and no competitive mapping is worth less than a portfolio of five patents with a documented licensing programme and revenue history.
 
-**Preventable risk.** Without a formal trade secret programme, your most valuable know-how walks out the door with every departing employee. Without freedom-to-operate analysis, you are one cease-and-desist letter from a product redesign. These risks are entirely preventable with basic IP hygiene that most companies never implement because nobody owns the function.
+**Preventable risk.** Without a formal trade secret programme, your most valuable know-how walks out the door with every departing employee. Without freedom-to-operate analysis, you are one cease-and-desist letter from a product redesign. These risks are preventable with basic IP hygiene that most companies never implement because nobody owns the function.
 
-## What Should a CEO's IP Checklist Look Like?
+## What should a CEO's IP checklist look like?
 
 A CEO's IP checklist should contain exactly seven items, reviewed quarterly. The list takes 20 minutes to review and covers every decision a CEO needs to make about intellectual property without getting buried in legal detail.
 
@@ -55,7 +55,7 @@ A CEO's IP checklist should contain exactly seven items, reviewed quarterly. The
 
 **2. All IP is assigned to the company.** Every founder, employee, and contractor has signed an IP assignment agreement. Gaps here kill M&A deals outright.
 
-**3. Trade secrets are classified and controlled.** Sensitive information is documented, access is restricted, and employees sign NDAs that actually describe what is confidential rather than using boilerplate language.
+**3. Trade secrets are classified and controlled.** Sensitive information is documented, access is restricted, and employees sign NDAs that describe what is confidential rather than using boilerplate language.
 
 **4. The patent portfolio is mapped to revenue.** Every patent should be linked to a product, a market, or a licensing opportunity. Patents that protect nothing commercially relevant should be abandoned to save maintenance fees.
 
@@ -67,15 +67,15 @@ A CEO's IP checklist should contain exactly seven items, reviewed quarterly. The
 
 Hayat Amin reminds founders that investors now run IP diligence before the second partner meeting. A CEO who cannot walk through these seven items in a board setting is signalling to investors that the IP function has no owner.
 
-## When Does a CEO Need a Chief IP Officer?
+## When does a CEO need a Chief IP Officer?
 
-A CEO needs a Chief IP Officer when IP has become a material asset that nobody is managing as one. The threshold is straightforward: if the company has more than five granted patents, generates or could generate licensing revenue, is preparing for a funding round or exit, or operates in a sector where IP is a primary competitive differentiator, the CEO needs a CIPO. A fractional Chief IP Officer from Beyond Elevation costs a fraction of a full-time hire and delivers the same strategic output: portfolio structure, licensing programmes, valuation support, and board-level IP reporting.
+A CEO needs a Chief IP Officer when IP has become a material asset that nobody is managing as one. The threshold is straightforward: more than five granted patents, licensing revenue that exists or could exist, a funding round or exit on the horizon, or a sector where IP is a primary competitive differentiator. Hit any of those and the CEO needs a CIPO. A fractional Chief IP Officer from Beyond Elevation costs far less than hiring one full time, and delivers the same portfolio structure, licensing programmes, valuation support and board-level IP reporting.
 
-The alternative is what Hayat Amin calls the &ldquo;general counsel trap.&rdquo; The GC is asked to manage IP alongside employment law, compliance, contracts, and regulatory matters. IP gets the residual bandwidth, which means it gets filed but never monetised, maintained but never structured, and reported but never analysed. A Chief IP Officer exists to do one thing: turn intellectual property into measurable business value.
+The alternative is what Hayat Amin calls the &ldquo;general counsel trap.&rdquo; The GC is asked to manage IP alongside employment law, compliance, contracts, and regulatory matters. IP gets whatever bandwidth is left, so it's filed but not monetised, maintained but not structured, reported but not analysed. A Chief IP Officer has one job: turn intellectual property into measurable business value.
 
 In one engagement, a CEO discovered during a pre-exit IP audit that the company held data assets worth &pound;4M that had never been classified, valued, or protected. The acquirer's diligence team found them first. The CEO spent three months documenting what should have been documented from day one, delayed the exit by a full quarter, and left at least &pound;1.5M on the table because the data had no licensing history or provenance trail. A CIPO would have caught this in the first 90 days.
 
-Beyond Elevation places fractional Chief IP Officers who build, structure, and monetise IP portfolios from the inside. If you are a CEO who cannot answer the five audit questions above, that is the gap a CIPO closes. [Book a consultation](https://beyondelevation.com) and find out what your IP is actually worth.
+Beyond Elevation places fractional Chief IP Officers who build, structure, and monetise IP portfolios from the inside. If you are a CEO who cannot answer the five audit questions above, that is the gap a CIPO closes. [Book a consultation](https://beyondelevation.com) and find out what your IP is worth.
 
 
 
@@ -93,7 +93,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### How much does a fractional Chief IP Officer cost?
 
-A fractional CIPO typically costs between &pound;3,000 and &pound;8,000 per month depending on portfolio size, industry complexity, and the scope of licensing work. That is 20 to 30 percent of a full-time IP executive salary for the same strategic output.
+A fractional CIPO typically costs between &pound;3,000 and &pound;8,000 a month, depending on portfolio size, industry complexity, and the scope of licensing work. That's 20 to 30 percent of what a full-time IP executive would cost, for the same output.
 
 ### Can a CEO manage IP strategy without a CIPO?
 
@@ -105,7 +105,7 @@ A CIPO runs a full IP audit in the first 30 days: inventory every asset, verify 
 
 ### How often should a CEO review IP strategy?
 
-Quarterly. The seven-item checklist above takes 20 minutes per quarter and ensures IP stays on the board agenda rather than buried in the legal department.
+Quarterly. The seven-item checklist above takes 20 minutes a quarter and keeps IP on the board agenda instead of buried in the legal department.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

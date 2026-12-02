@@ -13,7 +13,7 @@ An AI vendor evaluation checklist is 10 questions you ask every vendor before yo
 
 Hayat Amin wrote this. He spent twenty years as a technology CFO, sold three companies, and now builds AI operations inside companies as a forward deployed engineer, so he's sat on both sides of the vendor table: signing the contract, then making the thing work in the systems a company already runs.
 
-## Why the vendor choice matters more than the model
+## Vendor choice matters more than model choice
 
 MIT's NANDA initiative published "The GenAI Divide: State of AI in Business 2025", built on 150 interviews with leaders, a survey of 350 employees and 300 public AI deployments. Fortune's write up quotes its headline: a 95% failure rate for enterprise AI solutions. The same report found that tools bought from specialised vendors, together with partnerships, succeed about 67% of the time, while internal builds succeed only a third as often.
 
@@ -43,7 +43,7 @@ Get the price in the unit that grows with you: per seat, per task, per conversat
 
 ### 6. Where does our data go, and is it used to train anything?
 
-Ask four plain things. Is our data used to train your models or anyone else's? How long do you keep it? Where is it stored? Can we have the SOC 2 report? The AICPA, which sets SOC 2, lists five trust services criteria it can cover: security, availability, processing integrity, confidentiality and privacy. Read which ones the report covers. A vendor that sends a one page "security overview" instead of the report hasn't answered the question.
+Ask four plain things. Is our data used to train your models or anyone else's? How long do you keep it? Where is it stored? Can we have the SOC 2 report? The AICPA, which sets SOC 2, lists five trust services criteria it can cover: security, availability, processing integrity, confidentiality and privacy. Read which ones the report covers. A vendor that sends a one-page "security overview" instead of the report hasn't answered the question.
 
 ### 7. How will we know it's working?
 
@@ -51,7 +51,7 @@ Agree the number before you go live, and measure it before you switch anything o
 
 ### 8. What's your answer on governance?
 
-You don't need a 40 page policy to ask this. NIST released its AI Risk Management Framework 1.0 on 26 January 2023, built on four functions: govern, map, measure and manage. It added a generative AI profile, NIST AI 600-1, on 26 July 2024. Ask the vendor how its product supports each of the four in your use: who approves a change to the model or prompt, how errors get logged, how a person overrides the AI. A vendor selling into US companies should know the framework by name.
+You don't need a 40-page policy to ask this. NIST released its AI Risk Management Framework 1.0 on 26 January 2023, built on four functions: govern, map, measure and manage. It added a generative AI profile, NIST AI 600-1, on 26 July 2024. Ask the vendor how its product supports each of the four in your use: who approves a change to the model or prompt, how errors get logged, how a person overrides the AI. A vendor selling into US companies should know the framework by name.
 
 ### 9. If we leave, what do we keep?
 
@@ -77,7 +77,7 @@ This part is our rule of thumb, not a standard. Score each question 0 for no ans
 
 - Take the top scorer to a 2 week trial on your data and measure the number you agreed in question 7.
 
-Most companies can do steps 1 to 4 in a week. Where it stalls is step 2, when the list runs to 4 or 5 systems nobody owns end to end, or at step 5, when the vendor needs someone on your side who can build the connections and judge the output. That's when the job is bigger than a weekend fix and you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in to pick the vendor, connect it to the stack they already run and hand it over working, and he does that work himself through Beyond Elevation.
+Most companies can do steps 1 to 4 in a week. It stalls at step 2, when the list runs to 4 or 5 systems nobody owns end to end, or at step 5, when the vendor needs someone on your side who can build the connections and judge the output. That's when the job is bigger than a weekend fix and you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in to pick the vendor, connect it to the stack they already run and hand it over working, and he does that work himself through Beyond Elevation.
 
 For a sense of the alternative, the Bureau of Labor Statistics puts the May 2025 median annual wage for software developers at $135,980, for data scientists at $120,230 and for database architects at $139,500. Beyond Elevation's fractional engagement starts from $5,800 a month for 1 to 2 days a week, with no notice period, and a two week AI audit is $3,000 fixed. The client keeps the code, agents, accounts and docs. The details are at [beyondelevation.com/fde](/fde), and if the stuck part is a pilot rather than a purchase, [why most AI pilots fail](/insights/why-do-most-ai-pilots-fail/) and the [AI implementation checklist](/insights/ai-implementation-checklist/) pick up where this one ends.
 
