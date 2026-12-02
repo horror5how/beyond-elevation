@@ -817,6 +817,14 @@ ul.logorow{display:flex;flex-wrap:wrap;align-items:center;justify-content:center
 .fq-who{margin:28px 0 0;display:grid;gap:2px}
 .fq-who b{font-size:15.5px}
 .fq-who span{font-size:13.5px;color:var(--mute)}
+.fq-bw{filter:grayscale(1) contrast(1.05)}
+.fq-win{margin-top:32px;padding:22px 24px;border-radius:18px;max-width:560px;
+  background:linear-gradient(120deg,#eef0ff 0%,#fff1ea 100%);border:1px solid rgba(95,99,255,.18)}
+.fq-win-logos{display:flex;align-items:center;gap:18px;margin-bottom:12px}
+.fq-win-gr{height:26px;width:auto}
+.fq-win-st{height:46px;width:auto}
+.fq-win p{margin:0;font-size:16px;line-height:1.45;color:var(--ink)}
+.fq-win b{background:linear-gradient(90deg,#5F63FF,#FA5F35);-webkit-background-clip:text;background-clip:text;color:transparent}
 .conveyor{margin-top:clamp(48px,6vw,80px);border-top:1px solid var(--line);background:#fff;overflow:hidden;padding:18px 0}
 .conv-track{display:flex;gap:14px;width:max-content;animation:convmove 55s linear infinite}
 .conveyor:hover .conv-track{animation-play-state:paused}
