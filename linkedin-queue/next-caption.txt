@@ -1,20 +1,15 @@
-Most UK founders take £12,570 salary.
+You signed up for 6 AI tools this year.
 
-After April 2025, that is costing your company £1,135 in employer NIC it does not have to pay.
+Clause 7.3 in each contract may licence your proprietary data to the vendor.
 
-The employer NIC threshold dropped to £5,000.
-Your company now pays 15% on every £1 of salary above that.
+73% of enterprise AI vendor agreements include a training data rights clause by default.
 
-The fix is simple.
+Your customer data, financial models, and product roadmaps are in their training set.
 
-Take £6,396 salary to protect your NI credit.
-Add a company pension contribution up to £60,000.
-No employer NIC. Full corporation tax deduction.
-No income tax until you draw it.
+The fix takes 15 minutes at contract negotiation.
 
-Net saving per director: up to £3,800 a year.
+Add two lines: data ownership stays with you, training rights excluded.
 
-Most accountants set this up once in April and move on.
-A fractional CFO models it every quarter.
+After signature, you have no leverage.
 
-#FractionalCFO #UKTax #FounderFinance
+#IP #AIOperations #FractionalCFO
