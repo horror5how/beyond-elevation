@@ -1,15 +1,18 @@
-You signed up for 6 AI tools this year.
+Most companies will spend January firefighting the AI tools they rushed in Q4.
 
-Clause 7.3 in each contract may licence your proprietary data to the vendor.
+Before 31 December, run this 4-question AI ops audit.
 
-73% of enterprise AI vendor agreements include a training data rights clause by default.
+Which agents are running without a human checkpoint?
 
-Your customer data, financial models, and product roadmaps are in their training set.
+Which tasks has nobody reviewed in 30 days?
 
-The fix takes 15 minutes at contract negotiation.
+Which tools are you paying for that your team stopped using in October?
 
-Add two lines: data ownership stays with you, training rights excluded.
+Where did AI create new work instead of removing it?
 
-After signature, you have no leverage.
+83% of AI deployments have no formal review process.
+The average company wastes £7,200 a month on abandoned tools.
 
-#IP #AIOperations #FractionalCFO
+Answer these now. Or hire in February.
+
+#AIOperations #AIStrategy #FractionalCFO
