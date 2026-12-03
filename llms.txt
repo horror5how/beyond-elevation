@@ -648,5 +648,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How Much Does a Fractional CFO Cost in the UK in 2026? Day Rates, Retainers and When You Need One](https://beyondelevation.com/insights/fractional-cfo-cost-uk-2026) — /insights/md/fractional-cfo-cost-uk-2026.md
 - [Most Patent Licensing Deals Are Lost Before the First Meeting. These 7 Clauses Decide Who Wins.](https://beyondelevation.com/insights/patent-licensing-negotiation-7-clauses) — /insights/md/patent-licensing-negotiation-7-clauses.md
 - [Is an AI automation agency worth it? A 5 point test with real prices](https://beyondelevation.com/insights/is-ai-automation-agency-worth-it) — /insights/md/is-ai-automation-agency-worth-it.md
+- [IP Strategy for Logistics Tech: Five Patent Categories That Turn Operational Efficiency Into a Defensible Moat](https://beyondelevation.com/insights/ip-strategy-logistics-supply-chain-tech) — /insights/md/ip-strategy-logistics-supply-chain-tech.md
 
 > Full blog content available at /llms-full.txt

@@ -10967,3 +10967,17 @@ Two firms that print their prices show the spread. XRAY charges $250 an hour, so
 n8n Lab sits at both ends too. A cloud setup is $1
 
 ---
+
+## IP Strategy for Logistics Tech: Five Patent Categories That Turn Operational Efficiency Into a Defensible Moat
+
+URL: https://beyondelevation.com/insights/ip-strategy-logistics-supply-chain-tech
+
+Your routing algorithm just cut delivery costs by 14 percent. Your competitor just patented the same approach. You now have 18 months before you are designing around their claims — or paying royalties on technology you built first. According to the World Intellectual Property Organization, logistics-related patent filings grew 34 percent between 2023 and 2025, the fastest growth rate outside AI and biotech. Hayat Amin argues that logistics and supply chain tech companies sit on more patentable IP than most pure software companies — and protect less of it. The gap between what logistics founders build and what they file is where competitors, acquirers, and patent assertion entities find their leverage.
+
+IP strategy for logistics tech is not an afterthought. It is the difference between a defensible platform and a feature set anyone can replicate in two engineering sprints. This guide breaks down the five patent categories every logistics and supply chain company should evaluate, the filing timeline that matches funding milestones, and the investor lens that prices defensibility into your multiple.
+
+## Why Do Most Logistics Tech Companies Ignore IP Strategy?
+
+Most logistics tech companies ignore IP strategy because founders assume their value is in execution speed, not protectable technology. They are wrong. The operational algorithms, data pipelines, and hardware-software integrations that drive logistics platforms are among the most patentable assets in enterprise tech — and 
+
+---
