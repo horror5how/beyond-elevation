@@ -10835,13 +10835,13 @@ URL: https://beyondelevation.com/insights/fractional-executive-vs-internal-promo
 
 A fractional executive costs £3,000 to £8,000 per month and delivers work the board can use from week one. An internal promotion costs the salary uplift, a six-to-eighteen-month learning curve, a backfill hire for the vacated role, and a 40 percent chance it fails entirely. According to a 2025 Heidrick & Struggles leadership transitions study, 40 percent of internally promoted executives underperform or exit within 18 months. Hayat Amin argues this is the most predictable failure in company scaling, and the most avoidable.
 
-Your senior manager's talent isn't the issue. What matters is whether they've operated at the altitude the C-suite demands: board communication, investor fluency, cross-functional authority, and the pattern recognition that only comes from having done it before. Most haven't. The fractional executive vs internal promotion decision turns on that one fact.
+Whether your senior manager has operated at the altitude the C-suite demands matters more than their talent: board communication, investor fluency, cross-functional authority, and the pattern recognition that only comes from having done it before. Most haven't. The fractional executive vs internal promotion decision turns on that one fact.
 
 ## Why does internal promotion fail at the C-suite level?
 
 Internal promotion fails at the C-suite level because the skills that make someone an excellent functional manager, deep domain expertise, team leadership, process execution, are not the skills that define an effective C-suite operator. Board-level communication, capital allocation, investor management, and cross-functional decision authority all need experience that internal managers rarely build before the promotion lands on their desk.
 
-A senior finance manager who runs clean month end closes isn't automatically qualified to manage a board pack
+A senior finance manager who runs clean month end closes isn't automatically qualified to manage a board pack, negotiate wit
 
 ---
 
@@ -10873,9 +10873,9 @@ This is the 20-minute briefing that closes the gap: what your company owns, what
 
 ## Why does IP strategy matter to a CEO?
 
-IP strategy matters to a CEO because intellectual property directly drives three numbers that determine company value: exit multiple, defensibility score in investor diligence, and licensing revenue potential. A CEO who ignores IP is ignoring the largest asset class on the balance sheet. Companies with patents are 10.2 times more likely to secure early-stage funding, and IP-protected companies exit at multiples 24 to 41 percent higher than unprotected peers.
+IP strategy matters to a CEO because intellectual property drives three numbers that determine company value: exit multiple, defensibility score in investor diligence, and licensing revenue potential. A CEO who ignores IP is ignoring the largest asset class on the balance sheet. Companies with patents are 10.2 times more likely to secure early-stage funding, and IP-protected companies exit at multiples 24 to 41 percent higher than unprotected peers.
 
-Most CEOs treat IP as a legal function. It is not, it is a business function that happens to involve legal instruments. If IP reports to the general counsel, it gets filed, maintained, and forgotten. If it reports to the CEO or a Chief IP Offic
+Most CEOs treat IP as a legal function. It is a business function that happens to involve legal instruments. If IP reports to the general counsel, it gets filed, maintained and forgotten. If it reports to the CEO or a Chief IP Officer, it gets monetised
 
 ---
 
@@ -10901,11 +10901,11 @@ URL: https://beyondelevation.com/insights/specialist-vs-generalist-fractional-ex
 
 A specialist fractional executive brings decade-deep expertise in one function and delivers results faster than anyone else you could hire for that specific problem. A generalist fractional executive covers multiple functions, connects departments, and fills the leadership vacuum when a company outgrows its founder but cannot yet afford a full C-suite. Picking the wrong type costs you two quarters of wasted runway.
 
-According to the Society for Human Resource Management, the average cost of a wrong executive hire exceeds $240,000 once you include lost productivity, re-hiring, and opportunity cost. With fractional executives, the financial exposure is lower — typical retainers run $10,000 to $25,000 per month — but the time cost is identical. Hayat Amin, who has built and placed fractional C-suite operators across tech, IP-heavy, and AI-native companies on three continents, argues that the mismatch starts before the first interview: "Companies write a role description when they should be writing a problem description. A fractional CFO who has taken three companies through Series B is a completely different operator from one who has built a finance function from zero. Same title. Different hire."
+According to the Society for Human Resource Management, the average cost of a wrong executive hire exceeds $240,000 once you include lost productivity, re-hiring, and opportunity cost. With fractional executives, the financial exposure is lower, typical retainers run $10,000 to $25,000 per month, but the time cost is identical. Hayat Amin, who has built and placed fractional C-suite operators across tech, IP-heavy, and AI-native companies on three continents, argues that the mismatch starts before the first interview: "Companies write a role description when they should be writing a problem description. A fractional CFO who has taken three companies through Series B is a completely different operator from one who has built a finance function from zero. Same title. Different hire."
 
-## What Is the Difference Between a Specialist and a Generalist Fractional Executive?
+## What is the difference between a specialist and a generalist fractional executive?
 
-A specialist fractional executive has built the same function, solved the same problem, or operated in the same industry across multiple companies. A generalist has breadth across finance, operation
+A specialist fractional executive has built the same function, solved the same problem, or operated in the same industry across multiple companies. A generalist has breadth across finance, operations,
 
 ---
 
@@ -10917,7 +10917,7 @@ A fractional CFO in the UK costs roughly £800 to £1,400 a day in 2026. One day
 
 I'm Hayat Amin, a CFO, CEO and AI operations expert, and I run Beyond Elevation. Founders ask me the cost question every week, usually second. The first question is whether they need a CFO at all. This piece answers both, with the numbers and where they come from.
 
-## What a fractional CFO costs in the UK in 2026
+## Fractional CFO costs in the UK in 2026
 
 How you buy itTypical costSource
 
@@ -10926,11 +10926,11 @@ One day a week£3,000 to £5,500 a monthVitori, January 2026
 Two days a week£6,000 to £10,500 a monthVitori, January 2026
 Recent recruiter briefs, all-in£700 to £1,500 a dayFD Capital
 
-Three things move the number. Investors on the cap table add 15 to 25 per cent, because board packs and investor reporting make the job harder. London adds around 10 to 20 per cent, though that premium is shrinking now most of the work is remote. A crisis, a broken finance function or a cash squeeze pushes the rate to the top of the range, because the first months are full-time thinking squeezed into part-time days.
+Three things move the number. Investors on the cap table add 15 to 25 per cent, because board packs and investor reporting make the job harder. London adds around 10 to 20 per cent, though that premium is shrinking now most of the work is remote. A crisis, a broken finance function or a cash squeeze pushes the rate to the top of the range, because the first months need a full week of thinking squeezed into one or two days.
 
-## What a full-time CFO costs instead
+## Hiring a CFO full time instead
 
-FD Capital puts a full-
+FD Capital puts a permanent
 
 ---
 
@@ -10938,15 +10938,15 @@ FD Capital puts a full-
 
 URL: https://beyondelevation.com/insights/patent-licensing-negotiation-7-clauses
 
-Patent licensing negotiation is where most founders give away the deal. According to the Licensing Executives Society (LES, 2025 Annual Survey), 68 percent of first-time licensors accept terms that undervalue their portfolio by 30 percent or more. The reason is not weak patents. It is weak contracts. Hayat Amin argues that the seven clauses below decide who captures the value in a patent licensing deal — and most founders never negotiate any of them.
+Patent licensing negotiation is where most founders give away the deal. According to the Licensing Executives Society (LES, 2025 Annual Survey), 68 percent of licensors accept terms on their first deal that undervalue their portfolio by 30 percent or more. That comes down to weak contracts rather than weak patents. Hayat Amin argues the seven clauses below decide who captures the value in a patent licensing deal, and most founders never negotiate any of them.
 
-The standard advice — hire a patent attorney, send a licensing letter, negotiate the royalty rate — misses the structural terms that determine whether a licensing programme generates a one-time payment or a decade of compounding revenue. [The step-by-step licensing process](/insights/how-to-license-patents-step-by-step/) matters. But the clauses inside the agreement matter more.
+The standard advice, hire a patent attorney, send a licensing letter, negotiate the royalty rate, misses the structural terms that decide whether a licensing programme generates a single payment or a decade of compounding revenue. [The step-by-step licensing process](/insights/how-to-license-patents-step-by-step/) matters. But the clauses inside the agreement matter more.
 
-## What Makes Patent Licensing Negotiation Different From Every Other Deal?
+## What makes patent licensing negotiation different from every other deal?
 
-Patent licensing negotiation is a contract where one side holds a legal monopoly and the other side holds market access. That asymmetry creates leverage dynamics that do not exist in standard commercial contracts. The licensor controls exclusivity. The licensee controls implementation speed. The contract decides how that asymmetry resolves over five, ten, or twenty years.
+Patent licensing negotiation is a contract where one side holds a legal monopoly and the other side holds market access. That asymmetry creates bargaining dynamics that do not exist in standard commercial contracts. The licensor controls exclusivity. The licensee controls implementation speed. The contract decides how that asymmetry resolves over five, ten, or twenty years.
 
-Unlike a one-time sale, a licensing agreement creates an ongoing economic relationship. The terms you set at signing compound — a half-point difference in royalty rate becomes millions over a decade. A missin
+Unlike a single sale, a licensing agreement creates an ongoing economic relationship. The terms you set at signing compound: a half-point difference in royalty rate becomes millions over a decade. A missi
 
 ---
 
@@ -10956,14 +10956,14 @@ URL: https://beyondelevation.com/insights/is-ai-automation-agency-worth-it
 
 An AI automation agency is worth it when you can name the process, count the hours it eats, and the agency's first year costs less than those hours. For a single workflow, a $1,000 to $2,500 fixed start usually is. A $15,000 a month retainer needs about 40 freed hours a week to pay back.
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has signed off on a lot of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He's signed off on plenty of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
 
-## What an AI automation agency sells
+## The three things an AI automation agency sells
 
 Agencies sell three things, and the price tells you which one you're buying. Hourly help, where an engineer builds alongside your team. A fixed start, where someone maps your work and plans or builds the first automations. Or a monthly service, where the agency designs, builds and maintains the whole thing.
 
 Two firms that print their prices show the spread. XRAY charges $250 an hour, sold as 4 hours for $1,000 or 20 hours for $5,000, and refunds the first hour if it makes no progress. Its Solution Design Sprint is $2,500 fixed over 2 weeks. Its done for you service starts with a $15,000 Solution Design month, then Workflow Transformation at $15,000 a month on a 3 month minimum, and maintenance from $2,500 a month on an annual term.
 
-n8n Lab sits at both ends too. A cloud setup is $1,000 one off, with 5 starter w
+n8n Lab sits at both ends too. A cloud setup is $1
 
 ---

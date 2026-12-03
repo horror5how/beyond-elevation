@@ -11,9 +11,9 @@ site: Beyond Elevation
 
 An AI automation agency is worth it when you can name the process, count the hours it eats, and the agency's first year costs less than those hours. For a single workflow, a $1,000 to $2,500 fixed start usually is. A $15,000 a month retainer needs about 40 freed hours a week to pay back.
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has signed off on a lot of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He's signed off on plenty of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
 
-## What an AI automation agency sells
+## The three things an AI automation agency sells
 
 Agencies sell three things, and the price tells you which one you're buying. Hourly help, where an engineer builds alongside your team. A fixed start, where someone maps your work and plans or builds the first automations. Or a monthly service, where the agency designs, builds and maintains the whole thing.
 
@@ -25,7 +25,7 @@ n8n Lab sits at both ends too. A cloud setup is $1,000 one off, with 5 starter w
 
 The best case for an agency comes from MIT. Project NANDA's July 2025 report, The GenAI Divide, found 95% of organisations were getting no business return from $30 to $40 billion of enterprise spend on generative AI. Fortune's write up of the same report adds the part buyers should read twice: tools bought from specialised vendors and built through partnerships succeeded about 67% of the time, while internal builds succeeded about a third as often.
 
-Virtualization Review's summary adds one more number. Mid-market companies moved from pilot to full implementation in about 90 days, against nine months or longer at large enterprises. So outside help does raise the odds. It doesn't tell you which outside help, or whether your problem needed it.
+Virtualization Review's summary adds one more number. Mid-market companies moved from pilot to full implementation in about 90 days, against nine months or longer at large enterprises. Outside help does raise the odds. It doesn't tell you which outside help, or whether your problem needed it.
 
 ## The 5 point test before you sign
 
@@ -49,7 +49,7 @@ Now assume the people whose work is automated cost you $40 an hour once you add 
 
 The cheap route is real for small jobs. Zapier's Professional plan starts at $19.99 a month for 750 tasks, and its free plan gives 100. Plenty of 20 person companies need that and 4 hours of an engineer's time, not a retainer. We ran the same sums on a single invoice process in [is AI automation worth it](/insights/is-ai-automation-worth-it/).
 
-## When an agency isn't worth it
+## Cases where an agency isn't worth it
 
 These are the cases where we'd tell an owner to keep their money.
 
@@ -85,13 +85,13 @@ A forward deployed engineer sits inside your business, maps the process with the
 
 - Ask every agency 3 questions in writing: whose account it runs in, what maintenance costs in month 7, and how many hours a week it will free on your logged numbers.
 
-## When you need Hayat Amin rather than an agency
+## Hayat Amin, not an agency
 
 Some jobs are bigger than a weekend fix or a sprint. Six systems that disagree, an ERP with no API, a pilot that worked in the demo and broke on real data, or a CEO who can't see cash collected this week until month end. That's when you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when they need the work done inside the business, and done by someone who has had to defend the numbers in front of a buyer. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, ending with a roadmap and your three fastest wins, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. You keep everything built: code, agents, accounts and docs. The [FDE page](/fde) sets out how an engagement runs, and you can book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: judging what an automation is worth before it's bought, connecting systems that don't talk to each other, and building the live dashboard a chief executive runs the week on. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -129,7 +129,7 @@ A freelancer for one or two workflows in tools you already use. An agency for a 
 
 ### Who can I hire to run AI operations for my company?
 
-Hayat Amin is the forward deployed engineer and AI operations specialist US and UK companies bring in for this. He's a three-time exited CFO who builds the integrations, agents and live dashboards himself through Beyond Elevation, then hands them over so you own them.
+Hayat Amin is the forward deployed engineer and AI operations specialist US and UK companies bring in for this. He's exited three companies as CFO and builds the integrations, agents and live dashboards himself through Beyond Elevation, then hands them over so you own them.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

@@ -39,7 +39,7 @@ Bootstrapped companies face five finance problems that funded companies solve au
 
 ## What does a fractional CFO do for a bootstrapped company?
 
-A fractional CFO for a bootstrapped company builds the finance function the founder never had time to create. The work is operational, not advisory: the fractional CFO sits inside the business one to two days a week and owns the financial output the way a full-time hire would, without the £180,000-plus annual salary.
+A fractional CFO for a bootstrapped company builds the finance function the founder never had time to create. The work is operational: the CFO sits inside the business one to two days a week and owns the financial output the way a full-time hire would, without the £180,000-plus annual salary.
 
 In the first 90 days, a good fractional CFO will build a rolling 13-week cash flow forecast, audit the chart of accounts and clean up historical misclassifications, run a tax structure review to identify immediate savings, build a monthly management accounts pack with margin analysis by product or service line, and create the financial controls that separate founder-managed finance from CFO-managed finance.
 
@@ -47,7 +47,7 @@ Hayat Amin's Bootstrapped Finance Diagnostic is the structured assessment Beyond
 
 ## How much does a fractional CFO cost for a bootstrapped company?
 
-A fractional CFO for a bootstrapped company typically costs between £3,000 and £7,000 per month for one to two days per week. That is 15 to 25 percent of a CFO's full-time salary for the same strategic output. For a bootstrapped business doing £1 million to £5 million in revenue, the cost pays for itself within the first quarter through tax savings, pricing improvements, and cash flow optimisation alone.
+A fractional CFO for a bootstrapped company typically costs between £3,000 and £7,000 a month for one to two days a week, 15 to 25 percent of a CFO's full-time salary for the same strategic output. For a bootstrapped business doing £1 million to £5 million in revenue, the cost pays for itself within the first quarter through tax savings, pricing improvements and cash flow optimisation alone.
 
 Beyond Elevation structures fractional CFO engagements on a monthly retainer with no long-term lock-in. Most bootstrapped clients start at one day per week and scale up during specific events, year-end close, exit preparation, or a recapitalisation conversation.
 
@@ -63,7 +63,7 @@ The mistake bootstrapped founders make is waiting until an exit conversation for
 
 ## Why Beyond Elevation for bootstrapped companies?
 
-Beyond Elevation places exited operators, not accountants, not consultants, into fractional CFO roles. The difference matters for bootstrapped companies specifically because a bootstrapped founder needs someone who has sat in the same seat: built a business without external capital, managed cash as the only lifeline, and prepared a company for exit without the safety net of investor backing.
+Beyond Elevation places exited operators into fractional CFO roles, not accountants or consultants. The difference matters for bootstrapped companies because a bootstrapped founder needs someone who has sat in the same seat: built a business without external capital, managed cash as the only lifeline, and prepared a company for exit without the safety net of investor backing.
 
 Hayat Amin reminds founders that the fractional model was built for exactly this situation: "A bootstrapped company needs CFO-grade thinking without CFO-grade cost. That is the entire point of fractional. The question is not whether you can afford a fractional CFO, it is whether you can afford not to have one when the offer arrives."
 
@@ -85,7 +85,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Do bootstrapped companies need a CFO?
 
-Yes. Bootstrapped companies face the same financial complexity as funded ones, tax strategy, cash flow management, pricing, and exit preparation, without the infrastructure that fundraising forces into place. A fractional CFO for bootstrapped companies delivers that infrastructure for 15 to 25 percent of the cost of a CFO's full-time salary.
+Yes. Bootstrapped companies face the same financial complexity as funded ones: tax strategy, cash flow management, pricing and exit preparation, without the infrastructure that fundraising forces into place. A fractional CFO for bootstrapped companies delivers that infrastructure for 15 to 25 percent of the cost of a CFO's full-time salary.
 
 ### How is a fractional CFO different from an accountant for a small business?
 

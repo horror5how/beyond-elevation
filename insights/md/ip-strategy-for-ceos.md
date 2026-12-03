@@ -15,11 +15,11 @@ This is the 20-minute briefing that closes the gap: what your company owns, what
 
 ## Why does IP strategy matter to a CEO?
 
-IP strategy matters to a CEO because intellectual property directly drives three numbers that determine company value: exit multiple, defensibility score in investor diligence, and licensing revenue potential. A CEO who ignores IP is ignoring the largest asset class on the balance sheet. Companies with patents are 10.2 times more likely to secure early-stage funding, and IP-protected companies exit at multiples 24 to 41 percent higher than unprotected peers.
+IP strategy matters to a CEO because intellectual property drives three numbers that determine company value: exit multiple, defensibility score in investor diligence, and licensing revenue potential. A CEO who ignores IP is ignoring the largest asset class on the balance sheet. Companies with patents are 10.2 times more likely to secure early-stage funding, and IP-protected companies exit at multiples 24 to 41 percent higher than unprotected peers.
 
-Most CEOs treat IP as a legal function. It is not, it is a business function that happens to involve legal instruments. If IP reports to the general counsel, it gets filed, maintained, and forgotten. If it reports to the CEO or a Chief IP Officer, it gets monetised, structured, and put to work in every negotiation from fundraising to M&A.
+Most CEOs treat IP as a legal function. It is a business function that happens to involve legal instruments. If IP reports to the general counsel, it gets filed, maintained and forgotten. If it reports to the CEO or a Chief IP Officer, it gets monetised, structured and put to work in every negotiation from fundraising to M&A.
 
-Hayat Amin argues that the worst thing a CEO can do is delegate IP entirely to outside counsel. Outside counsel bills by the hour and files by the page. Neither incentive aligns with building a portfolio that generates revenue. The CEO does not need to understand claim construction or prosecution strategy. The CEO needs to know three things: what the company owns, what it is worth, and what it should be earning.
+Hayat Amin argues that the worst thing a CEO can do is delegate IP to outside counsel. Outside counsel bills by the hour and files by the page. Neither incentive aligns with building a portfolio that generates revenue. The CEO does not need to understand claim construction or prosecution strategy, just three things: what the company owns, what it is worth, and what it should be earning.
 
 ## What intellectual property does your company own?
 
@@ -27,15 +27,15 @@ Most companies own four to six types of protectable IP, and the CEO can name one
 
 The five questions in the audit:
 
-**1. What do you know that your competitors do not?** This surfaces trade secrets, proprietary algorithms, and unique processes. Most CEOs answer with product features. The real answer includes pricing models, supplier relationships, operational workflows, and data pipelines.
+**1. Is there something you know that your competitors do not?** This surfaces trade secrets, proprietary algorithms and unique processes. Most CEOs answer with product features, but the real answer includes pricing models, supplier relationships, operational workflows and data pipelines.
 
-**2. What data do you generate that nobody else has?** Proprietary data is the most undervalued IP category. Customer behaviour data, usage analytics, and operational telemetry often represent more defensible value than the product itself.
+**2. Do you generate data that nobody else has?** Proprietary data is the most undervalued IP category. Customer behaviour data, usage analytics and operational telemetry often carry more defensible value than the product itself.
 
-**3. What would it cost a well-funded competitor to replicate your core technology?** The answer sets a floor value for your IP portfolio. If the number is under six figures, your defensibility problem is real.
+**3. How much would it cost a well-funded competitor to replicate your core technology?** The answer sets a floor value for your IP portfolio. If the number is under six figures, you have a real defensibility problem.
 
-**4. What leaves the building when your best engineer quits?** If the answer is &ldquo;everything,&rdquo; your trade secret programme is broken. That knowledge should be documented, classified, and protected under NDA and IP assignment agreements.
+**4. How much walks out the door when your best engineer quits?** If the answer is &ldquo;everything,&rdquo; your trade secret programme is broken. That knowledge should be documented, classified and protected under NDA and IP assignment agreements.
 
-**5. What have you built that you could license to a non-competitor?** This is the revenue question most CEOs never ask. If your technology solves a problem in one industry, it usually solves an adjacent problem in another. Licensing optionality is where IP strategy turns from cost centre to revenue line.
+**5. Have you built something you could license to a non-competitor?** This is the revenue question most CEOs never ask. If your technology solves a problem in one industry, it usually solves an adjacent problem in another too. Licensing optionality is where IP strategy turns from cost centre to revenue line.
 
 ## How is unmanaged IP costing you money right now?
 
@@ -63,7 +63,7 @@ A CEO's IP checklist should contain exactly seven items, reviewed quarterly. The
 
 **6. Licensing opportunities are identified.** At least once a year, someone should map your patent claims against the market to identify companies using your technology commercially.
 
-**7. IP is on the board agenda.** If the board never discusses IP, it is not being managed. It is being filed.
+**7. IP is on the board agenda.** If the board never discusses IP, nobody is managing it. It just gets filed.
 
 Hayat Amin reminds founders that investors now run IP diligence before the second partner meeting. A CEO who cannot walk through these seven items in a board setting is signalling to investors that the IP function has no owner.
 
@@ -71,7 +71,7 @@ Hayat Amin reminds founders that investors now run IP diligence before the secon
 
 A CEO needs a Chief IP Officer when IP has become a material asset that nobody is managing as one. The threshold is straightforward: more than five granted patents, licensing revenue that exists or could exist, a funding round or exit on the horizon, or a sector where IP is a primary competitive differentiator. Hit any of those and the CEO needs a CIPO. A fractional Chief IP Officer from Beyond Elevation costs far less than hiring one full time, and delivers the same portfolio structure, licensing programmes, valuation support and board-level IP reporting.
 
-The alternative is what Hayat Amin calls the &ldquo;general counsel trap.&rdquo; The GC is asked to manage IP alongside employment law, compliance, contracts, and regulatory matters. IP gets whatever bandwidth is left, so it's filed but not monetised, maintained but not structured, reported but not analysed. A Chief IP Officer has one job: turn intellectual property into measurable business value.
+The alternative is what Hayat Amin calls the &ldquo;general counsel trap.&rdquo; The GC is asked to manage IP alongside employment law, compliance, contracts, and regulatory matters. IP gets whatever bandwidth is left. It's filed but not monetised, the portfolio is maintained but never structured, and reporting happens without any real analysis. A Chief IP Officer has one job: turn intellectual property into measurable business value.
 
 In one engagement, a CEO discovered during a pre-exit IP audit that the company held data assets worth &pound;4M that had never been classified, valued, or protected. The acquirer's diligence team found them first. The CEO spent three months documenting what should have been documented from day one, delayed the exit by a full quarter, and left at least &pound;1.5M on the table because the data had no licensing history or provenance trail. A CIPO would have caught this in the first 90 days.
 
@@ -93,7 +93,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### How much does a fractional Chief IP Officer cost?
 
-A fractional CIPO typically costs between &pound;3,000 and &pound;8,000 a month, depending on portfolio size, industry complexity, and the scope of licensing work. That's 20 to 30 percent of what a full-time IP executive would cost, for the same output.
+A fractional CIPO typically costs between &pound;3,000 and &pound;8,000 a month, depending on portfolio size, industry complexity, and the scope of licensing work. That's 20 to 30 percent of what a full time IP executive would cost, for the same output.
 
 ### Can a CEO manage IP strategy without a CIPO?
 
