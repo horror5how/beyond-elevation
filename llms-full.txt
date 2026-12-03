@@ -10949,3 +10949,21 @@ Patent licensing negotiation is a contract where one side holds a legal monopoly
 Unlike a one-time sale, a licensing agreement creates an ongoing economic relationship. The terms you set at signing compound — a half-point difference in royalty rate becomes millions over a decade. A missin
 
 ---
+
+## Is an AI automation agency worth it? A 5 point test with real prices
+
+URL: https://beyondelevation.com/insights/is-ai-automation-agency-worth-it
+
+An AI automation agency is worth it when you can name the process, count the hours it eats, and the agency's first year costs less than those hours. For a single workflow, a $1,000 to $2,500 fixed start usually is. A $15,000 a month retainer needs about 40 freed hours a week to pay back.
+
+[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has signed off on a lot of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
+
+## What an AI automation agency sells
+
+Agencies sell three things, and the price tells you which one you're buying. Hourly help, where an engineer builds alongside your team. A fixed start, where someone maps your work and plans or builds the first automations. Or a monthly service, where the agency designs, builds and maintains the whole thing.
+
+Two firms that print their prices show the spread. XRAY charges $250 an hour, sold as 4 hours for $1,000 or 20 hours for $5,000, and refunds the first hour if it makes no progress. Its Solution Design Sprint is $2,500 fixed over 2 weeks. Its done for you service starts with a $15,000 Solution Design month, then Workflow Transformation at $15,000 a month on a 3 month minimum, and maintenance from $2,500 a month on an annual term.
+
+n8n Lab sits at both ends too. A cloud setup is $1,000 one off, with 5 starter w
+
+---
