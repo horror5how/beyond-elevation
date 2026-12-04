@@ -1,19 +1,15 @@
-Your developers used AI tools to build your product in 2026.
+Your back office has three people doing work that should take three hours a week.
 
-You may not own what they made.
+That is not a people problem. That is a software problem you have not solved yet.
 
-UK copyright law vests AI-generated works in whoever made the "necessary arrangements" for creation.
+Accounts payable, reconciliation, payroll prep, expense coding — none of these need a human to execute them.
 
-If that's your developer using their personal ChatGPT — the IP may not transfer to your company.
+They need a human to design them once.
 
-Three contracts to audit before 31 December:
+After that: AI agents, automated rules, exception flagging.
 
-1. AI tool subscriptions — read the output ownership clause
-2. Employment contracts — IP assignment must cover AI-assisted work
-3. Contractor agreements — "work for hire" must include AI tools
+£240,000 in annual salary running tasks a £15,000 AI setup handles in perpetuity.
 
-Most founders have zero of these in order.
+This is the gap most founders do not see until they are building their Series B deck.
 
-An IP gap left open in 2026 follows you into every 2027 fundraise.
-
-#IPStrategy #AIOperations #Founders
+#AIOperations #FractionalCFO #BackOffice
