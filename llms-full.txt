@@ -11015,3 +11015,19 @@ Family businesses resist professional management because every hire above the fo
 This resistance is rational. Full-time executives bring poli
 
 ---
+
+## Law firm automation: the 8 systems US firms connect first
+
+URL: https://beyondelevation.com/insights/law-firm-automation
+
+Law firm automation means joining the systems a firm already pays for, so intake, conflicts, engagement letters, time, invoices, trust money and the books stop being retyped between them. Start with the 8 links below, in this order. The first 3 fix intake. The other 5 fix the money.
+
+[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and the order below is the one he'd use inside a 10 lawyer US firm: follow the dollar from the first phone call to the bank, and fix the step where it leaks most. Every price here was read on the vendor's own page on 4 December 2026.
+
+## Why law firms leak hours between systems
+
+Clio's 2025 Legal Trends Report, built on a survey of 1,702 US legal professionals and anonymised data from Clio's own customers, puts the average lawyer's utilization rate at 38%. In an 8 hour day, five hours go unbilled. An 88% realization rate means 2.6 hours reach a bill, and a 93% collection rate means the firm collects on 2.4 hours. Clio also found the average firm carries about 93 days of work that's either unbilled or unpaid at any one time.
+
+Some of that gap is honest non-billable work. A lot of it is a paralegal copying a web enquiry into the case system, a lawyer rebuilding a week of time from their inbox on Friday, and a bookkeeper matching LawPay deposits to invoices by hand. Each of those is a place where two systems don't 
+
+---
