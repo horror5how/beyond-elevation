@@ -653,5 +653,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional Executives for Family Businesses: The 90-Day Fix for the Management Ceiling Nobody Talks About](https://beyondelevation.com/insights/fractional-executives-family-businesses) — /insights/md/fractional-executives-family-businesses.md
 - [Law firm automation: the 8 systems US firms connect first](https://beyondelevation.com/insights/law-firm-automation) — /insights/md/law-firm-automation.md
 - [Fractional CFO for Agencies: The Profit Margin Problem Most Creative Businesses Refuse to Measure](https://beyondelevation.com/insights/fractional-cfo-creative-agencies) — /insights/md/fractional-cfo-creative-agencies.md
+- [Your Fractional Executive Should Own the Annual Plan, Not a Strategy Firm](https://beyondelevation.com/insights/fractional-executive-strategic-planning) — /insights/md/fractional-executive-strategic-planning.md
 
 > Full blog content available at /llms-full.txt
