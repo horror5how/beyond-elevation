@@ -1,18 +1,18 @@
-Most companies will spend January firefighting the AI tools they rushed in Q4.
+Most founders start thinking about exit readiness 90 days before they want to sell.
 
-Before 31 December, run this 4-question AI ops audit.
+That gap costs them £380,000 at close.
 
-Which agents are running without a human checkpoint?
+Exit-ready is a finance state built over 18 months, not a banker deck built in 3 weeks.
 
-Which tasks has nobody reviewed in 30 days?
+What buyers actually check:
+Clean monthly closes going back 24 months
+Gross margin by product line, not blended
+Customer concentration shown clearly, not buried
 
-Which tools are you paying for that your team stopped using in October?
+73% of deals require a price reduction after financial due diligence.
 
-Where did AI create new work instead of removing it?
+You are building that number now, one late close at a time.
 
-83% of AI deployments have no formal review process.
-The average company wastes £7,200 a month on abandoned tools.
+Build the exit-ready finance function before the buyer calls.
 
-Answer these now. Or hire in February.
-
-#AIOperations #AIStrategy #FractionalCFO
+#FractionalCFO #ExitReadiness #FounderFinance
