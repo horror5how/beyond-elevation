@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Specialist vs Generalist Fractional Executive: Why the Wrong Pick Costs You Two Quarters
 
-A specialist fractional executive brings decade-deep expertise in one function and delivers results faster than anyone else you could hire for that specific problem. A generalist fractional executive covers multiple functions, connects departments, and fills the leadership vacuum when a company outgrows its founder but cannot yet afford a full C-suite. Picking the wrong type costs you two quarters of wasted runway.
+A specialist fractional executive brings ten years of expertise in one function and delivers results faster than anyone else you could hire for that specific problem. A generalist fractional executive covers multiple functions, connects departments, and fills the leadership vacuum when a company outgrows its founder but cannot yet afford a full C-suite. Picking the wrong type costs you two quarters of wasted runway.
 
 According to the Society for Human Resource Management, the average cost of a wrong executive hire exceeds $240,000 once you include lost productivity, re-hiring, and opportunity cost. With fractional executives, the financial exposure is lower, typical retainers run $10,000 to $25,000 per month, but the time cost is identical. Hayat Amin, who has built and placed fractional C-suite operators across tech, IP-heavy, and AI-native companies on three continents, argues that the mismatch starts before the first interview: "Companies write a role description when they should be writing a problem description. A fractional CFO who has taken three companies through Series B is a completely different operator from one who has built a finance function from zero. Same title. Different hire."
 
@@ -19,7 +19,7 @@ A specialist fractional executive has built the same function, solved the same p
 
 A specialist asks "what has worked before in this exact situation" and applies a proven motion. A generalist asks "what are the five things that need to happen across this business" and builds the coordination layer that connects them. Neither is superior. But hiring the wrong one for your situation means paying for a capability you do not need while missing the one you do.
 
-The gap between these two types is not seniority or intelligence. It is scope. A specialist's value concentrates in one domain. A generalist's value distributes across several. Knowing which shape your company needs right now is the decision that sets your ceiling for the next twelve months.
+The gap between these two types comes down to scope, not seniority or intelligence. A specialist's value concentrates in one domain. A generalist's value distributes across several. Knowing which shape your company needs right now is the decision that sets your ceiling for the next twelve months.
 
 ## When should you hire a specialist fractional executive?
 
@@ -61,7 +61,7 @@ Hayat Amin says the diagnostic is simple: "After 90 days, ask what they built th
 
 Beyond Elevation matches operators using a three-step process. First, define the 90-day deliverable, the specific outcome the engagement must produce. Second, classify the deliverable: is it a single-function build (specialist) or a cross-function operating cadence (generalist)? Third, match against operators who have delivered that specific outcome at a company of similar stage and complexity.
 
-The price for either type is comparable. Specialist and generalist fractional executives typically cost [$10,000 to $30,000 per month](/insights/how-much-does-a-fractional-executive-cost/) depending on scope, days per week and seniority. What differs is what you get at the end of the engagement, and whether that outcome matches the problem you needed solved.
+The price for either type is comparable. Specialist and generalist fractional executives typically cost [$10,000 to $30,000 per month](/insights/how-much-does-a-fractional-executive-cost/), depending on scope, days per week and seniority. The difference shows up at the end of the engagement, in whether the outcome matches the problem you needed solved.
 
 If you are deciding between a specialist and a generalist for your next fractional hire, the fastest path to clarity is a 30-minute scoping call. Book one at [beyondelevation.com](https://beyondelevation.com) and describe the one problem you need solved in 90 days. Beyond Elevation will tell you which type of operator fits, and whether you need one at all.
 
@@ -93,7 +93,7 @@ Hire a specialist when you have a specific, time-bound problem with a clear deli
 
 ### Can one fractional executive be both a specialist and a generalist?
 
-Some operators have both depth and breadth, but most lean one way. What your company needs in the next 90 days matters more than what the operator can do. If you need a specific function built, start with a specialist. If you need operational leadership across multiple functions, start with a generalist. Many companies hire both sequentially as they grow.
+Some operators have both depth and breadth, but most lean one way. Match the hire to what your company needs in the next 90 days, not to what the operator is capable of. If you need a specific function built, start with a specialist. If you need operational leadership across multiple functions, start with a generalist. Many companies hire both sequentially as they grow.
 
 ### How does Beyond Elevation match fractional executives to companies?
 

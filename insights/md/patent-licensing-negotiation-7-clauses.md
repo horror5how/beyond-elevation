@@ -11,13 +11,13 @@ site: Beyond Elevation
 
 Patent licensing negotiation is where most founders give away the deal. According to the Licensing Executives Society (LES, 2025 Annual Survey), 68 percent of licensors accept terms on their first deal that undervalue their portfolio by 30 percent or more. That comes down to weak contracts rather than weak patents. Hayat Amin argues the seven clauses below decide who captures the value in a patent licensing deal, and most founders never negotiate any of them.
 
-The standard advice, hire a patent attorney, send a licensing letter, negotiate the royalty rate, misses the structural terms that decide whether a licensing programme generates a single payment or a decade of compounding revenue. [The step-by-step licensing process](/insights/how-to-license-patents-step-by-step/) matters. But the clauses inside the agreement matter more.
+The standard advice, hire a patent attorney, send a licensing letter, negotiate the royalty rate, misses the structural terms that decide whether a licensing programme generates a single payment or a decade of compounding revenue. [The step-by-step licensing process](/insights/how-to-license-patents-step-by-step/) matters, but the clauses inside the agreement matter more.
 
 ## What makes patent licensing negotiation different from every other deal?
 
 Patent licensing negotiation is a contract where one side holds a legal monopoly and the other side holds market access. That asymmetry creates bargaining dynamics that do not exist in standard commercial contracts. The licensor controls exclusivity. The licensee controls implementation speed. The contract decides how that asymmetry resolves over five, ten, or twenty years.
 
-Unlike a single sale, a licensing agreement creates an ongoing economic relationship. The terms you set at signing compound: a half-point difference in royalty rate becomes millions over a decade. A missing audit clause means you never discover underpayment. Beyond Elevation structures licensing agreements so every clause works as a revenue mechanism rather than a legal formality.
+Unlike a single sale, a licensing agreement creates an ongoing economic relationship. The terms you set at signing compound: a half-point difference in royalty rate becomes millions over a decade. A missing audit clause means you never discover underpayment. Beyond Elevation structures licensing agreements so every clause is a revenue mechanism, not a legal formality.
 
 ## Which clause controls the most money in a licensing deal?
 
@@ -33,7 +33,7 @@ Set the minimum at 60 to 80 percent of the projected first-year royalty, escalat
 
 ## What audit rights should a patent licensor demand?
 
-Audit rights give the licensor the ability to verify the licensee's royalty calculations against their actual financial records. Without audit rights, underpayment is invisible. Industry data shows that licensing audits uncover underpayments in roughly 40 percent of cases, with average recoveries of 15 to 25 percent above what was reported.
+Audit rights give the licensor the ability to verify the licensee's royalty calculations against their actual financial records. Without audit rights, underpayment is invisible. Licensing audits uncover underpayments in roughly 40 percent of cases, with average recoveries of 15 to 25 percent above what was reported.
 
 Demand annual audit rights at the licensor's cost, with a clause that shifts the audit cost to the licensee if the underpayment exceeds 5 percent. Include access to relevant financial records, inventory data, and third-party sales reports. Time-limit the audit window to three years of historical data to keep it manageable for both sides.
 
@@ -45,7 +45,7 @@ Hayat Amin says most licensors should resist MFN clauses entirely or limit them 
 
 ## Who owns improvements built on licensed patents?
 
-The improvement patents clause decides who captures the value of innovations built on top of the licensed technology. Left unaddressed, the licensee owns any improvements they develop, even if those improvements rely entirely on your patented foundation. This creates a scenario where the licensee builds a competing patent position on your own technology and eventually stops needing the licence.
+The improvement patents clause decides who captures the value of innovations built on top of the licensed technology. Left unaddressed, the licensee owns any improvements they develop, even when those improvements rely entirely on your patented foundation. That lets the licensee build a competing patent position on your own technology, until they no longer need the licence.
 
 Beyond Elevation structures improvement clauses with a grant-back provision: the licensee retains ownership of improvements but grants the licensor a non-exclusive, royalty-free licence to use those improvements. This preserves the licensor's ability to incorporate advances across the entire licensing programme without blocking the licensee's innovation incentive.
 
@@ -61,9 +61,9 @@ Termination triggers determine when and how either party can end the agreement. 
 
 The survival clause is the most overlooked protection. Without it, a terminated licensee walks away with the knowledge, the improvements, and no ongoing obligation. Add a two-year post-termination non-compete on the specific licensed technology to prevent an immediate competitor launch using what they learned under the licence.
 
-## How does Hayat Amin's Licensing Clause Leverage Matrix work?
+## How does Hayat Amin's Licensing Clause Priority Matrix work?
 
-Hayat Amin's Licensing Clause Leverage Matrix scores each of the seven clauses on two axes: revenue impact (how much money the clause controls over the licence term) and negotiability (how likely the other side is to concede). The matrix produces a priority sequence, negotiate the high-impact, high-negotiability clauses first to build momentum, then trade concessions on low-impact clauses to win the high-impact, low-negotiability terms.
+Hayat Amin's Licensing Clause Priority Matrix scores each of the seven clauses on two axes: revenue impact (how much money the clause controls over the licence term) and negotiability (how likely the other side is to concede). The matrix produces a priority sequence: negotiate the high-impact, high-negotiability clauses first to build momentum, then trade concessions on low-impact clauses to win the high-impact, low-negotiability terms.
 
 In practice, grant scope and minimum guarantees sit in the top right quadrant, high impact and negotiable early when the licensee is eager to close. MFN and sub-licensing terms sit in the bottom left, lower individual impact but critical when bundled. The matrix prevents founders from spending negotiation capital on the wrong clauses in the wrong order. Hayat Amin reminds founders that the sequence matters as much as the substance: opening with an MFN fight burns goodwill before you have locked in the clauses that move the numbers.
 

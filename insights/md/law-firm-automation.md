@@ -11,9 +11,9 @@ site: Beyond Elevation
 
 Law firm automation means joining the systems a firm already pays for, so intake, conflicts, engagement letters, time, invoices, trust money and the books stop being retyped between them. Start with the 8 links below, in this order. The first 3 fix intake. The other 5 fix the money.
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and the order below is the one he'd use inside a 10 lawyer US firm: follow the dollar from the first phone call to the bank, and fix the step where it leaks most. Every price here was read on the vendor's own page on 4 December 2026.
+[Hayat Amin](https://meethayat.com) is an exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and the order below is the one he'd use inside a 10 lawyer US firm: follow the dollar from the first phone call to the bank, and fix the step where it leaks most. Every price here was read on the vendor's own page on 4 December 2026.
 
-## Why law firms leak hours between systems
+## Where law firms lose hours between systems
 
 Clio's 2025 Legal Trends Report, built on a survey of 1,702 US legal professionals and anonymised data from Clio's own customers, puts the average lawyer's utilization rate at 38%. In an 8 hour day, five hours go unbilled. An 88% realization rate means 2.6 hours reach a bill, and a 93% collection rate means the firm collects on 2.4 hours. Clio also found the average firm carries about 93 days of work that's either unbilled or unpaid at any one time.
 
@@ -21,7 +21,7 @@ Some of that gap is honest non-billable work. A lot of it is a paralegal copying
 
 AI use is already high. Clio found 79% of legal professionals use AI in their firms, yet only 36% say it has helped revenue. Among the firms using it widely, that figure is 69%. Clio's reading is that the firms which integrate AI into their systems and workflows are the ones more likely to see the financial benefit.
 
-## How we ranked the 8 connections
+## Ranking the 8 connections, and why
 
 We ordered them by where each one sits in Clio's funnel, from the first enquiry to cash in the bank, and by how much retyping it removes in a typical small or mid sized US firm. Intake comes first because every later step inherits its mistakes. We name the products firms run because the job is joining those, and we only quote a price we read on the vendor's own pricing page this morning. Clio blocks automated reads of its pricing page, so we don't quote Clio prices.
 
@@ -47,7 +47,7 @@ Wrong for: firms whose fee terms are negotiated matter by matter. Automate the f
 
 ### 4. Time captured from email and calendar
 
-This is the biggest hours leak in Clio's numbers. When lawyers reconstruct time at the end of the week, billable work drops out. Sync email and calendar to the case system so every client email and meeting becomes a draft time entry on the right matter, waiting for the lawyer to approve. PracticePanther lists email and calendar sync among its integrations, and its plans start at $49 per user a month on Solo, billed annually. The ABA opinion is clear on the boundary: a lawyer billing hourly must only bill for their actual time, so the draft is a prompt to record, never a bill on its own.
+This is the biggest hours leak in Clio's numbers. Lawyers who reconstruct time at the end of the week lose billable work. Sync email and calendar to the case system so every client email and meeting becomes a draft time entry on the right matter, waiting for the lawyer to approve. PracticePanther lists email and calendar sync among its integrations, and its plans start at $49 per user a month on Solo, billed annually. The ABA opinion is clear on the boundary: a lawyer billing hourly must only bill for their actual time, so the draft is a prompt to record, never a bill on its own.
 
 Wrong for: flat fee practices. Track the time anyway for pricing, but it won't move revenue.
 
@@ -71,7 +71,7 @@ Wrong for: firms on desktop accounting software with no integration. The fix the
 
 ### 8. A live dashboard for the managing partner
 
-Once links 1 to 7 run, the numbers Clio measures can be read daily instead of at month end: hours recorded per lawyer yesterday, unbilled work by matter, invoices over 30 days, trust balances, and new matters signed this week. A managing partner who sees utilization fall on a Tuesday can fix it that week. At month end they can only explain it. Here's our arithmetic on what that's worth: if 10 lawyers each record 0.1 more billable hours a day over 230 working days (our assumption), the firm records 230 more hours a year.
+Once links 1 to 7 run, the numbers Clio measures can be read daily instead of at month end: hours recorded per lawyer yesterday, unbilled work by matter, invoices over 30 days, trust balances, and new matters signed this week. A managing partner who sees utilization fall on a Tuesday can fix it that week. At month end they can only explain it. Our arithmetic on what that's worth: if 10 lawyers each record 0.1 more billable hours a day over 230 working days (our assumption), the firm records 230 more hours a year.
 
 Wrong for: firms with fewer than 3 fee earners. A weekly report from the case system covers it.
 
@@ -87,13 +87,13 @@ Wrong for: firms with fewer than 3 fee earners. A weekly report from the case sy
 
 - Write the AI disclosure into your engagement letter template, in line with Opinion 512, before any client data goes into an AI tool.
 
-## When law firm automation needs a forward deployed engineer
+## Where law firm automation needs a forward deployed engineer
 
 The steps above are a week's work and cost almost nothing. The job gets bigger when the firm runs 6 or more systems, when the case system's integrations don't cover what you need, when trust reconciliation needs a custom rule, or when the managing partner wants a live dashboard built across all of it. That's when you bring in a forward deployed engineer who sits inside the firm, maps the work with the paralegals and the bookkeeper, and builds the links in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist firms bring in for exactly this, because he reads a law firm's numbers the way its bank and any future buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, ending with a roadmap and your three fastest wins, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. You own everything built: code, agents, accounts and docs. The [FDE page](/fde) explains how an engagement runs, and you can book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde). We set out the same sequence for accountants in [accounting firm automation](/insights/accounting-firm-automation/), and for any firm whose systems disagree in [how to break down data silos](/insights/how-to-break-down-data-silos/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: connecting systems that don't talk to each other, reconciling the money as it moves, and building the live dashboard a managing partner runs the week on. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

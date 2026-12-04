@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 An AI automation agency is worth it when you can name the process, count the hours it eats, and the agency's first year costs less than those hours. For a single workflow, a $1,000 to $2,500 fixed start usually is. A $15,000 a month retainer needs about 40 freed hours a week to pay back.
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He's signed off on plenty of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works in AI operations, based between London, New York and Dubai. He's signed off on plenty of supplier contracts as a CFO, and the test below is the one he runs before a company signs with anyone, including us. Every price was read on the firm's own page on 3 December 2026.
 
 ## The three things an AI automation agency sells
 
@@ -91,7 +91,7 @@ Some jobs are bigger than a weekend fix or a sprint. Six systems that disagree, 
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: judging what an automation is worth before it's bought, connecting systems that don't talk to each other, and building the live dashboard a chief executive runs the week on. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

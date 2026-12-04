@@ -50,7 +50,7 @@ If your problem is that nobody owns decisions, a CFO will watch the problem rath
 
 ## Where AI changes the maths
 
-The finance function I build now looks different from five years ago. The close, reconciliations and first-pass reporting can largely run on AI tools with a human checking the output. That changes what you should pay a fractional CFO for. You are paying for judgement: pricing, cash, the fundraise, and what the numbers mean for the next decision. If a quote is mostly for producing reports, ask what will be automated and what is left.
+The finance function I build now looks different from five years ago. The close, reconciliations and first-pass reporting now run mostly on AI tools, with a human checking the output. That changes what you should pay a fractional CFO for. You are paying for judgement: pricing, cash, the fundraise, and what the numbers mean for the next decision. If a quote is mostly for producing reports, ask what will be automated and what is left.
 
 ## How to buy one well
 
