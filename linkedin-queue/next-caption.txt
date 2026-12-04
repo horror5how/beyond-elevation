@@ -1,18 +1,19 @@
-Most founders start thinking about exit readiness 90 days before they want to sell.
+Your developers used AI tools to build your product in 2026.
 
-That gap costs them £380,000 at close.
+You may not own what they made.
 
-Exit-ready is a finance state built over 18 months, not a banker deck built in 3 weeks.
+UK copyright law vests AI-generated works in whoever made the "necessary arrangements" for creation.
 
-What buyers actually check:
-Clean monthly closes going back 24 months
-Gross margin by product line, not blended
-Customer concentration shown clearly, not buried
+If that's your developer using their personal ChatGPT — the IP may not transfer to your company.
 
-73% of deals require a price reduction after financial due diligence.
+Three contracts to audit before 31 December:
 
-You are building that number now, one late close at a time.
+1. AI tool subscriptions — read the output ownership clause
+2. Employment contracts — IP assignment must cover AI-assisted work
+3. Contractor agreements — "work for hire" must include AI tools
 
-Build the exit-ready finance function before the buyer calls.
+Most founders have zero of these in order.
 
-#FractionalCFO #ExitReadiness #FounderFinance
+An IP gap left open in 2026 follows you into every 2027 fundraise.
+
+#IPStrategy #AIOperations #Founders
