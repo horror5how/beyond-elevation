@@ -11097,3 +11097,19 @@ Forward deployed engineer job listings grew about 800% between January and Septe
 - **Recruit full time.** Paraform's 4 September 2026 guide puts FDE base salaries at $150,000 to $217,000, with a $183,000 midpoint and staff or principal roles up to $288,000. A recruiter charges 25% of first-year base, which is $45,750 at the midpoint, our arithmetic. Paraform tells you to budget 8 to 1
 
 ---
+
+## The Acquisition CFO: What a Fractional CFO Does Before, During, and After You Buy a Company
+
+URL: https://beyondelevation.com/insights/fractional-cfo-buy-side-acquisition
+
+Between 70 and 90 percent of acquisitions fail to create value, according to Harvard Business Review's most-cited M&A research. The price tag is not what kills these deals. The numbers inside the target's data room are. [Hayat Amin](https://meethayat.com), who has sat on both sides of acquisition tables across three exits including American Express and TripAdvisor, argues that the single highest-ROI move a buyer can make is hiring a fractional CFO before the letter of intent is signed — not after. The cost is a fraction of one bad earn-out clause.
+
+According to McKinsey's 2025 M&A report, acquirers overpay by 15 to 30 percent on average. That overpayment is not a negotiation failure. It is a financial diligence failure. The company below the spreadsheet looks different from the company inside it, and most buyers do not have a CFO sharp enough to tell the difference until it is too late.
+
+## Why do most company acquisitions fail financially?
+
+Most acquisitions fail financially because the buyer relies on the seller's numbers without rebuilding them from source. The investment banker presents adjusted EBITDA, the lawyer reviews contracts, and nobody re-derives the revenue from bank statements, subscription data, and invoices line by line. That gap is where the value destruction lives.
+
+The three most common financial traps in buy-side deals are revenue quality, working capital manipulation, and hidden liabilities. Revenue quality means asking whether last year's revenue is repe
+
+---
