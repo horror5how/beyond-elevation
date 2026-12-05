@@ -657,5 +657,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [IP Strategy for API-First Companies: The Three-Layer Moat Most API Businesses Never Build](https://beyondelevation.com/insights/ip-strategy-api-first-companies) — /insights/md/ip-strategy-api-first-companies.md
 - [Can I hire forward deployed engineers through a staffing or nearshore firm instead of recruiting full time?](https://beyondelevation.com/insights/hire-forward-deployed-engineers-nearshore) — /insights/md/hire-forward-deployed-engineers-nearshore.md
 - [The Acquisition CFO: What a Fractional CFO Does Before, During, and After You Buy a Company](https://beyondelevation.com/insights/fractional-cfo-buy-side-acquisition) — /insights/md/fractional-cfo-buy-side-acquisition.md
+- [Advisory Board vs Fractional Executive: One Gives Opinions, the Other Owns the Number](https://beyondelevation.com/insights/fractional-executive-vs-advisory-board) — /insights/md/fractional-executive-vs-advisory-board.md
 
 > Full blog content available at /llms-full.txt
