@@ -1,15 +1,19 @@
-Your back office has three people doing work that should take three hours a week.
+Most founders planning a Q1 2027 raise have already missed the window.
 
-That is not a people problem. That is a software problem you have not solved yet.
+December is when investors finalise their Q1 allocation calendars.
 
-Accounts payable, reconciliation, payroll prep, expense coding — none of these need a human to execute them.
+If your numbers are not clean before 1 January, you negotiate from behind.
 
-They need a human to design them once.
+Three things your finance function needs fixed before year-end:
 
-After that: AI agents, automated rules, exception flagging.
+Revenue recognition: ARR and MRR mismatches terminate term sheets in diligence.
 
-£240,000 in annual salary running tasks a £15,000 AI setup handles in perpetuity.
+Working capital: 92% of Q1 raises show a cash story that reads like panic.
 
-This is the gap most founders do not see until they are building their Series B deck.
+Management accounts: investors want 3 years. Most scale-ups have 14 months.
 
-#AIOperations #FractionalCFO #BackOffice
+The founders who close in Q1 started the financial cleanup in October.
+
+You have 26 days left.
+
+#FractionalCFO #Fundraising #Founders
