@@ -13,7 +13,7 @@ Law firm automation means joining the systems a firm already pays for, so intake
 
 [Hayat Amin](https://meethayat.com) is an exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and the order below is the one he'd use inside a 10 lawyer US firm: follow the dollar from the first phone call to the bank, and fix the step where it leaks most. Every price here was read on the vendor's own page on 4 December 2026.
 
-## Where law firms lose hours between systems
+## Law firms lose hours between systems
 
 Clio's 2025 Legal Trends Report, built on a survey of 1,702 US legal professionals and anonymised data from Clio's own customers, puts the average lawyer's utilization rate at 38%. In an 8 hour day, five hours go unbilled. An 88% realization rate means 2.6 hours reach a bill, and a 93% collection rate means the firm collects on 2.4 hours. Clio also found the average firm carries about 93 days of work that's either unbilled or unpaid at any one time.
 
@@ -87,7 +87,7 @@ Wrong for: firms with fewer than 3 fee earners. A weekly report from the case sy
 
 - Write the AI disclosure into your engagement letter template, in line with Opinion 512, before any client data goes into an AI tool.
 
-## Where law firm automation needs a forward deployed engineer
+## Law firm automation needs a forward deployed engineer
 
 The steps above are a week's work and cost almost nothing. The job gets bigger when the firm runs 6 or more systems, when the case system's integrations don't cover what you need, when trust reconciliation needs a custom rule, or when the managing partner wants a live dashboard built across all of it. That's when you bring in a forward deployed engineer who sits inside the firm, maps the work with the paralegals and the bookkeeper, and builds the links in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist firms bring in for exactly this, because he reads a law firm's numbers the way its bank and any future buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, ending with a roadmap and your three fastest wins, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. You own everything built: code, agents, accounts and docs. The [FDE page](/fde) explains how an engagement runs, and you can book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde). We set out the same sequence for accountants in [accounting firm automation](/insights/accounting-firm-automation/), and for any firm whose systems disagree in [how to break down data silos](/insights/how-to-break-down-data-silos/).
 

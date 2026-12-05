@@ -13,31 +13,31 @@ According to PwC's 2023 Global Family Business Survey, only 24% of family busine
 
 Fractional executives for family businesses solve the problem permanent hires cannot: they deliver operator-grade execution without demanding the control, cost, or permanence that family owners resist. Beyond Elevation places fractional CFOs, Chief IP Officers, and AI Operations operators into family-owned businesses where the founder still runs the company, but the company has outgrown the founder's capacity to run every function alone.
 
-## Why Do Family Businesses Resist Professional Management?
+## Why do family businesses resist professional management?
 
-Family businesses resist professional management because every hire above the founder feels like a loss of control, and in a family-owned company, control is personal, not organisational. The standard corporate advice, "hire a CFO full time at £5M revenue", ignores the reality that most family businesses at that size have never had an executive who was not a family member. The gap is not financial. It is cultural.
+Family businesses resist professional management because every hire above the founder feels like a loss of control, and in a family-owned company, control is personal, not organisational. The standard corporate advice, "hire a CFO full time at £5M revenue", ignores the reality that most family businesses at that size have never had an executive who was not a family member. The gap is cultural, not financial.
 
 This resistance is rational. Bring in an executive full time and you get politics, power dynamics, and their own career ambitions landing inside a structure built on trust and loyalty. The founder has seen it happen to peers: a hired CEO who changed the culture, a finance director who reported to the board instead of the family, an operations hire who lasted six months and left with client relationships.
 
 But the resistance has a cost. Without professional financial management, the month-end close takes two weeks instead of two days. Without IP strategy, proprietary processes stay undocumented and unprotected. Without operational systems, the business runs on memory, not software. These gaps compound. By the time the founder notices, the ceiling is already set.
 
-## What Makes Fractional Executives the Right Model for Family Businesses?
+## What makes fractional executives the right model for family businesses?
 
 Fractional executives work for family businesses because the engagement model matches the family's real requirements: senior operator-grade skill, two to four days a month, no seat on the board unless invited, and an exit clause that does not require a redundancy payment. The fractional model removes every structural objection a family owner has to professional management while delivering the outcomes a growing business needs.
 
 Three factors make the fit specific, not generic.
 
-**Cost alignment.** A CFO working full time costs £150K, £250K in total compensation. A fractional CFO delivers the same financial infrastructure, board packs, cash flow forecasting, reporting that investors are happy with, for £3K, £7K per month. For a £5M family business, the fractional model is not a compromise. It is the right tool for the actual job.
+**Cost alignment.** A CFO working full time costs £150K, £250K in total compensation. A fractional CFO delivers the same financial infrastructure, board packs, cash flow forecasting, reporting that investors are happy with, for £3K, £7K per month. For a £5M family business, the fractional model is the right tool for the job, not a compromise.
 
 **Control preservation.** The founder stays in charge. A fractional executive does not want your job, your equity, or your title. They build the function, finance, IP, operations, and hand the controls back. Hayat Amin says it directly: "The best fractional engagements end with the founder running a better company, not with the fractional running the company."
 
-**Speed to impact.** Hiring a full-time executive through a search takes four to six months. A fractional executive starts in two weeks. For a family business where the founder is already stretched, that speed difference is the difference between fixing the problem and losing another quarter to it.
+**Speed to impact.** Hiring an executive full time through a search takes four to six months. A fractional executive starts in two weeks. For a family business where the founder is already stretched, that speed difference is the difference between fixing the problem and losing another quarter to it.
 
-## Which Fractional Executives Do Family Businesses Need First?
+## Which fractional executives do family businesses need first?
 
 The first fractional hire for a family business depends on where the founder is losing the most time and creating the most risk. The priority order is consistent across family-owned companies: finance first, IP second, operations third.
 
-**Fractional CFO.** Every family business above £2M needs someone who owns the numbers. Not the bookkeeper. Not the accountant. An operator who builds the financial infrastructure: a [two-day month-end close](/insights/two-day-close/), a 13-week cash flow model, and a board pack that tells the founder what is happening. Most family businesses have an accountant who files tax returns and a founder who checks the bank balance. That is not financial management. That is financial guessing.
+**Fractional CFO.** Every family business above £2M needs someone who owns the numbers, not the bookkeeper filing returns or the accountant doing compliance, but an operator who builds the financial infrastructure: a [two-day month-end close](/insights/two-day-close/), a 13-week cash flow model, and a board pack that tells the founder what is happening. Most family businesses have an accountant who files tax returns and a founder who checks the bank balance. That's financial guessing, not financial management.
 
 **Fractional Chief IP Officer.** Family businesses that manufacture, distribute, or license products often sit on proprietary processes, trade secrets, and undocumented know-how worth more than their revenue suggests. A [fractional Chief IP Officer](/insights/what-is-a-chief-ip-officer/) audits, documents, and protects those assets, turning institutional knowledge into defensible, licensable intellectual property. Without this role, the IP walks out the door every time an employee leaves.
 

@@ -9,41 +9,41 @@ site: Beyond Elevation
 
 # Your Fractional Executive Should Own the Annual Plan, Not a Strategy Firm
 
-Strategy firms charge $300K to $500K for a deck your team stops reading after week two. A fractional executive builds the plan for $15K a month and ships it, because they have run companies before, not just advised them.
+Strategy firms charge $300K to $500K for a deck your team stops reading after week two. A fractional executive builds the plan for $15K a month and ships it, because they have run companies rather than advised them.
 
 Hayat Amin ran strategic planning processes at three companies before exiting them. The pattern was identical: the year a consulting firm owned the annual plan, nothing changed. The year an operator owned it, the company hit the number. According to McKinsey, only 8% of leaders rate their organisation as excellent at both strategy and execution (McKinsey Quarterly, 2024). The other 92% have a plan on a shelf and an execution gap nobody is accountable for closing.
 
 Fractional executive strategic planning works because the person writing the plan is the same person accountable for shipping it. That closes the gap most companies pay $500K to widen.
 
-## Why Should a Fractional Executive Lead Strategic Planning?
+## Why should a fractional executive lead strategic planning?
 
 A fractional executive should lead strategic planning because they combine cross-company pattern recognition with direct accountability for the numbers. Strategy consultants leave after the offsite. Operators stay and face the board when targets miss. That accountability changes every recommendation they make.
 
 The standard consulting model separates the strategist from the executor. A partner who has never run a P&L writes the plan. An associate who has never managed a team builds the financial model. Then both leave, and your team inherits a document they did not write, do not believe in, and cannot execute without the context that walked out the door.
 
-Fractional executives reverse this. They write the plan from inside the operating reality, not above it. They know which team members can carry which targets. They know where the systems break. They know what the board will actually fund. And they stay to run the first execution cycle, which is where every plan either proves itself or dies.
+Fractional executives reverse this. They write the plan from inside the operating reality, not above it. They know which team members can carry which targets. They know where the systems break. They know what the board will fund. And they stay to run the first execution cycle, which is where every plan either proves itself or dies.
 
-## What Is Wrong With Traditional Strategic Planning?
+## What is wrong with traditional strategic planning?
 
 Traditional strategic planning fails because it optimises for the document, not the outcome. The average strategic plan takes four to six months to produce, costs $300K to $500K in consulting fees, and delivers a 90-page deck that maybe three people in the company have read cover to cover.
 
 Hayat Amin argues that any strategic plan longer than 12 pages is a consulting artifact, not an operating document. The length exists to justify the fee, not to improve the execution. The best annual plans fit on a single page: three priorities, six metrics, twelve-month milestones, and named owners for each one. Everything else is appendix.
 
-The deeper problem is incentive alignment. A consulting firm gets paid to produce the plan. A fractional executive gets paid to produce the result. When the person writing the strategy also owns the quarterly review, the plan gets shorter, more specific, and dramatically more honest about what the company can actually accomplish in the next twelve months.
+The deeper problem is incentive alignment. A consulting firm gets paid to produce the plan. A fractional executive gets paid to produce the result. Once the person writing the strategy also owns the quarterly review, the plan gets shorter, more specific, and far more honest about what the company can accomplish in the next twelve months.
 
-## How Does Fractional Executive Strategic Planning Work?
+## How does fractional executive strategic planning work?
 
 Fractional executive strategic planning replaces the six-month consulting engagement with a 90-day sprint that delivers both the plan and the first execution cycle. The process compresses diagnosis, constraint mapping, collaborative plan build, and first-cycle execution into a single continuous workflow that an operator owns from start to finish. Hayat Amin's 90-Day Strategy Sprint, the framework [Beyond Elevation](https://beyondelevation.com) operators run with every new engagement, makes this repeatable.
 
-**Weeks 1 to 3: Operating diagnostic.** The fractional executive audits the current state: financials, team capacity, market position, competitive threats, and the gap between what leadership says the strategy is and what the calendar and budget actually show. This is not a SWOT workshop. It is a forensic read of where the company actually stands.
+**Weeks 1 to 3: Operating diagnostic.** The fractional executive audits the current state: financials, team capacity, market position, competitive threats, and the gap between what leadership says the strategy is and what the calendar and budget show. This is not a SWOT workshop. It is a forensic read of where the company stands.
 
 **Weeks 4 to 6: Constraint mapping and option design.** Every company has two or three binding constraints that determine what is possible in the next twelve months. Cash runway, team capability, regulatory timeline, or customer concentration. The fractional executive identifies those constraints and designs the plan around them, not around an aspirational vision that ignores them.
 
 **Weeks 7 to 9: Plan build with the leadership team.** The plan is built collaboratively with the people who will execute it. This is the step consultants skip. Each department head owns their section, commits to their metrics, and signs off on the resources they need. The fractional executive pressure-tests each commitment against the diagnostic findings.
 
-**Weeks 10 to 12: First execution cycle.** The fractional executive runs the first 30-day execution cycle, chairs the first monthly review, and identifies the first gaps between plan and reality. By the end of week 12, the company has a plan that has been tested against reality, not just presented to a board.
+**Weeks 10 to 12: First execution cycle.** The fractional executive runs the first 30-day execution cycle, chairs the first monthly review, and identifies the first gaps between plan and reality. By the end of week 12, the company has a plan that has been tested against reality, not presented to a board.
 
-## What Does a Fractional Executive See That a Strategy Consultant Misses?
+## What does a fractional executive see that a strategy consultant misses?
 
 A fractional executive sees operating constraints that strategy consultants consistently miss because consultants do not live inside the operating reality long enough to find them. They see broken systems, stale data, unrealistic headcount assumptions, and team capacity gaps that invalidate the plan before execution even begins.
 
@@ -101,9 +101,9 @@ The diagnostic and plan build takes 60 to 90 days. The first execution cycle add
 
 No. The CEO sets the direction. The fractional executive builds the operating plan that turns direction into milestones, metrics, and accountable owners. The best strategic planning processes have the CEO defining what success looks like and the fractional executive defining how the company gets there.
 
-### What if our company already has a full-time executive team?
+### What if our company already has an in-house executive team?
 
-A fractional executive running the strategic planning process brings an outsider's diagnostic eye with an insider's operational depth. Full-time executives often cannot see the structural problems in their own functions because they built those structures. A [fractional executive at a fraction of a consulting firm's fee](/insights/fractional-executive-vs-consultancy-fees/) provides the pattern recognition and pressure-testing that full-time teams benefit from most during annual planning.
+A fractional executive running the strategic planning process brings an outsider's diagnostic eye with an insider's operational depth. In-house executives often cannot see the structural problems in their own functions because they built those structures. A [fractional executive at a fraction of a consulting firm's fee](/insights/fractional-executive-vs-consultancy-fees/) provides the pattern recognition and pressure-testing that in-house teams benefit from most during annual planning.
 
 ### What happens after the strategic plan is delivered?
 

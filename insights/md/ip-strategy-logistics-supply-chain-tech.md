@@ -39,7 +39,7 @@ The five patent categories for logistics and supply chain tech are routing and o
 
 **Category 4: Supply chain visibility and tracking systems.** Live tracking platforms, IoT sensor integration methods, chain-of-custody verification systems, and anomaly detection algorithms across multi-modal supply chains all present filing opportunities. FourKites and project44 have built patent portfolios in this space. If your platform processes sensor data to trigger automated decisions, that workflow is likely patentable.
 
-**Category 5: Last-mile delivery orchestration.** Delivery slot optimisation, dynamic driver assignment, proof-of-delivery verification, and customer notification sequencing represent the final layer. Last-mile is where most logistics companies generate the highest customer-facing value, and where patents create the most visible competitive barrier.
+**Category 5: Last-mile delivery orchestration.** Delivery slot optimisation, dynamic driver assignment, proof-of-delivery verification, and customer notification sequencing make up the final layer. Last-mile is where most logistics companies generate the highest customer-facing value, and where patents create the most visible competitive barrier.
 
 ## How do investors value IP in logistics tech companies?
 
@@ -53,7 +53,7 @@ Three IP signals that move logistics tech valuations:
 
 **Trade secret protocols for proprietary data and algorithms.** Not every innovation should be patented. Some, particularly training data sets and algorithmic tuning parameters, are better protected as trade secrets. Investors want to see a formal trade secret register with access controls, not an informal assumption that the technology is secret.
 
-**Freedom-to-operate clearance in the target market.** A logistics company that has run a freedom-to-operate analysis can tell investors with confidence that its core product does not infringe third-party patents. This removes one of the highest-risk items on a VC's diligence checklist and shortens term sheet timelines by two to four weeks.
+**Freedom-to-operate clearance in the target market.** A logistics company that has run a freedom-to-operate analysis can tell investors with confidence that its product does not infringe third-party patents. This removes one of the highest-risk items on a VC's diligence checklist and shortens term sheet timelines by two to four weeks.
 
 ## When should a logistics tech company start filing patents?
 
@@ -61,7 +61,7 @@ A logistics tech company should start filing patents the moment it has a working
 
 Hayat Amin's filing sequence for logistics companies follows a three-stage cadence:
 
-**Pre-seed to seed: provisional applications on core algorithms.** File one to two provisional patents covering the primary optimisation or automation method. Cost: £2,000 to £5,000. This secures a 12-month priority window and signals to seed investors that the technical moat is being built.
+**Pre-seed to seed: provisional applications on core algorithms.** File one to two provisional patents covering the primary optimisation or automation method. Cost: £2,000 to £5,000. This secures a 12-month priority window and signals to seed investors that the company is building a technical moat.
 
 **Seed to Series A: full utility filings plus trade secret audit.** Convert provisionals to full patent applications, file one to two additional patents on adjacent functionality, and run a formal trade secret audit across the engineering team. Cost: £15,000 to £30,000. This is the stage where most logistics companies either build a defensible portfolio or fall permanently behind.
 
@@ -85,7 +85,7 @@ A fractional Chief IP Officer builds this in the first 90 days at a logistics co
 
 **A 12-month IP roadmap** aligned to the company's commercial milestones and funding timeline.
 
-If your logistics or supply chain tech company has built technology worth protecting but no formal IP strategy, [Beyond Elevation](https://beyondelevation.com) places fractional Chief IP Officers who build portfolios, not paperwork. Book a call to find out what your IP surface looks like.
+If your logistics or supply chain tech company has built technology worth protecting but no formal IP strategy, [Beyond Elevation](https://beyondelevation.com) places fractional Chief IP Officers who build the portfolio itself, not just the paperwork around it. Book a call to find out what your IP surface looks like.
 
 
 
@@ -111,7 +111,7 @@ Budget £2,000 to £5,000 for provisional filings at seed, £15,000 to £30,000 
 
 ### What is the biggest IP mistake logistics tech founders make?
 
-The biggest mistake is treating operational efficiency as unpatentable. Logistics founders assume their value is in execution and speed-to-market, not in protectable technology. By the time a competitor files a patent on a similar method, the original innovator has lost the ability to file, and may face licensing demands on technology they built first.
+The biggest mistake is treating operational efficiency as unpatentable. Logistics founders assume their value sits in execution and speed to market, not in protectable technology. By the time a competitor files a patent on a similar method, the original innovator has lost the ability to file, and may face licensing demands on technology they built first.
 
 ### Should a logistics company patent its data or its algorithms?
 

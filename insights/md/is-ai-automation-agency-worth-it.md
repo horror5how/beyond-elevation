@@ -25,7 +25,7 @@ n8n Lab sits at both ends too. A cloud setup is $1,000 one off, with 5 starter w
 
 The best case for an agency comes from MIT. Project NANDA's July 2025 report, The GenAI Divide, found 95% of organisations were getting no business return from $30 to $40 billion of enterprise spend on generative AI. Fortune's write up of the same report adds the part buyers should read twice: tools bought from specialised vendors and built through partnerships succeeded about 67% of the time, while internal builds succeeded about a third as often.
 
-Virtualization Review's summary adds one more number. Mid-market companies moved from pilot to full implementation in about 90 days, against nine months or longer at large enterprises. Outside help does raise the odds. It doesn't tell you which outside help, or whether your problem needed it.
+Virtualization Review's summary adds one more number. Mid-market companies moved from pilot to full implementation in about 90 days, against nine months or longer at large enterprises. Outside help does raise the odds, but it doesn't tell you which outside help, or whether your problem needed it.
 
 ## The 5 point test before you sign
 
@@ -93,7 +93,7 @@ Some jobs are bigger than a weekend fix or a sprint. Six systems that disagree, 
 
 [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: judging what an automation is worth before it's bought, connecting systems that don't talk to each other, and building the live dashboard a chief executive runs the week on. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and the work in this piece is what he does: judging what an automation is worth before it's bought, connecting systems that don't talk to each other, and building the live dashboard a chief executive runs the week on. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you'd like to know which of your processes are worth paying anyone to automate, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 

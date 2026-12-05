@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Yes. A staffing or nearshore firm can put a forward deployed engineer inside your company in 1 to 2 weeks, against 8 to 12 weeks for a full time search, and often for about half the cost of a US hire. It works when you already know what to build and someone in-house can direct the engineer each day.
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's signed the invoices for contractors, agencies and permanent hires on the finance side of three company sales, and he now does forward deployed work himself, so this piece prices each route the way a CFO would. Every price below was read on the firm's own page on 5 December 2026.
+[Hayat Amin](https://meethayat.com) is a three-times exited CFO and AI operations specialist, based between London, New York and Dubai. He's signed the invoices for contractors, agencies and permanent hires on the finance side of three company sales, and he now does forward deployed work himself, so this piece prices each route the way a CFO would. Every price below was read on the firm's own page on 5 December 2026.
 
 ## The 4 ways to get a forward deployed engineer, priced
 
@@ -49,7 +49,7 @@ It also fails on access. Most of the delay we see in a first month comes from wa
 
 - The conversion fee if you want to hire the engineer full time later. None of the nearshore pages we read prints one, so ask before you start, not after.
 
-- Who directs the work day to day, and who the engineer escalates to when the brief is wrong.
+- The person who directs the work day to day, and who the engineer escalates to when the brief is wrong.
 
 - Whether the engineer will spend time on site, and how often. Write it down.
 
@@ -65,13 +65,13 @@ It also fails on access. Most of the delay we see in a first month comes from wa
 
 - Run the first 2 weeks as the trial and judge it on one shipped thing, not on activity.
 
-## When to bring in Hayat Amin instead of a staffing firm
+## Bringing in Hayat Amin instead of a staffing firm
 
 A staffing firm sells you hands. If you don't yet know what to build, if 5 or more systems need joining, or if the board wants an AI plan the CEO can't write, the job starts with deciding what to build, and a contractor can't do that for you. That's when you bring in a forward deployed engineer who sits with the CEO and the operations team, maps the work, builds the first systems and then writes the brief a cheaper nearshore engineer can run with. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in for that first stage, because he reads the work through the numbers a board and a buyer will check. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, ending with a roadmap and your three fastest wins, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. You own everything built: code, agents, accounts and docs. The [FDE page](/fde) explains how an engagement runs, and you can book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde). For the full list of firms, read [forward deployed engineer agency: 8 places to hire an FDE](/insights/forward-deployed-engineer-agency/), and for the recruiter route, [what an FDE costs through a recruiter](/insights/how-much-does-it-cost-to-hire-a-forward-deployed-engineer-through-a-recruiter/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a CFO who has exited three companies, and an AI operations specialist. He's worked for some of the fastest-growing companies in the world, and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.
 
 He has spent twenty years in technology and took three companies into the Financial Times FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the part of this decision most companies skip: working out which systems to connect and what each fix is worth before anyone is hired to build it. He also works on intellectual property and data asset valuation. He's available now for AI operations and fractional CFO work through Beyond Elevation, at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
