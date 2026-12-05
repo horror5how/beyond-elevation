@@ -11081,3 +11081,19 @@ An IP strategy for API-first companies requires protecting three distinct layers
 API intellectual property is unique because the product itself is a published interface — a contract between your system and the outside world that describes what your technology does, how it accepts inputs, and what it returns. Unlike consumer software where users see only the output, an API client sees the input format, the output format, error codes, and in many cases the processing logic inferred from the response. That tran
 
 ---
+
+## Can I hire forward deployed engineers through a staffing or nearshore firm instead of recruiting full time?
+
+URL: https://beyondelevation.com/insights/hire-forward-deployed-engineers-nearshore
+
+Yes. A staffing or nearshore firm can put a forward deployed engineer inside your company in 1 to 2 weeks, against 8 to 12 weeks for a full time search, and often for about half the cost of a US hire. It works when you already know what to build and someone in-house can direct the engineer each day.
+
+[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's signed the invoices for contractors, agencies and permanent hires on the finance side of three company sales, and he now does forward deployed work himself, so this piece prices each route the way a CFO would. Every price below was read on the firm's own page on 5 December 2026.
+
+## The 4 ways to get a forward deployed engineer, priced
+
+Forward deployed engineer job listings grew about 800% between January and September 2025, and more than 1,000% year on year into early 2026, according to Pragmatic Engineer, Paraform and Perspective AI's analysis of 1,000 job posts. Supply hasn't kept up, which is why CEOs in New York, Chicago and Austin are asking whether they can rent one instead. There are 4 routes, and they cost very different amounts.
+
+- **Recruit full time.** Paraform's 4 September 2026 guide puts FDE base salaries at $150,000 to $217,000, with a $183,000 midpoint and staff or principal roles up to $288,000. A recruiter charges 25% of first-year base, which is $45,750 at the midpoint, our arithmetic. Paraform tells you to budget 8 to 12
+
+---

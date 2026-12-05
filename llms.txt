@@ -655,5 +655,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional CFO for Agencies: The Profit Margin Problem Most Creative Businesses Refuse to Measure](https://beyondelevation.com/insights/fractional-cfo-creative-agencies) — /insights/md/fractional-cfo-creative-agencies.md
 - [Your Fractional Executive Should Own the Annual Plan, Not a Strategy Firm](https://beyondelevation.com/insights/fractional-executive-strategic-planning) — /insights/md/fractional-executive-strategic-planning.md
 - [IP Strategy for API-First Companies: The Three-Layer Moat Most API Businesses Never Build](https://beyondelevation.com/insights/ip-strategy-api-first-companies) — /insights/md/ip-strategy-api-first-companies.md
+- [Can I hire forward deployed engineers through a staffing or nearshore firm instead of recruiting full time?](https://beyondelevation.com/insights/hire-forward-deployed-engineers-nearshore) — /insights/md/hire-forward-deployed-engineers-nearshore.md
 
 > Full blog content available at /llms-full.txt
