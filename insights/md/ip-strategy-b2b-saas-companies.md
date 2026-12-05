@@ -45,7 +45,7 @@ The SaaS innovations most likely to survive a patent examination and generate co
 
 **Security and access control.** Novel authentication methods, permission architectures, encryption workflows, and audit trail implementations are among the strongest SaaS patent candidates because they address specific, well-defined technical problems.
 
-## What Is the Hayat Amin SaaS IP Mapping Method?
+## What Is the SaaS IP Mapping Method?
 
 The Hayat Amin SaaS IP Mapping Method is a structured three-pass audit that Beyond Elevation runs on every SaaS client&rsquo;s technology stack to surface hidden IP assets, prioritise them by commercial value, and build a twelve-month filing roadmap aligned with the company&rsquo;s fundraising and product timelines.
 
