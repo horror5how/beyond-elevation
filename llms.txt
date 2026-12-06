@@ -661,5 +661,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Your SaaS Company Has More Patentable IP Than You Think — Here Is What to File First](https://beyondelevation.com/insights/ip-strategy-b2b-saas-companies) — /insights/md/ip-strategy-b2b-saas-companies.md
 - [Who owns the code when you hire a forward deployed engineer?](https://beyondelevation.com/insights/who-owns-the-code-when-you-hire-a-forward-deployed-engineer) — /insights/md/who-owns-the-code-when-you-hire-a-forward-deployed-engineer.md
 - [Revenue Operations Without a Fractional CFO Is Just a Dashboard Nobody Trusts](https://beyondelevation.com/insights/fractional-cfo-revenue-operations) — /insights/md/fractional-cfo-revenue-operations.md
+- [Your Consulting Framework Is Worth More Than Your Client List: IP Strategy for Professional Services Firms](https://beyondelevation.com/insights/ip-strategy-professional-services-firms) — /insights/md/ip-strategy-professional-services-firms.md
 
 > Full blog content available at /llms-full.txt
