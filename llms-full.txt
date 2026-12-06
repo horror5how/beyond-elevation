@@ -11145,3 +11145,19 @@ B2B SaaS companies need an IP strategy because their core innovations — workfl
 The common objection is that software patents are dead. They are not. Post-Alice Section 101 rejections have dropped steadily since 2019, and the allowance rate for well-drafted software patent applications has climbed above 70 per cent in several technology centres at the USPTO. The barrier is not patentability — it is strategic awareness. Most SaaS founders simply do 
 
 ---
+
+## Who owns the code when you hire a forward deployed engineer?
+
+URL: https://beyondelevation.com/insights/who-owns-the-code-when-you-hire-a-forward-deployed-engineer
+
+If the forward deployed engineer is on your payroll and writes the code as part of the job, your company owns it. If they're a contractor, or they come through an agency, US law says the code stays theirs until someone signs a written assignment to you. Get that signature before the first commit.
+
+[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, where a buyer's lawyers check who owns every line of code, and he works on intellectual property and data asset valuation. This piece is the ownership check he runs before a forward deployed engineer starts. It isn't legal advice, so have your own counsel read the contract.
+
+## Employee or contractor: the one fact that decides ownership
+
+The US Copyright Office's Circular 30 says a work is "made for hire" in only 2 situations. The first is an employee creating it as part of their regular duties. The second is a specially ordered work that falls into one of 9 listed categories, under a written agreement signed by both sides that calls it a work made for hire. In either case the hiring company is treated as the author and the owner.
+
+The 9 categories are contributions to a collective work, parts of a film or other audiovisual work, translations, supplementary works, compilations, instructional texts, tests, test answers and atlases. A CRM integration, a data pipeline or an AI agent isn't named on tha
+
+---
