@@ -1,15 +1,13 @@
-You are paying renewal fees on patents that protect nothing active.
+Most 50-person companies run a 5-person finance team.
 
-Most founders never map their portfolio to live revenue.
+By end of 2027, the well-run ones will run it with 2.
 
-They auto-renew. The IP team auto-invoices.
+72% of finance tasks — AP, reconciliation, management accounts, VAT — are automatable with AI agents today.
 
-UK + EP + US + JP maintenance: £8,000–£15,000 per family per year.
+The people who remain handle exceptions, investor relations, and decisions that require judgement.
 
-A December triage takes 2 hours: match each family to a live product, revenue line, or competitor threat.
+The others don't get made redundant. They move upstream. Or you're overpaying.
 
-No match → abandon before January's invoice.
+A fractional CFO designs the AI-native finance function before you lock in the headcount.
 
-Average result: 40% IP cost reduction. Budget redirected to new 2027 filings.
-
-#IPStrategy #Patents #FractionalCIPO
+#FractionalCFO #AIOperations #Finance
