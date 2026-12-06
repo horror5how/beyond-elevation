@@ -935,3 +935,4 @@ patent-territory-strategy-uk-founders-2026
 patent-portfolio-pruning-year-end-2026
 ai-finance-team-2027
 ai-vendor-auto-renewal-cfo-2026
+cfo-january-cashflow-trap-2026
