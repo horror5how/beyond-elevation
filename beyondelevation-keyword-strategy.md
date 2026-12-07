@@ -23,15 +23,58 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 <!-- LIVE-BOARD:START -->
 ### LIVE DEMAND BOARD, rebuilt 2026-12-07 (pick from here first)
 
-This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what people searched and read this month. Pick today's topic from it, in this order, first hit wins:
+This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
-1. A new question on the same subject as a post in section A (those posts were read right before someone opened the booking page).
-2. A search from section B. Google already shows us for it and nobody clicks, so one dedicated post wins it.
-3. A question from section C, as typed into Google.
+1. A search from section A: what our four buyers are predicted to search next, each one checked against Google. Write for the buyer named on the row and carry the number it names.
+2. A new question on the same subject as a post in section B (those posts were read right before someone opened the booking page).
+3. A search from section C. Google already shows us for it and nobody clicks, so one dedicated post wins it.
+4. A question from section D, as typed into Google.
 
-Rules: the title answers the search in the searcher's own words. Skip anything `data/posts.json` already covers. Three runs a day must take three different rows. Keep the topic wheel roughly in balance across the week. Only a CEO, founder or board member hiring help would search it. Never a loan topic. If every row is taken, fall back to Tier 6 and Tier 7.
+Rules: the title answers the search in the searcher's own words. Skip anything `data/posts.json` already covers. Three runs a day must take three different rows, and across a week every buyer in section A gets a post. Only a CEO, founder or board member hiring help would search it. Never a loan topic. If every row is taken, fall back to Tier 6 and Tier 7.
 
-**A. Posts read before a booking (last 120 days)**
+**A. What our buyers will search next (the living buyer model)**
+
+*CEO who raised a Series A or B*
+
+- how much runway should a startup have after series a (number to carry: months of runway benchmark by stage; typed into Google)
+- when should a startup hire its first cfo (number to carry: revenue and headcount threshold table; typed into Google)
+- what is a good burn multiple for saas (number to carry: benchmark bands; typed into Google)
+- how much does a 409a valuation cost (number to carry: cost range; typed into Google)
+- how long between series a and series b (number to carry: median months between rounds; typed into Google)
+- what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
+- average burn rate for a series a startup (number to carry: burn multiple bands; predicted from buyer signals)
+- fractional cfo vs full time cfo cost after series a (number to carry: yearly cost comparison; predicted from buyer signals)
+
+*tech company at £5m to £10m revenue*
+
+- how to automate month end close with ai (number to carry: hours saved worked sum; typed into Google)
+- how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
+- what is a good gross margin for a software company (number to carry: margin bands by business model; typed into Google)
+- budget vs actual variance how much is normal (number to carry: variance tolerance in percent; typed into Google)
+- does ebitda positive mean profitable (number to carry: worked example; typed into Google)
+- financial controller vs cfo which do i need (number to carry: role and cost comparison table; predicted from buyer signals)
+- how long should month end close take (number to carry: days to close benchmark; predicted from buyer signals)
+
+*founder who wants to sell*
+
+- due diligence checklist for selling a tech company (number to carry: checklist count by area; typed into Google)
+- what goes in a data room for an acquisition (number to carry: document list by folder; typed into Google)
+- how are valuation multiples determined (number to carry: drivers table; typed into Google)
+- best exit strategy for a tech startup (number to carry: options compared with typical multiples; typed into Google)
+- how is a software company valued when sold (number to carry: multiples by company size; predicted from buyer signals)
+- how long does it take to sell a tech company (number to carry: timeline in months by stage; predicted from buyer signals)
+
+*company that wants an AI operations expert*
+
+- ai agents for finance teams where to start (number to carry: first five jobs with hours saved; typed into Google)
+- what controls do ai agents need in finance (number to carry: control checklist; typed into Google)
+- how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
+- does ai accounts payable automation work (number to carry: accuracy and time numbers; typed into Google)
+- how to move ai agents from pilot to production (number to carry: share of pilots that reach production and the steps; predicted from buyer signals)
+- how much does an ai consultant cost (number to carry: day rate and project ranges; predicted from buyer signals)
+- ai consultant vs hiring an ai engineer cost (number to carry: year one cost comparison; predicted from buyer signals)
+
+**B. Posts read before a booking (last 120 days)**
 
 - /insights/ai-startup-revenue-multiples-by-stage-2026 (2 visitors)
 - /insights/is-10-percent-royalty-good (2 visitors)
@@ -44,7 +87,7 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - /insights/what-is-ai-operations (1 visitor)
 - /insights/beyond-elevation-vs-burkland-vs-kruze (1 visitor)
 
-**B. Searches Google already shows us for (last 28 days)**
+**C. Searches Google already shows us for (last 28 days)**
 
 - 2026 dataset template software licensing recurring income market opportunity (1147 impressions, position 4.6)
 - google patents alternatives (689 impressions, position 4.5)
@@ -67,7 +110,7 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - best patent analysis service (38 impressions, position 6.1)
 - best patent search tools for invalidity searching, compared. (38 impressions, position 5.3)
 
-**C. Questions typed into Google**
+**D. Questions typed into Google**
 
 - how much does a fractional cfo charge
 - how much does a fractional cfo cost per month
@@ -94,6 +137,49 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how can ai be used in finance
 - how much do forward deployed engineers travel
 - what does a forward deployed engineer mean
+
+**Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
+
+- weather tomorrow (GB, 100000+ searches)
+- rangers score (GB, 2000+ searches)
+- ken barlow (GB, 200+ searches)
+- william roache (GB, 200+ searches)
+- clima para amanhã (GB, 200+ searches)
+- rangers fc (GB, 10000+ searches)
+- ryan naderi (GB, 200+ searches)
+- rita coronation street (GB, 200+ searches)
+- will smith (US, 500+ searches)
+- farm bill snap funding delay (US, 500+ searches)
+- prisoner (US, 500+ searches)
+- andy garcia (US, 2000+ searches)
+- austin mack (US, 1000+ searches)
+- dow chemical (US, 1000+ searches)
+- federal government shutdown (US, 500+ searches)
+- luis miguel (US, 500+ searches)
+
+### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
+
+1. **Answer first.** The first two sentences answer the title question in full, in 40 to 60
+   words, with a number in them. Someone who stops there has the answer. This is the part an
+   AI assistant quotes.
+2. **Length: 700 to 1,000 words.** Never above 1,100. Cut the warm-up, the history and any
+   paragraph that does not add a fact.
+3. **In short.** Straight after the answer, three bullets under the heading "In short". Each
+   bullet is one fact a reader can repeat.
+4. **A number they can use.** Every post carries one table, benchmark or worked sum the reader
+   can run on their own company (a multiples table by stage, a cost range, a 13 week cash sum).
+   Put it in the top half. Every figure needs a source read this run. No source, no figure.
+5. **Question headings.** Three to five H2s, each written the way a person would ask it, each
+   opening with a one or two sentence direct answer.
+6. **Plain words.** Sentences under 20 words on average. Paragraphs of three lines at most.
+   Explain every acronym in the same sentence. A 14 year old should follow it.
+7. **Three FAQs at the end**, real questions from the topic board, each answered in under 50
+   words. Keep the FAQ schema.
+8. **One ask.** End with one line on what Hayat does for this exact problem and the booking
+   link. Keep the schema, the internal links and the HAYAT-IDENTITY line the brief already
+   requires.
+9. **Topic.** Pick from the topic board first. If the row names a buyer, write for that buyer
+   and say who the post is for in the first paragraph.
 <!-- LIVE-BOARD:END -->
 
 The site relaunched on 24 Aug 2026 with a new positioning. Everything below this

@@ -36,7 +36,7 @@ You only need to append the post object to `data/posts.json`. A GitHub Actions w
 
 ## Step 2 — Write the post (Hormozi rules, non-negotiable)
 
-- **Length:** 1400–1900 words.
+- **Length and shape:** follow "HOW EVERY POST IS WRITTEN" inside the LIVE DEMAND BOARD in `beyondelevation-keyword-strategy.md`: answer first, 700 to 1,000 words, "In short" bullets, one number the reader can use, plain words. Where that section and the rules below disagree, that section wins.
 - **Hook:** first line is a specific number, named outcome, or contrarian claim. No warm-up.
 - **Primary keyword:** in H1 title, first 100 words, excerpt, and at least 2 H2s.
 - **Answer-first H2s:** every H2 opens with a 40–60 word self-contained answer paragraph (for AEO extraction).
