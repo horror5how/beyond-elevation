@@ -665,5 +665,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional vs Part-Time Executive: They Sound the Same. The £100K Difference Says Otherwise.](https://beyondelevation.com/insights/fractional-vs-part-time-executive) — /insights/md/fractional-vs-part-time-executive.md
 - [Manufacturing KPI dashboard: the 9 numbers a US manufacturing CEO should see live](https://beyondelevation.com/insights/manufacturing-kpi-dashboard) — /insights/md/manufacturing-kpi-dashboard.md
 - [Fractional CFO for Healthcare Companies: What a Finance Leader Does That Your Billing Company Cannot](https://beyondelevation.com/insights/fractional-cfo-healthcare-companies) — /insights/md/fractional-cfo-healthcare-companies.md
+- [Your Fractional Executive's Compensation Is Telling Them Not to Care. Here Is the Structure That Fixes It.](https://beyondelevation.com/insights/fractional-executive-compensation-structure) — /insights/md/fractional-executive-compensation-structure.md
 
 > Full blog content available at /llms-full.txt
