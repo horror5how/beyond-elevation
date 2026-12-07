@@ -30,7 +30,7 @@ You only need to append the post object to `data/posts.json`. A GitHub Actions w
 1. Read `beyondelevation-keyword-strategy.md` in full. This is the source of truth for which topic to write.
 2. Read `hayat-amin-personal-brand-strategy.md`. This is the source of truth for how to reference Hayat Amin.
 3. Load `data/posts.json` and list every existing `slug` and `title`.
-4. Read the EDITORIAL RESET section first and follow its topic wheel. Work Tier 6 (role-based briefs) before anything else; Tiers 1 to 5 are the old IP-only strategy and are kept for dedup. Pick the FIRST brief whose `slug_hint` is NOT already in posts.json AND whose `primary_keyword` does not appear in any existing title.
+4. Read the EDITORIAL RESET section first. At its top is the LIVE DEMAND BOARD (between the `LIVE-BOARD` markers), rebuilt every morning from what people searched and read this month. Pick today's topic from that board, in the order it gives, and follow its rules. It outranks every tier. Only if every row on the board is already covered in posts.json, fall back to Tier 6 (role-based briefs) and Tier 7: pick the FIRST brief whose `slug_hint` is NOT already in posts.json AND whose `primary_keyword` does not appear in any existing title. Tiers 1 to 5 are the old IP-only strategy and are kept for dedup only.
 5. Justify the pick in 2–3 sentences (tier, intent, why it beats the next candidate).
 6. Outline the post: hook → answer → proof → framework → commercial close. Revise if weak.
 

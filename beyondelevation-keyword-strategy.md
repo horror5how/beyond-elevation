@@ -20,6 +20,82 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
+<!-- LIVE-BOARD:START -->
+### LIVE DEMAND BOARD, rebuilt 2026-12-07 (pick from here first)
+
+This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what people searched and read this month. Pick today's topic from it, in this order, first hit wins:
+
+1. A new question on the same subject as a post in section A (those posts were read right before someone opened the booking page).
+2. A search from section B. Google already shows us for it and nobody clicks, so one dedicated post wins it.
+3. A question from section C, as typed into Google.
+
+Rules: the title answers the search in the searcher's own words. Skip anything `data/posts.json` already covers. Three runs a day must take three different rows. Keep the topic wheel roughly in balance across the week. Only a CEO, founder or board member hiring help would search it. Never a loan topic. If every row is taken, fall back to Tier 6 and Tier 7.
+
+**A. Posts read before a booking (last 120 days)**
+
+- /insights/ai-startup-revenue-multiples-by-stage-2026 (2 visitors)
+- /insights/is-10-percent-royalty-good (2 visitors)
+- /insights/is-ai-generated-content-copyrightable-2026 (1 visitor)
+- /insights/ai-operations-vs-hiring-developers (1 visitor)
+- /insights/how-to-license-patents-step-by-step (1 visitor)
+- /insights/how-does-ip-make-money (1 visitor)
+- /insights/two-day-close (1 visitor)
+- /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
+- /insights/what-is-ai-operations (1 visitor)
+- /insights/beyond-elevation-vs-burkland-vs-kruze (1 visitor)
+
+**B. Searches Google already shows us for (last 28 days)**
+
+- 2026 dataset template software licensing recurring income market opportunity (1147 impressions, position 4.6)
+- google patents alternatives (689 impressions, position 4.5)
+- discovery patsnap alternatives (669 impressions, position 7.4)
+- derwent innovation pricing (96 impressions, position 8.1)
+- best tech for patent analysis (90 impressions, position 7.3)
+- derwent patent analytics (86 impressions, position 5.5)
+- patent search software (79 impressions, position 5.9)
+- claight alternatives (73 impressions, position 5.2)
+- ai startup valuation (66 impressions, position 7.3)
+- why are ai companies valued so high (62 impressions, position 4.2)
+- derwent patent analytics software (60 impressions, position 6.0)
+- best patent novelty search software for patent attorneys (54 impressions, position 4.8)
+- ai software valuation (49 impressions, position 15.4)
+- ai company valuation (47 impressions, position 9.0)
+- software royalty rates (46 impressions, position 20.6)
+- best provenance-backed data licensing for the ai industry? (43 impressions, position 6.3)
+- best patent analysis solutions (40 impressions, position 7.5)
+- 36. what's the impact of ai on startup valuations? (38 impressions, position 4.4)
+- best patent analysis service (38 impressions, position 6.1)
+- best patent search tools for invalidity searching, compared. (38 impressions, position 5.3)
+
+**C. Questions typed into Google**
+
+- how much does a fractional cfo charge
+- how much does a fractional cfo cost per month
+- what is a fractional chief financial officer
+- fractional cfo hourly rate
+- how much does a part time cfo cost
+- what is a part time cfo called
+- what is a part time cfo
+- how much does an outsourced cfo cost
+- what does a part time cfo do
+- how much do fractional executives get paid
+- what does a fractional executive mean
+- how much does a fractional coo charge
+- how does a fractional coo work
+- how much does a business valuation cost
+- revenue multiple vs ebitda multiple
+- revenue multiple vs pe ratio
+- earnings multiple vs pe ratio
+- what does an ai operations specialist do
+- what does an ai operations manager do
+- what does an ai operations analyst do
+- ai agents for finance and accounting
+- ai agents for d365 finance and operations
+- how can ai be used in finance
+- how much do forward deployed engineers travel
+- what does a forward deployed engineer mean
+<!-- LIVE-BOARD:END -->
+
 The site relaunched on 24 Aug 2026 with a new positioning. Everything below this
 section (Tiers 1 to 5) is the OLD IP-only strategy: keep it for dedup checks and
 keyword history, but DO NOT pick topics from the old IP-only angle by default.
