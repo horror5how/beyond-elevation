@@ -1,13 +1,23 @@
-Every December, SMEs invoice record revenue. By February, 23% are in a cash crisis.
+Your first technical hire just got a Series A offer.
 
-The gap is not seasonality.
+Everything they built walks out the door with them.
 
-It is 47-day payment terms running into a 3-week holiday shutdown.
+The architecture, the training methodology, the deployment scripts.
 
-A fractional CFO maps this in September.
+73% of UK tech startups have no properly executed IP assignment from their first hires.
 
-Pre-negotiated facility. Staged invoicing. Supplier terms locked before January 2.
+That gap becomes your largest liability in due diligence.
 
-The companies that will struggle in Q1 2027 are already struggling. They just haven't opened the bank statement yet.
+Three moves to fix this week:
 
-#FractionalCFO #CashFlow #SME
+IP assignment — signed, witnessed, explicit
+Trade secret inventory — document what they built
+Separation checklist — access revoked, downloads reviewed
+
+One founder lost 18 months of product IP. The assignment was unsigned.
+
+Two hours and £500 fixes it.
+
+January job moves are coming.
+
+#IPStrategy #TradeSecrets #TechStartups
