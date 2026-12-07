@@ -11207,3 +11207,19 @@ Hayat Amin argues this mislabelling is the single costliest hire confusion for c
 A fractional executive serves three to five companies simultaneously, brings a repeatable framework for the function they own, and charges a fixed retainer for outcomes rather than hours. A part-time executive works exclusively for one company on a reduced schedule — typically three or four days per week — and is paid a pro-rata salary. The structural difference, multiple clients versus single employer, changes everything ab
 
 ---
+
+## Manufacturing KPI dashboard: the 9 numbers a US manufacturing CEO should see live
+
+URL: https://beyondelevation.com/insights/manufacturing-kpi-dashboard
+
+A manufacturing KPI dashboard is worth building when it shows the CEO 9 numbers every morning, read live from the ERP, the machines and the bank, instead of rebuilt in a spreadsheet at month end. Start with OEE on your bottleneck machine and finish with cash. The list below is in that order, with the system each number lives in and the decision it changes.
+
+[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and he builds the joins behind a dashboard like this inside companies himself. This piece is for the CEO or COO of a US manufacturer of 20 to 500 people who can't see this week's numbers until the middle of next month.
+
+## Why month end is too late for a plant
+
+A month-end pack tells you what happened 30 to 45 days ago. By then the late order has shipped late, the scrap has been scrapped and the overtime has been paid. A live number gives you the same fact while you can still act on it: on Tuesday, not on the 15th of next month.
+
+Most manufacturers already own the data. The problem is that it sits in 4 or 5 systems that don't talk to each other. The Manufacturing Leadership Council's Smart Factories and Digital Production Survey, published on 31 January 2025, found 22% of manufacturers scaling or at scale with AI and another 42% piloting at least one AI project. 22% named lack of data interoperability as a top three roadblock. 49% expecte
+
+---

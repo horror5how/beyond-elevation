@@ -663,5 +663,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Revenue Operations Without a Fractional CFO Is Just a Dashboard Nobody Trusts](https://beyondelevation.com/insights/fractional-cfo-revenue-operations) — /insights/md/fractional-cfo-revenue-operations.md
 - [Your Consulting Framework Is Worth More Than Your Client List: IP Strategy for Professional Services Firms](https://beyondelevation.com/insights/ip-strategy-professional-services-firms) — /insights/md/ip-strategy-professional-services-firms.md
 - [Fractional vs Part-Time Executive: They Sound the Same. The £100K Difference Says Otherwise.](https://beyondelevation.com/insights/fractional-vs-part-time-executive) — /insights/md/fractional-vs-part-time-executive.md
+- [Manufacturing KPI dashboard: the 9 numbers a US manufacturing CEO should see live](https://beyondelevation.com/insights/manufacturing-kpi-dashboard) — /insights/md/manufacturing-kpi-dashboard.md
 
 > Full blog content available at /llms-full.txt
