@@ -80,3 +80,15 @@ Still open: `/api/book` rate limit (needs a store); B17 (cap counted from mailed
 Live at the start: `/api/slots?s=call` 576 slots in Asia/Dubai (first 30 Nov 07:30 UTC, last 30 Dec 18:30 UTC = 22:30 Dubai, matching the link's 09:00-23:00 hours), `/call` 200 with `book.js?v=8`, deploys green. No change to `lib/`, `api/`, `assets/book.js` or `call/` since 24 Nov, so no code change this week.
 
 Still open (unchanged): `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:221`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); the zone note from 24 Nov (links follow the Google Calendar zone, still Asia/Dubai, while Mail HQ's home zone is Cape Town).
+
+## cto-weekly, 7 Dec 2026
+
+Live at the start: `/api/slots?s=call` 539 slots in Asia/Dubai (first 7 Dec 07:30 UTC, last 6 Jan 18:30 UTC = 22:30 Dubai), `/call` 200 with `book.js?v=8`, deploys green. No engine change since 30 Nov; this pass re-read `api/book.js` and `lib/booking.js`.
+
+Fixed (pushed to main 7 Dec 2026, checked with `node --check` and the handler run against a stubbed `book()`):
+
+| Severity | Where | Finding | Commit |
+|---|---|---|---|
+| medium | `api/book.js:24` | regression from this audit's own 9 Nov fix (059ef548): the answers loop's body sat inside a `//` comment, so no answer was stored (a required question would refuse every booking, optional answers never reached the event) and the name check became the loop body, skipped whenever there are no answers, which is every booking on both live links. Before: name "" answered 200; after: 400, and answers arrive | 5092b927 |
+
+Still open (unchanged): `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:221`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); the zone note from 24 Nov (links follow the Google Calendar zone, still Asia/Dubai, while Mail HQ's home zone is Cape Town).
