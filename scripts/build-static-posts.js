@@ -226,6 +226,49 @@ function rewriteInternalLinks(body = '') {
     .replace(/(href=["'])(?:https?:\/\/(?:www\.)?beyondelevation\.com)?\/blog\/?(["'#?])/gi, '$1/insights/$2');
 }
 
+// === Reading layout helpers (article pages only) ===
+// Minutes to read at ~230 words a minute, from the body's visible words.
+function readingTime(body = '') {
+  const words = stripTags(body).split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 230));
+}
+
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+// 2026-12-07 -> 7 December 2026. Anything else is shown as it was written.
+function prettyDate(d = '') {
+  const m = String(d).match(/^(\d{4})-(\d{2})-(\d{2})/);
+  if (!m || !MONTHS[+m[2] - 1]) return String(d);
+  return `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}`;
+}
+
+// Presentation-only wrappers around the stored body. Text, links and heading
+// markup are untouched: tables get a scroll container for small screens, and
+// an "In short" heading followed by a list becomes a callout.
+function decorateBody(body = '') {
+  return String(body)
+    .replace(/<table[\s\S]*?<\/table>/gi, t => `<div class="rd-table">${t}</div>`)
+    .replace(/(<h[2-4][^>]*>\s*In short:?\s*<\/h[2-4]>\s*<(ul|ol)[\s\S]*?<\/\2>)/gi, '<div class="rd-inshort">$1</div>');
+}
+
+// Round author photo: posts store '../assets/<file>.jpg'; serve it root-relative.
+function authorPhotoPath(post, author) {
+  // Posts by Hayat carry the old logo tile as authorPhoto; use his real photo.
+  if (author === 'Hayat Amin') return '/assets/hayat-amin-avatar.webp';
+  const raw = post.authorPhoto || '../assets/be-author-headshot.jpg';
+  if (/^https?:\/\//.test(raw)) return raw;
+  return '/' + String(raw).replace(/^(\.\.\/|\.\/|\/)+/, '');
+}
+
+// Related posts as a plain list (same four links the old card grid carried).
+function relatedList(related) {
+  if (!related || !related.length) return '';
+  const items = related.map(p => `        <li><a href="/insights/${p.slug}"><span>${escapeHtml(categoryLabel(p.category))}</span>${escapeHtml(p.title || '')}</a></li>`).join('\n');
+  return `
+      <ul>
+${items}
+      </ul>`;
+}
+
 function relatedCards(related) {
   if (!related || !related.length) return '';
   const cards = related.map(p => `    <a class="inscard" href="/insights/${p.slug}">
@@ -318,10 +361,15 @@ function pageTemplate(post, related) {
     ? `\n<script type="application/ld+json">${JSON.stringify(faqSchema)}</script>`
     : '';
 
-  const body = rewriteInternalLinks(post.body);
+  const body = decorateBody(rewriteInternalLinks(post.body));
+  const minutes = readingTime(post.body);
+  const photo = authorPhotoPath(post, author);
+  const authorBio = author === 'Hayat Amin'
+    ? `<p><a href="https://meethayat.com">Hayat Amin</a> is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.</p>`
+    : '';
   const excerpt = post.excerpt ? `<p class="standfirst">${escapeHtml(decodeEntities(stripTags(post.excerpt)))}</p>` : '';
   const heroImg = heroPath
-    ? `\n  <img class="article-hero" src="${heroPath}" alt="${escapeHtml(post.title)}" style="width:100%;height:auto;display:block;margin:26px 0 6px;border:1px solid var(--line)" decoding="async">`
+    ? `\n  <figure class="rd-hero"><img class="article-hero" src="${heroPath}" alt="${escapeHtml(post.title)}" decoding="async"></figure>`
     : '';
 
   return `<!doctype html>
@@ -344,28 +392,49 @@ function pageTemplate(post, related) {
 <meta property="article:published_time" content="${datePublished}">
 <meta property="article:modified_time" content="${dateModified}">
 <link rel="stylesheet" href="/assets/style.css?v=45">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/assets/reading.css?v=1">
 <script type="application/ld+json">${JSON.stringify(articleSchema)}</script>
 <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>${faqScript}
 </head>
-<body>
+<body class="reading">
 <a class="skip" href="#main">Skip to content</a>
 
 ${NAV}
 
 <main class="article">
-  <p class="mono">${escapeHtml(label)}</p>
+  <p class="rd-cat">${escapeHtml(label)}</p>
   <h1>${escapeHtml(post.title)}</h1>
-  <p class="mono">${escapeHtml(author)} · Updated ${escapeHtml(dateModified)}</p>${heroImg}
   ${excerpt}
+  <div class="rd-byline">
+    <img class="rd-avatar" src="${photo}" alt="${escapeHtml(author)}" width="40" height="40" decoding="async">
+    <div class="rd-byline-text">
+      <span class="rd-author">${escapeHtml(author)}</span>
+      <span class="rd-meta">Updated <time datetime="${escapeHtml(dateModified)}">${escapeHtml(prettyDate(dateModified))}</time> · ${minutes} min read</span>
+    </div>
+  </div>${heroImg}
   ${body}
+  <footer class="rd-end">
+    <div class="rd-authorcard">
+      <img src="${photo}" alt="${escapeHtml(author)}" width="56" height="56" loading="lazy" decoding="async">
+      <div>
+        <p class="rd-authorname">${escapeHtml(author)}</p>
+        ${authorBio}
+      </div>
+    </div>
+    <div class="rd-cta">
+      <p class="rd-cta-title">Still reading? Talk it through instead.</p>
+      <p>A free 30-minute call with Hayat Amin, set up by Clara. Straight answer, no pitch, if there is nothing worth doing, we say so.</p>
+      <a class="rd-btn" href="/call">Book a free call <span class="arw">↗</span></a>
+    </div>
+    <nav class="rd-more" aria-label="Related insights">
+      <h2>Keep reading</h2>${relatedList(related)}
+      <p class="rd-links"><a href="${pos.href}">${escapeHtml(pos.name)} →</a><a href="/insights">All insights →</a></p>
+    </nav>
+  </footer>
 </main>
-
-<section class="storynav" style="border-top:0;padding-top:0">
-  <a href="${pos.href}"><p class="mono">The position behind it</p><b>${escapeHtml(pos.name)} →</b></a>
-  <a href="/insights"><p class="mono">Keep reading</p><b>All insights →</b></a>
-</section>
-${relatedCards(related)}
-${GKSLIM}
 
 ${FOOTER}
 <script src="/assets/site.js?v=12"></script>
