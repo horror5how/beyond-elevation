@@ -27,7 +27,7 @@ Forward deployed engineer job listings grew about 800% between January and Septe
 
 Azumo, a nearshore firm, cites LatamCent data putting a junior Latin American FDE at $3,600 to $5,200 a month, about $53,000 a year at the midpoint, and says senior placements land at 40 to 50% of equivalent US posted pay. Treat every nearshore saving as the vendor's own claim. None of the 4 nearshore and offshore pages we read prints a monthly rate for a senior engineer.
 
-## When a nearshore or staffed FDE works
+## The 3 conditions for a nearshore or staffed FDE to work
 
 The cheaper routes work when 3 things are already true in your company. You know what has to be built, written down as one job with a finish line. You have a technical lead or a head of operations who'll give the engineer direction every day. And the engineer can get access to the systems on day one: the CRM, the ERP, the accounting package and the data warehouse.
 

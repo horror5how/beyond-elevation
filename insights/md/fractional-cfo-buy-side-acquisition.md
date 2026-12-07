@@ -9,9 +9,9 @@ site: Beyond Elevation
 
 # The Acquisition CFO: What a Fractional CFO Does Before, During, and After You Buy a Company
 
-Between 70 and 90 percent of acquisitions fail to create value, according to Harvard Business Review's most-cited M&A research. The price tag is not what kills these deals. The numbers inside the target's data room are. [Hayat Amin](https://meethayat.com), who has sat on both sides of acquisition tables across three exits including American Express and TripAdvisor, argues that the single highest-ROI move a buyer can make is hiring a fractional CFO before the letter of intent is signed — not after. The cost is a fraction of one bad earn-out clause.
+Between 70 and 90 percent of acquisitions fail to create value, according to Harvard Business Review's most-cited M&A research. The numbers inside the target's data room kill these deals, not the price tag. [Hayat Amin](https://meethayat.com), who has sat on both sides of acquisition tables across three exits including American Express and TripAdvisor, says the highest-ROI move a buyer can make is hiring a fractional CFO before the letter of intent is signed, not after. The cost is a fraction of one bad earn-out clause.
 
-According to McKinsey's 2025 M&A report, acquirers overpay by 15 to 30 percent on average. That overpayment is not a negotiation failure. It is a financial diligence failure. The company below the spreadsheet looks different from the company inside it, and most buyers do not have a CFO sharp enough to tell the difference until it is too late.
+According to McKinsey's 2025 M&A report, acquirers overpay by 15 to 30 percent on average. That overpayment is a financial diligence failure, not a negotiation failure. The company below the spreadsheet looks different from the company inside it, and most buyers do not have a CFO sharp enough to tell the difference until it is too late.
 
 ## Why do most company acquisitions fail financially?
 
@@ -23,17 +23,17 @@ Hayat Amin says the tell is always in the cash conversion. If the target's adjus
 
 ## What does a fractional CFO do in a buy-side acquisition?
 
-A fractional CFO in a buy-side deal rebuilds the target's financial story from raw data, stress-tests the valuation model, and structures the deal terms so the buyer's downside is capped. This is financial diligence plus deal structuring, not bookkeeping — and it is the gap between what your accountant does and what the deal requires.
+A fractional CFO in a buy-side deal rebuilds the target's financial story from raw data, stress-tests the valuation model, and structures the deal terms so the buyer's downside is capped. This is financial diligence plus deal structuring, not bookkeeping, and it is the gap between what your accountant does and what the deal requires.
 
 The work breaks into three phases. Before the LOI, the fractional CFO builds a shadow model of the target using public data, industry benchmarks, and whatever the seller's teaser provides. This model sets the walk-away price before emotional momentum takes over. During diligence, the CFO gets into the data room and re-derives revenue, EBITDA, working capital, and cash flow from source records. Every adjustment the seller's banker has made gets challenged, documented, and either confirmed or reversed. At close, the CFO negotiates the financial terms: the completion accounts mechanism, the working capital peg, the earn-out triggers, and the warranty schedule.
 
-Hayat Amin's approach at [Beyond Elevation](/) starts with what he calls the Buy-Side Due Diligence Diagnostic — six financial pressure points that predict whether a deal will create or destroy value. If more than two of the six flash red, the recommendation is to renegotiate or walk. No ego, no sunk-cost attachment to the deal. That diagnostic has stopped three deals in the last 18 months that would have lost the buyer money.
+Hayat Amin's approach at [Beyond Elevation](/) starts with what he calls the Buy-Side Due Diligence Diagnostic, six financial pressure points that predict whether a deal will create or destroy value. If more than two of the six flash red, the recommendation is to renegotiate or walk. No ego, no sunk-cost attachment to the deal. That diagnostic has stopped three deals in the last 18 months that would have lost the buyer money.
 
 ## When should you bring in a fractional CFO for an acquisition?
 
 Bring in a fractional CFO before the letter of intent, not after. The conventional advice is to hire financial diligence help once the LOI is signed and the data room opens. That is too late. By the time the LOI is signed, the buyer has already anchored on a price, the team has emotional momentum, and walking away feels like failure.
 
-Hayat Amin argues that the highest-leverage work happens in the two weeks before the LOI. This is when the fractional CFO builds the shadow model, sets the walk-away price, and structures the offer so the financial protections are baked into the term sheet from day one. If you wait until the data room opens, you are negotiating from inside the deal instead of above it.
+Hayat Amin argues that the most important work happens in the two weeks before the LOI. This is when the fractional CFO builds the shadow model, sets the walk-away price, and structures the offer so the financial protections are baked into the term sheet from day one. If you wait until the data room opens, you are negotiating from inside the deal instead of above it.
 
 The practical trigger is simple: the moment a CEO says the words "we are thinking about acquiring" to anyone on the team, that is the moment to bring in a fractional CFO. Not when the banker calls. Not when the data room link arrives. The day the idea becomes a conversation.
 
@@ -49,7 +49,7 @@ Compare that to the cost of overpaying. On a 10 million pound deal, a 20 percent
 
 The Hayat Amin Buy-Side Diagnostic is a six-point financial stress test that separates acquisitions worth pursuing from ones that look good in a teaser but collapse under scrutiny. Run these six checks against any target's data room before you agree to a price.
 
-**1. Cash conversion ratio.** Divide free cash flow by adjusted EBITDA. Below 60 percent, the earnings are not real in the way the buyer needs them to be. Something is consuming the cash — capex, working capital, or adjustments the banker is hiding behind the word "normalised."
+**1. Cash conversion ratio.** Divide free cash flow by adjusted EBITDA. Below 60 percent, the earnings are not real in the way the buyer needs them to be. Something is consuming the cash, capex, working capital, or adjustments the banker is hiding behind the word "normalised."
 
 **2. Customer concentration.** If the top three customers represent more than 40 percent of revenue, the buyer is acquiring a client relationship, not a business. One contract loss post-close wipes out the acquisition thesis.
 
@@ -71,11 +71,11 @@ The integration checklist is specific. Week one: consolidate bank accounts and c
 
 Most buyers underestimate this phase. They assume the deal team hands off to the finance team and the finance team absorbs it. In practice, the finance team is already at capacity, the target's finance function is usually one overworked bookkeeper, and nobody owns the gap. A fractional CFO owns it, fills it, and leaves when the reporting runs clean.
 
-## What to do this week if you are considering an acquisition
+## Your move this week if you are considering an acquisition
 
 If you are evaluating a target or have already received a teaser, the highest-value next step is a 60-minute call with a fractional CFO who has done buy-side work. Bring the teaser, the asking price, and your three biggest concerns. A good CFO will tell you in that hour whether the deal shape makes financial sense and what the first three diligence questions should be.
 
-Beyond Elevation runs buy-side CFO engagements for lower-mid-market companies acquiring in the UK, US, and UAE. The work starts with Hayat Amin's Buy-Side Diagnostic and runs through close and integration. Book a call at [meethayat.com](https://meethayat.com) or read more about our [fractional CFO](/cfo) service. If you want to understand what your own company's finance function should look like before you start acquiring, read [what a good fractional CFO does in the first 100 days](/insights/first-100-days-fractional-cfo/) and [exit-ready is a finance state, not a banker deck](/insights/exit-ready-finance-function/).
+Beyond Elevation runs buy-side CFO engagements for lower-mid-market companies acquiring in the UK, US, and UAE. The work starts with Hayat Amin's Buy-Side Diagnostic and runs through close and integration. Book a call at [meethayat.com](https://meethayat.com) or read more about our [fractional CFO](/cfo) service. If you want to understand what your own company's finance function should look like before you start acquiring, read [what a good fractional CFO does in the first 100 days](/insights/first-100-days-fractional-cfo/) and [exit-ready is about your finance function, not a banker's deck](/insights/exit-ready-finance-function/).
 
 
 
