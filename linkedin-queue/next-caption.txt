@@ -1,23 +1,13 @@
-Your first technical hire just got a Series A offer.
+Most companies start 2027 with 12 AI subscriptions and 0 AI agents.
 
-Everything they built walks out the door with them.
+Here are the 3 that pay back in week one.
 
-The architecture, the training methodology, the deployment scripts.
+AP invoice agent: 4 hours → 8 minutes per week. Runs every night.
 
-73% of UK tech startups have no properly executed IP assignment from their first hires.
+Contract renewal agent: catches the 23% of auto-renewals founders miss every January.
 
-That gap becomes your largest liability in due diligence.
+Payroll anomaly agent: flags the variance before your CFO sees it on payday.
 
-Three moves to fix this week:
+Your AI stack is not your competitive advantage. Your AI ops layer is.
 
-IP assignment — signed, witnessed, explicit
-Trade secret inventory — document what they built
-Separation checklist — access revoked, downloads reviewed
-
-One founder lost 18 months of product IP. The assignment was unsigned.
-
-Two hours and £500 fixes it.
-
-January job moves are coming.
-
-#IPStrategy #TradeSecrets #TechStartups
+#AIOperations #FractionalCFO #AIStrategy
