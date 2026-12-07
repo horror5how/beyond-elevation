@@ -1,13 +1,13 @@
-Most companies start 2027 with 12 AI subscriptions and 0 AI agents.
+Most founders think their Series B pitch is about growth.
 
-Here are the 3 that pay back in week one.
+It is not.
 
-AP invoice agent: 4 hours → 8 minutes per week. Runs every night.
+Investors in 2026 want unit economics. Contribution margin. Customer payback period. EBITDA bridge.
 
-Contract renewal agent: catches the 23% of auto-renewals founders miss every January.
+92% of founders cannot answer those questions in a 15-minute investor call without calling their accountant first.
 
-Payroll anomaly agent: flags the variance before your CFO sees it on payday.
+A fractional CFO builds those models weekly. So when the call comes, the number is instant.
 
-Your AI stack is not your competitive advantage. Your AI ops layer is.
+£4,500 a month. No equity, no pension, no notice period.
 
-#AIOperations #FractionalCFO #AIStrategy
+#FractionalCFO #SeriesB #StartupFinance
