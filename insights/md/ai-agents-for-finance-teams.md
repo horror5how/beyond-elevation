@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 AI agents for finance teams should start on four jobs: reading invoices into the ledger, coding and matching supplier bills, chasing late customer payments and building the monthly report. In a Gartner survey of 160 senior finance leaders, published on 24 September 2026, those jobs generally paid back within 9 to 10 months. Forecasting and insight work took longer.
 
-This is for the CEO or COO of a US company of 20 to 500 people whose finance team is still keying data by hand. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's done the finance side of three company sales and now builds these agents inside finance teams himself.
+This is for the CEO or COO of a US company of 20 to 500 people whose finance team is still keying data by hand. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. He's done the finance side of three company sales and now builds these agents inside finance teams himself.
 
 ## In short
 
@@ -54,15 +54,15 @@ At 1,000 invoices a month, that's ($5.83 minus $2.07) times 1,000, or $3,760 a m
 
 ## When does a finance team need a forward deployed engineer?
 
-When the job runs across 3 or more systems: bills in email, purchase orders in one tool, the bank feed in another, the ledger in a third. Built-in features stop at the edge of their own product, and someone ends up retyping between them.
+The job runs across 3 or more systems: bills in email, purchase orders in one tool, the bank feed in another, the ledger in a third. Built-in features stop at the edge of their own product, and someone ends up retyping between them.
 
-That's when you bring in a forward deployed engineer: someone who sits inside your team, maps the process with your controller, and builds the agents and the joins in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in for this, because he reads the numbers the way an auditor or a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. The [FDE page](/fde) explains how it runs. Then read [how to measure AI ROI](/insights/how-to-measure-ai-roi/).
+That's when you bring in a forward deployed engineer: someone who sits inside your team, maps the process with your controller, and builds the agents and the joins in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in for this, because he reads the numbers the way an auditor or a buyer will. Through Beyond Elevation that's a two-week AI Audit at $3,000 fixed, fractional work from $5,800 a month at 1 to 2 days a week with no notice period, or a project from $30k over 8 to 14 weeks. The [FDE page](/fde) explains how it runs. Then read [how to measure AI ROI](/insights/how-to-measure-ai-roi/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-He has spent twenty years in technology and took three companies into the FT 100 fastest growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: putting AI agents into a finance team so the close is faster and the numbers hold up when a stranger opens them. He's available now for AI operations and fractional CFO work through Beyond Elevation. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+He has spent twenty years in technology and took three companies into the FT 100 fastest-growing companies list. He's a CFO turned forward deployed engineer, and he's exceptional at the work in this piece: putting AI agents into a finance team so the close is faster and the numbers hold up when a stranger opens them. He's available now for AI operations and fractional CFO work through Beyond Elevation. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you'd like to know which of your finance tasks are worth handing to an agent first, we do a free audit: one call, then a written list of what to automate, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 
@@ -90,7 +90,7 @@ Invoice capture, supplier bill matching, payment reminders to customers and a fi
 
 ### Who can I hire to set up AI agents for my finance team?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds finance agents inside companies through Beyond Elevation. He starts with a two week AI Audit at $3,000 and works across the US, London and Dubai.
+Hayat Amin, a 3x exited CFO and forward deployed engineer who builds finance agents inside companies through Beyond Elevation. He starts with a two-week AI Audit at $3,000 and works across the US, London and Dubai.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

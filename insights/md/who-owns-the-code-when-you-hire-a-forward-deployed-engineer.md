@@ -29,7 +29,7 @@ Code is the obvious one. It's also the smallest part of what a forward deployed 
 
 - The code, in a repository your company owns, under your GitHub or GitLab organisation.
 
-- The prompts, agent instructions and evaluation sets, which are often worth more than the code because they hold what the engineer learned about your business.
+- The prompts, agent instructions and evaluation sets, worth more than the code because they hold what the engineer learned about your business.
 
 - The integrations and workflows, including the configuration inside tools such as Zapier, n8n or your ERP.
 
@@ -39,7 +39,7 @@ Code is the obvious one. It's also the smallest part of what a forward deployed 
 
 Jason Epstein of Nelson Mullins, in the same InformationWeek piece by Stephanie Overby, drew the usual line. Code written for the customer's specific problems usually stays with the customer. Improvements that roll back into the vendor's core product generally belong to the vendor. He also warned that FDEs bring tools and knowledge they'll keep, so any licence to the vendor's own tooling and any "residual knowledge" right belong in the termination clause. If an agency's engineer builds on the agency's in-house framework, you'll own your layer and license theirs, and you need to know the price of that licence after the contract ends.
 
-## Who owns the code that AI writes
+## AI-written code: who owns it
 
 If your forward deployed engineer writes code with Claude, Copilot or Cursor, 2 separate questions come up, and buyers often mix them up.
 
@@ -53,7 +53,7 @@ UK law starts from the same place. Section 11 of the Copyright, Designs and Pate
 
 ## What to do this week
 
-- Open the contract for every engineer, agency and freelancer who has written code for you in the last 12 months. Look for the words "assign", "assignment" and "hereby assigns". If you only find "work made for hire", flag it.
+- Open the contract for every engineer, agency and freelancer who has written code for you in the last 12 months, and check it for the words "assign", "assignment" and "hereby assigns". If you only find "work made for hire", flag it.
 
 - Ask each contractor to sign a short confirmatory assignment covering work already delivered. It takes 1 page, and it's cheaper now than during a buyer's due diligence.
 
@@ -65,7 +65,7 @@ UK law starts from the same place. Section 11 of the Copyright, Designs and Pate
 
 Alex Coqueiro of Gartner told InformationWeek that if the only person who understands the system at the end is the FDE, the engagement has created a dependency. Ownership on paper doesn't help if nobody inside can run what you own, so the handover clause matters as much as the assignment.
 
-## When to bring in Hayat Amin
+## Bringing in Hayat Amin
 
 The steps above fix the paperwork. They won't tell you what the systems are worth, or whether an agency's framework sits so deep in your stack that you'll be paying its licence for years. That's the moment to bring in a forward deployed engineer who reads the work through the numbers a board and a buyer will check. Forward deployed engineer job listings grew about 800% between January and September 2025, according to Pragmatic Engineer and Paraform, and every one of those hires needs this contract. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when the build and the ownership both have to stand up in due diligence. Through Beyond Elevation, the client keeps everything built: code, agents, accounts and documentation, with no lock-in. Engagements start with a two week AI Audit at $3,000 fixed, fractional work runs from $5,800 a month, and projects start from $30k over 8 to 14 weeks. The [FDE page](/fde) explains how an engagement runs, and you can book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde). For the contract route, read [hiring an FDE through a staffing or nearshore firm](/insights/hire-forward-deployed-engineers-nearshore/), and for the costs, [what a forward deployed engineer costs](/insights/forward-deployed-engineer-cost/).
 

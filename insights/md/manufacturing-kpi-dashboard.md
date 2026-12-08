@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A manufacturing KPI dashboard is worth building when it shows the CEO 9 numbers every morning, read live from the ERP, the machines and the bank, instead of rebuilt in a spreadsheet at month end. Start with OEE on your bottleneck machine and finish with cash. The list below is in that order, with the system each number lives in and the decision it changes.
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and he builds the joins behind a dashboard like this inside companies himself. This piece is for the CEO or COO of a US manufacturer of 20 to 500 people who can't see this week's numbers until the middle of next month.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. He's sat on the finance side of three company sales, and builds the joins behind a dashboard like this inside companies himself. This piece is for the CEO or COO of a US manufacturer of 20 to 500 people who can't see this week's numbers until the middle of next month.
 
 ## Month end is too late for a plant
 
@@ -33,7 +33,7 @@ Wrong for: a shop with 4 machines and an owner on the floor every hour. They alr
 
 ### 2. Downtime by cause, in dollars
 
-"The line was down" isn't a number. Downtime ranked by cause and priced is. MachineMetrics says it captures every stoppage regardless of duration, categorises it from machine signals and ranks it by what it costs. The decision this changes is the maintenance plan: which machine gets the technician first, and which spare part sits on the shelf. Pair it with a maintenance system so the fix is logged against the cause. MaintainX lists a free Basic plan, Essential at $20 per user a month billed annually ($25 monthly) and Premium at $65 ($75 monthly).
+Saying "the line was down" tells you nothing. Downtime ranked by cause and priced does. MachineMetrics says it captures every stoppage regardless of duration, categorises it from machine signals and ranks it by what it costs. The decision this changes is the maintenance plan: which machine gets the technician first, and which spare part sits on the shelf. Pair it with a maintenance system so the fix is logged against the cause. MaintainX lists a free Basic plan, Essential at $20 per user a month billed annually ($25 monthly) and Premium at $65 ($75 monthly).
 
 Wrong for: plants whose machines are too old to give a signal. Start with an operator logging stops on a tablet, then add sensors.
 
@@ -135,7 +135,7 @@ Yes. Power BI Pro is $14 per user a month paid yearly. Most ERPs and tools in a 
 
 ### Is a manufacturing KPI dashboard in Excel good enough?
 
-For the first month, yes. A shared sheet updated daily is the fastest way to learn which numbers the team actually uses. It stops being enough when someone's spending hours a week rebuilding it.
+For the first month, yes. A shared sheet updated daily is the fastest way to learn which numbers the team uses most. It stops being enough when someone's spending hours a week rebuilding it.
 
 ### What's the difference between a production KPI dashboard and a CEO dashboard?
 

@@ -15,15 +15,15 @@ Hayat Amin proved this pattern in a recent Beyond Elevation engagement. A SaaS c
 
 Revenue operations is the fastest-growing function in scaling companies. According to Forrester's 2026 B2B Revenue Operations Survey, companies with mature RevOps grow revenue 19% faster and are 15% more profitable than those without it. But most companies build revenue operations on CRM data alone, skipping the finance layer, then wondering why investors don't trust their numbers.
 
-## What Does Revenue Operations Mean for a Scaling Company?
+## What does revenue operations mean for a scaling company?
 
-Revenue operations is the alignment of sales, marketing, customer success and finance data into a single revenue model that a board, an investor or a lender can verify against the general ledger. It turns pipeline activity into recognised, auditable revenue, not just a CRM dashboard or a sales ops function with a new title. Without that alignment, every number your company presents is an opinion, not a fact.
+Revenue operations is the alignment of sales, marketing, customer success and finance data into a single revenue model that a board, an investor or a lender can verify against the general ledger. It turns pipeline activity into recognised, auditable revenue. A CRM dashboard, or a sales ops function with a new title, doesn't do that. Without that alignment, every number your company presents is an opinion, not a fact.
 
 Most scaling companies treat RevOps as a sales problem. They hire a RevOps manager who reports to the VP of Sales and spends their time cleaning Salesforce data, building pipeline reports, and chasing deal stage accuracy. That is sales operations with a rebrand.
 
 Real revenue operations sits at the intersection of three systems: your CRM (what you expect to close), your billing platform (what you invoiced), and your general ledger (what you can recognise under ASC 606 or IFRS 15). These three systems disagree almost always, and someone needs to reconcile them. That someone is a CFO, not a sales ops analyst.
 
-## Why Do Revenue Operations Break Without a Fractional CFO?
+## Why do revenue operations break without a fractional CFO?
 
 Revenue operations break without a fractional CFO because nobody in the revenue chain understands revenue recognition rules, deferred revenue mechanics, or what an auditor will accept as evidence of a closed deal. Sales teams book revenue when a contract is signed. Finance recognises it when the performance obligation is satisfied. The gap between those two events is where every RevOps failure lives.
 
@@ -33,7 +33,7 @@ Here is what that looks like in practice. A company closes a £120,000 annual co
 
 This is not an edge case. According to [Beyond Elevation's revenue recognition guide](/insights/revenue-recognition-startups-cfo-guide/), the majority of scaling SaaS companies have material differences between booked and recognized revenue.
 
-## What Does a Fractional CFO Fix in Revenue Operations in the First 30 Days?
+## What does a fractional CFO fix in revenue operations in the first 30 days?
 
 A fractional CFO fixes the five operational gaps that cause revenue data to contradict itself across systems. These are not strategic recommendations. They are operational fixes that a CFO-grade operator wires into the business in the first month. Beyond Elevation calls this the Revenue Operations Diagnostic, and it runs the same five checks on every new engagement.
 
@@ -49,7 +49,7 @@ Hayat Amin's Revenue Operations Diagnostic covers five reconciliation points:
 
 **5. Pipeline-to-forecast accuracy.** Compare last quarter's pipeline forecast to actual recognised revenue. The variance tells you whether your RevOps model predicts revenue or just counts pipeline. A healthy variance is under 10%. Beyond Elevation's data across 40+ fractional CFO engagements shows the median scaling company runs at 22% variance before a CFO touches it.
 
-## How Does Broken Revenue Operations Kill Your Next Fundraise?
+## How does broken revenue operations kill your next fundraise?
 
 Broken revenue operations kill a fundraise in due diligence, not in the pitch. Every investor runs a revenue reconciliation within the first two weeks of diligence. They pull the CRM data, compare it to the GL, and score the gap. A gap above 10% triggers a quality of earnings review. That review costs £30,000 to £80,000 and delays the round by six to eight weeks. Some investors walk instead of paying for it.
 
@@ -57,7 +57,7 @@ Hayat Amin reminds founders that the 10.2x funding stat applies here directly: c
 
 A fractional CFO at [Beyond Elevation](https://beyondelevation.com) runs the Revenue Operations Diagnostic before the first investor meeting, not after the diligence request lands. That sequence matters. Fixing a 15% revenue gap takes three to six weeks. Finding it during diligence means you are fixing it while the clock runs and the investor's patience expires.
 
-## What Does Revenue Operations Alignment Cost?
+## What does revenue operations alignment cost?
 
 A permanent VP of Finance or Head of Revenue Operations commands £120,000 to £180,000 base salary in London, plus equity, benefits, and a 90-day ramp before they deliver anything. A fractional CFO running a revenue operations overhaul costs £4,000 to £8,000 per month and delivers the diagnostic in 30 days.
 
