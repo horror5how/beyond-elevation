@@ -11279,3 +11279,29 @@ Most companies built their 2024-2026 AI infrastructure around model serving: get
 The shift demands a fundamentally different operat
 
 ---
+
+## AI agents for finance teams: where to start
+
+URL: https://beyondelevation.com/insights/ai-agents-for-finance-teams
+
+AI agents for finance teams should start on four jobs: reading invoices into the ledger, coding and matching supplier bills, chasing late customer payments and building the monthly report. In a Gartner survey of 160 senior finance leaders, published on 24 September 2026, those jobs generally paid back within 9 to 10 months. Forecasting and insight work took longer.
+
+This is for the CEO or COO of a US company of 20 to 500 people whose finance team is still keying data by hand. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He's done the finance side of three company sales and now builds these agents inside finance teams himself.
+
+## In short
+
+- Start where the work is repetitive and the answer is checkable: data extraction, accounts payable, accounts receivable and report creation. Gartner found these pay back in 9 to 10 months.
+
+- Leave forecasting, insight generation and data clean-up until later. Gartner found they take longer to show value.
+
+- An agent drafts and a person approves. No agent moves money on its own in the first 90 days.
+
+## Which finance jobs should AI agents do first?
+
+The jobs with a right answer you can check. An invoice amount is right or wrong in seconds. A forecast can't be checked until the quarter is over. Here are the four, in build order, with the benchmark each one moves.
+
+JobWhat the agent doesBenchmark to beat
+
+1. Invoice and receipt captureReads PDFs and ema
+
+---

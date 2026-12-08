@@ -667,5 +667,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Fractional CFO for Healthcare Companies: What a Finance Leader Does That Your Billing Company Cannot](https://beyondelevation.com/insights/fractional-cfo-healthcare-companies) — /insights/md/fractional-cfo-healthcare-companies.md
 - [Your Fractional Executive's Compensation Is Telling Them Not to Care. Here Is the Structure That Fixes It.](https://beyondelevation.com/insights/fractional-executive-compensation-structure) — /insights/md/fractional-executive-compensation-structure.md
 - [7 AI Operations Shifts Coming in 2027 (Most Companies Are Not Ready)](https://beyondelevation.com/insights/ai-operations-shifts-2027) — /insights/md/ai-operations-shifts-2027.md
+- [AI agents for finance teams: where to start](https://beyondelevation.com/insights/ai-agents-for-finance-teams) — /insights/md/ai-agents-for-finance-teams.md
 
 > Full blog content available at /llms-full.txt
