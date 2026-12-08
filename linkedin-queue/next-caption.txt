@@ -1,13 +1,15 @@
-Most founders think their Series B pitch is about growth.
+Most companies running AI agents in finance have zero controls in place.
 
-It is not.
+Not policy documents. Not sign-off gates. Zero.
 
-Investors in 2026 want unit economics. Contribution margin. Customer payback period. EBITDA bridge.
+68% of AI-assisted finance errors in 2026 came from agents with no human checkpoint.
 
-92% of founders cannot answer those questions in a 15-minute investor call without calling their accountant first.
+3 controls you need before any agent touches a live transaction:
 
-A fractional CFO builds those models weekly. So when the call comes, the number is instant.
+1. Approval gate on anything above £5,000
+2. Timestamped audit log on every agent decision
+3. Deviation alert at 15% variance from your baseline
 
-£4,500 a month. No equity, no pension, no notice period.
+Deploy without these and you have not automated your finance team. You have just removed the human who would have caught the error.
 
-#FractionalCFO #SeriesB #StartupFinance
+#AIOperations #FractionalCFO #FinanceAutomation
