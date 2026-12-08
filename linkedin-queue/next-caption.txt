@@ -1,15 +1,20 @@
-Most companies running AI agents in finance have zero controls in place.
+You got an Innovate UK grant to build your product.
 
-Not policy documents. Not sign-off gates. Zero.
+Clause 6 of your funding agreement gives UKRI rights over that IP.
 
-68% of AI-assisted finance errors in 2026 came from agents with no human checkpoint.
+Most founders only find out when their acquirer's lawyer does.
 
-3 controls you need before any agent touches a live transaction:
+The 4 obligations grant recipients carry:
 
-1. Approval gate on anything above £5,000
-2. Timestamped audit log on every agent decision
-3. Deviation alert at 15% variance from your baseline
+1. You cannot assign the IP without UKRI consent during the project period
+2. Funded IP must stay in a UK entity for 5 years post-project
+3. You must report how you commercialised it
+4. Any breach triggers claw-back of the entire grant
 
-Deploy without these and you have not automated your finance team. You have just removed the human who would have caught the error.
+We have seen £380,000 grants become a 6-week deal delay.
 
-#AIOperations #FractionalCFO #FinanceAutomation
+An IP audit maps every asset back to its funding source.
+
+Do it before you go to market, not after you sign heads of terms.
+
+#IPStrategy #UKFounders #ExitReadiness
