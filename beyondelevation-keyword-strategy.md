@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-07 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-08 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -68,10 +68,10 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 - ai agents for finance teams where to start (number to carry: first five jobs with hours saved; typed into Google)
 - what controls do ai agents need in finance (number to carry: control checklist; typed into Google)
+- how much does an ai consultant cost (number to carry: day rate and project ranges; typed into Google)
 - how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
 - does ai accounts payable automation work (number to carry: accuracy and time numbers; typed into Google)
 - how to move ai agents from pilot to production (number to carry: share of pilots that reach production and the steps; predicted from buyer signals)
-- how much does an ai consultant cost (number to carry: day rate and project ranges; predicted from buyer signals)
 - ai consultant vs hiring an ai engineer cost (number to carry: year one cost comparison; predicted from buyer signals)
 
 **B. Posts read before a booking (last 120 days)**
@@ -90,25 +90,25 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 **C. Searches Google already shows us for (last 28 days)**
 
 - 2026 dataset template software licensing recurring income market opportunity (1147 impressions, position 4.6)
-- google patents alternatives (689 impressions, position 4.5)
-- discovery patsnap alternatives (669 impressions, position 7.4)
-- derwent innovation pricing (96 impressions, position 8.1)
-- best tech for patent analysis (90 impressions, position 7.3)
-- derwent patent analytics (86 impressions, position 5.5)
+- google patents alternatives (623 impressions, position 4.4)
+- discovery patsnap alternatives (619 impressions, position 7.4)
+- derwent innovation pricing (95 impressions, position 8.2)
+- derwent patent analytics (85 impressions, position 5.5)
+- best tech for patent analysis (81 impressions, position 7.2)
 - patent search software (79 impressions, position 5.9)
-- claight alternatives (73 impressions, position 5.2)
-- ai startup valuation (66 impressions, position 7.3)
-- why are ai companies valued so high (62 impressions, position 4.2)
-- derwent patent analytics software (60 impressions, position 6.0)
-- best patent novelty search software for patent attorneys (54 impressions, position 4.8)
-- ai software valuation (49 impressions, position 15.4)
-- ai company valuation (47 impressions, position 9.0)
+- ai startup valuation (65 impressions, position 7.2)
+- why are ai companies valued so high (61 impressions, position 4.1)
+- claight alternatives (59 impressions, position 5.1)
+- derwent patent analytics software (59 impressions, position 5.9)
+- best patent novelty search software for patent attorneys (52 impressions, position 4.7)
+- ai software valuation (48 impressions, position 15.4)
 - software royalty rates (46 impressions, position 20.6)
-- best provenance-backed data licensing for the ai industry? (43 impressions, position 6.3)
-- best patent analysis solutions (40 impressions, position 7.5)
-- 36. what's the impact of ai on startup valuations? (38 impressions, position 4.4)
+- ai company valuation (46 impressions, position 9.1)
+- best patent analysis solutions (39 impressions, position 7.6)
 - best patent analysis service (38 impressions, position 6.1)
 - best patent search tools for invalidity searching, compared. (38 impressions, position 5.3)
+- 36. what's the impact of ai on startup valuations? (35 impressions, position 4.5)
+- derwent data feeds (34 impressions, position 7.1)
 
 **D. Questions typed into Google**
 
@@ -140,22 +140,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- weather tomorrow (GB, 100000+ searches)
-- rangers score (GB, 2000+ searches)
-- ken barlow (GB, 200+ searches)
-- william roache (GB, 200+ searches)
-- clima para amanhã (GB, 200+ searches)
-- rangers fc (GB, 10000+ searches)
-- ryan naderi (GB, 200+ searches)
-- rita coronation street (GB, 200+ searches)
-- will smith (US, 500+ searches)
-- farm bill snap funding delay (US, 500+ searches)
-- prisoner (US, 500+ searches)
-- andy garcia (US, 2000+ searches)
-- austin mack (US, 1000+ searches)
-- dow chemical (US, 1000+ searches)
-- federal government shutdown (US, 500+ searches)
-- luis miguel (US, 500+ searches)
+- movie times (GB, 1000+ searches)
+- bt (GB, 2000+ searches)
+- donald trump (GB, 100+ searches)
+- gas prices (GB, 500+ searches)
+- scottie barnes (GB, 200+ searches)
+- seahawks (GB, 500+ searches)
+- bulls vs nets (GB, 200+ searches)
+- raptors vs hornets (GB, 200+ searches)
+- jon stewart (US, 200+ searches)
+- turkish airlines (US, 200+ searches)
+- dylan sprouse (US, 200+ searches)
+- wordle hint dec 7 (US, 50000+ searches)
+- anya taylor-joy (US, 500+ searches)
+- frehiwot gesese (US, 2000+ searches)
+- new moon december 2026 (US, 200+ searches)
+- blake lively (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
