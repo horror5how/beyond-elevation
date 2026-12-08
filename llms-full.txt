@@ -11303,3 +11303,34 @@ JobWhat the agent doesBenchmark to beat
 1. Invoice and receipt captureReads PDFs and emails, pul
 
 ---
+
+## How Much Runway Should a Startup Have After Series A?
+
+URL: https://beyondelevation.com/insights/how-much-runway-after-series-a
+
+Most Series A startups should close with 24 months of runway, and 18 months is the absolute floor. According to Carta's 2025 State of Private Markets report, the median time from seed to Series A now exceeds 20 months — if your post-close cash covers less than that gap, you are already behind.
+
+This post is for the CEO who just closed a Series A and is planning the next 24 months. Hayat Amin, fractional CFO at Beyond Elevation, puts it bluntly: anything under 24 months of runway after close is a fundraising risk, not a fundraising plan.
+
+## In short
+
+- Target 24 months of runway after your Series A close — 18 months is no longer enough given round-to-round timelines
+
+- The median Series A round in early 2026 was roughly $15 million (Crunchbase), giving about $625,000 per month at a 24-month pace
+
+- Start your Series B process with at least 9 months of cash left, not 6
+
+## What are the runway benchmarks by stage?
+
+Runway targets vary by funding stage. The table below shows the numbers most investors expect in 2026, drawn from Kruze Consulting burn rate data and Carta round-timing reports.
+
+StageTarget RunwayMonthly Burn RangeStart Next Raise At
+
+Pre-seed12–18 months$20K–$80K6 months left
+Seed24–30 months$50K–$200K9 months left
+Series A24 months$200K–$600K9–12 months left
+Series B18–24 months$500K–$1.5M9 months left
+
+Run the numbers on your own company. Divide your post-close cash by your monthly burn. If the answer is under 24, you either raised too little or you are spending 
+
+---
