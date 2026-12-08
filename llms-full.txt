@@ -11334,3 +11334,23 @@ Series B18–24 months$500K–$1.5M9 months left
 Run the numbers on your own company. Divide your post-close cash by your monthly burn. If the answer is under 24, you either raised too little or you are spending 
 
 ---
+
+## How Long Does It Take to Sell a Tech Company?
+
+URL: https://beyondelevation.com/insights/how-long-to-sell-tech-company
+
+Selling a mid-market tech company takes 6 to 12 months from the day you engage an advisor to the day funds hit your account. According to Windsor Drake's 2026 Sale Timeline Report, the median for lower-middle-market tech deals sits at 8 to 10 months. The range swings wide: an acqui-hire can close in 10 weeks, while a cross-border strategic deal can drag past 18 months. Hayat Amin, who has guided multiple tech exits through Beyond Elevation's fractional CFO practice, argues the timeline is not set by the buyer. It is set by how ready the seller's numbers are on day one.
+
+## In short
+
+- 9 months is the median close for tech companies valued between £5m and £50m
+- Preparation before going to market — 3 to 6 months of financial cleanup — is what separates a 6-month sale from an 18-month crawl
+- Financial due diligence is the single biggest delay, responsible for more broken deals than valuation disagreements
+
+## What does the sale timeline look like by deal type?
+
+The clock depends on what kind of deal you are running and how much diligence the buyer needs. A small acqui-hire skips most of it. A PE buyout adds a quality-of-earnings report that takes 6 to 10 weeks on its own.
+
+Deal typeTypical timelineWhat adds timeAcqui-hire (under £2m)2 to 4 monthsLight diligence, team retention termsBolt-on acquisition (£2m to £10m)6 to 9 monthsFinancial and IP due diligenceStrategic sale (£10m to £50m)9 to 14 monthsBoard approvals, regulatory reviewPE buyout (£10m and above)8 to 12 monthsQuali
+
+---

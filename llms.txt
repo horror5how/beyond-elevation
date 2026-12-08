@@ -669,5 +669,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [7 AI Operations Shifts Coming in 2027 (Most Companies Are Not Ready)](https://beyondelevation.com/insights/ai-operations-shifts-2027) — /insights/md/ai-operations-shifts-2027.md
 - [AI agents for finance teams: where to start](https://beyondelevation.com/insights/ai-agents-for-finance-teams) — /insights/md/ai-agents-for-finance-teams.md
 - [How Much Runway Should a Startup Have After Series A?](https://beyondelevation.com/insights/how-much-runway-after-series-a) — /insights/md/how-much-runway-after-series-a.md
+- [How Long Does It Take to Sell a Tech Company?](https://beyondelevation.com/insights/how-long-to-sell-tech-company) — /insights/md/how-long-to-sell-tech-company.md
 
 > Full blog content available at /llms-full.txt
