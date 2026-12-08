@@ -11354,3 +11354,34 @@ The clock depends on what kind of deal you are running and how much diligence th
 Deal typeTypical timelineWhat adds timeAcqui-hire (under £2m)2 to 4 monthsLight diligence, team retention termsBolt-on acquisition (£2m to £10m)6 to 9 monthsFinancial and IP due diligenceStrategic sale (£10m to £50m)9 to 14 monthsBoard approvals, regulatory reviewPE buyout (£10m and above)8 to 12 monthsQuali
 
 ---
+
+## How to Automate Month End Close With AI
+
+URL: https://beyondelevation.com/insights/how-to-automate-month-end-close-with-ai
+
+AI automates month-end close by handling the three jobs that eat the most hours: reconciliation matching, accrual estimation and report drafting. APQC's benchmark of 2,300 organisations puts the median close at 6.4 calendar days. A £5m to £10m software company running AI on those three jobs should cut that to 2 to 3 days and save roughly 30 hours a month.
+
+This is for the finance lead or CEO at a mid-market software company whose close still runs past day five. [Hayat Amin](https://meethayat.com), fractional CFO and AI operations specialist at Beyond Elevation, has built close automation for companies at this revenue band. His rule: if a task has a right answer you can check the next morning, an AI agent should draft it tonight.
+
+## In short
+
+- Three jobs drive most of the hours in a month-end close: reconciliation, accruals and reporting. AI handles all three.
+
+- A worked sum on a typical £5m to £10m company shows 30 hours saved per close, or roughly 360 hours a year.
+
+- The agent drafts, a person reviews. No journal entry posts without a human sign-off in the first 90 days.
+
+## How many hours does AI save on month-end close?
+
+About 30 hours per close at a £5m to £10m software company. Run these numbers against your own team's time logs to get your figure.
+
+TaskManual hoursWith AIHours saved
+
+Bank and account reconciliation14311
+Accrual estimation and journal prep1028
+Revenue recognition review734
+Report drafting and commentary826
+Review and sign-off541
+**Total****44****14**
+
+---
