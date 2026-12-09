@@ -673,5 +673,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to Automate Month End Close With AI](https://beyondelevation.com/insights/how-to-automate-month-end-close-with-ai) — /insights/md/how-to-automate-month-end-close-with-ai.md
 - [What controls do AI agents need in finance?](https://beyondelevation.com/insights/what-controls-do-ai-agents-need-in-finance) — /insights/md/what-controls-do-ai-agents-need-in-finance.md
 - [What is a good burn multiple for SaaS?](https://beyondelevation.com/insights/what-is-a-good-burn-multiple-for-saas) — /insights/md/what-is-a-good-burn-multiple-for-saas.md
+- [How Much Does a 409A Valuation Cost in 2026?](https://beyondelevation.com/insights/how-much-does-409a-valuation-cost) — /insights/md/how-much-does-409a-valuation-cost.md
 
 > Full blog content available at /llms-full.txt
