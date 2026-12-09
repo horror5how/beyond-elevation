@@ -1,19 +1,19 @@
-Most founders get quotes between £800 and £5,000 per day for an AI consultant.
+Most software companies licence their IP at 5%.
 
-The range is not random.
+Industry median for enterprise SaaS deals: 8–12%.
 
-Three different things are being sold under the same label.
+If your licensee generates £2M on your tech, that rate gap costs £60,000–£140,000 per year.
 
-£800–£1,200/day: AI strategy. Decks and frameworks. Someone else builds it.
+Three things founders keep missing in their licensing contracts:
 
-£1,200–£2,500/day: AI implementation. Builds the agent. Owns the config. Leaves when done.
+Minimum annual royalty floor.
 
-£2,500–£5,000/day: Enterprise transformation. Governance, change management, the full stack.
+Most-favoured-nation clause.
 
-A £5m revenue company deploying its first 3 agents does not need enterprise transformation.
+Audit rights on licensee revenue.
 
-It needs an operator who builds, measures, and hands over.
+Without these three clauses, your licensee can park the IP, pay nothing, and block you from licensing to anyone else.
 
-Day rates matter less than what you get for them.
+A Chief IP Officer closes these gaps before you sign.
 
-#AIOperations #FractionalCFO #AIConsultant
+#IPStrategy #SoftwareLicensing #PatentRoyalties
