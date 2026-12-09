@@ -671,5 +671,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How Much Runway Should a Startup Have After Series A?](https://beyondelevation.com/insights/how-much-runway-after-series-a) — /insights/md/how-much-runway-after-series-a.md
 - [How Long Does It Take to Sell a Tech Company?](https://beyondelevation.com/insights/how-long-to-sell-tech-company) — /insights/md/how-long-to-sell-tech-company.md
 - [How to Automate Month End Close With AI](https://beyondelevation.com/insights/how-to-automate-month-end-close-with-ai) — /insights/md/how-to-automate-month-end-close-with-ai.md
+- [What controls do AI agents need in finance?](https://beyondelevation.com/insights/what-controls-do-ai-agents-need-in-finance) — /insights/md/what-controls-do-ai-agents-need-in-finance.md
 
 > Full blog content available at /llms-full.txt

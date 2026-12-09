@@ -11385,3 +11385,30 @@ Review and sign-off541
 **Total****44****14**
 
 ---
+
+## What controls do AI agents need in finance?
+
+URL: https://beyondelevation.com/insights/what-controls-do-ai-agents-need-in-finance
+
+AI agents in finance need seven controls before they touch live books: a narrow job, the fewest permissions that do it, a money cap per action and per day, a named human who approves anything above the cap, a log of every action, a weekly sample check and a switch that stops the agent in one step. In June 2026 the Financial Stability Board told firms to require human sign-off for transactions above set thresholds.
+
+This is for the CEO or COO of a US company of 20 to 500 people about to let an agent near payables or the ledger. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has run finance through three company sales and now builds these agents and their controls himself.
+
+## In short
+
+- Set the agent's limits in dollars, with a cap per payment and a cap per day.
+
+- 76% of US organisations faced attempted or actual payments fraud in 2025, per the AFP's 2026 survey of 465 treasury practitioners.
+
+- Your worst week is your daily cap times five. Run that sum before go-live.
+
+## Which controls does a finance agent need?
+
+The same ones a new hire in accounts payable gets, written down and enforced by your systems. The FSB's June 2026 report suggests treating agents as "synthetic employees" under your HR controls.
+
+ControlWhat it stopsFirst test
+
+1. One named jobDrift into unapproved workCan you describe its job in one sentence?
+2. Fewest permissionsA reading task that can also release payment
+
+---
