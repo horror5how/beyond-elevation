@@ -11412,3 +11412,29 @@ ControlWhat it stopsFirst test
 2. Fewest permissionsA reading task that can also release payment
 
 ---
+
+## What is a good burn multiple for SaaS?
+
+URL: https://beyondelevation.com/insights/what-is-a-good-burn-multiple-for-saas
+
+A good burn multiple for a SaaS company is below 1.5x at Series A and below 1.0x at Series B. That means you spend less than $1.50 to generate each new dollar of annual recurring revenue. According to the KeyBanc 2024 Private SaaS Survey, the median across private SaaS companies sits at 1.8x, which means more than half are burning cash faster than they should.
+
+This post is for the CEO who just closed a Series A or B and wants to know whether the board should be worried. [Hayat Amin](https://meethayat.com), a three-time exited CFO who has sat in the board seat for two unicorn-scale companies, says burn multiple is the first number he checks when a founder asks why their next round is taking longer than expected.
+
+## In short
+
+- Burn multiple = net cash burned ÷ net new ARR. Under 1.5x is efficient. Over 2x is a red flag for your next round.
+
+- The median private SaaS company runs at 1.8x, per the KeyBanc 2024 survey. Top-quartile companies run below 1.1x.
+
+- Your Series B investors will check this number before they check your product demo.
+
+## What is a burn multiple and how do I calculate it?
+
+Burn multiple measures how much cash you spend to earn each new dollar of recurring revenue. The formula: net burn divided by net new ARR for the same period.
+
+David Sacks of Craft Ventures popularised the metric because growth rate alone hides waste. A company growing 100% year on year that burns $5 for every $1 of new ARR is in worse shape than one growing 60% at $1.20 per dollar.
+
+
+
+---
