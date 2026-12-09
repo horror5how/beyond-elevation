@@ -1,19 +1,19 @@
-Most software companies licence their IP at 5%.
+Most UK tech founders accept a 10% budget variance.
 
-Industry median for enterprise SaaS deals: 8–12%.
+At £5M revenue, that is £500K you cannot explain to investors.
 
-If your licensee generates £2M on your tech, that rate gap costs £60,000–£140,000 per year.
+The acceptable tolerance is 3-5% by cost category, not total.
 
-Three things founders keep missing in their licensing contracts:
+Three signs your budget process is broken:
 
-Minimum annual royalty floor.
+Variances only surface at board meetings
 
-Most-favoured-nation clause.
+Your team doesn't know the monthly number until day 15
 
-Audit rights on licensee revenue.
+You are reconciling actuals manually in a spreadsheet
 
-Without these three clauses, your licensee can park the IP, pay nothing, and block you from licensing to anyone else.
+Most £5M-£10M companies have no one watching this week to week.
 
-A Chief IP Officer closes these gaps before you sign.
+A fractional CFO does. Week 1.
 
-#IPStrategy #SoftwareLicensing #PatentRoyalties
+#FractionalCFO #StartupFinance #UKFounders
