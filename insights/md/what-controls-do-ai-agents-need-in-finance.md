@@ -47,7 +47,7 @@ In the AFP's 2026 survey, 48% of organisations under $1 billion in revenue repor
 
 ## Do the regulators expect this?
 
-Yes. The FSB said in June 2026 that agent risks can "materialise at great speed". In early December 2026 the UK's Financial Conduct Authority said that "existing FCA expectations apply regardless of whether AI systems are developed internally or procured from a third party."
+Yes. The FSB said in June 2026 that agent risks can "materialise at great speed". In a statement reported on 3 December 2026, the UK's Financial Conduct Authority said that "existing FCA expectations apply regardless of whether AI systems are developed internally or procured from a third party."
 
 For a US company, the agent sits inside your internal control over financial reporting like any other system. Private companies get the same questions from their auditor and their next buyer.
 
