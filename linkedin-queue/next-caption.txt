@@ -1,19 +1,19 @@
-Most founders have no idea what a fractional CFO costs per month.
+Most founders get quotes between £800 and £5,000 per day for an AI consultant.
 
-Here are the real numbers.
+The range is not random.
 
-£1,500–£2,500 at seed or pre-Series A.
+Three different things are being sold under the same label.
 
-£3,500–£6,500 at Series A.
+£800–£1,200/day: AI strategy. Decks and frameworks. Someone else builds it.
 
-£8,000–£14,000 at Series B.
+£1,200–£2,500/day: AI implementation. Builds the agent. Owns the config. Leaves when done.
 
-A full-time CFO costs £188,000 all-in per year.
+£2,500–£5,000/day: Enterprise transformation. Governance, change management, the full stack.
 
-You can run a Series A finance function for £6,500 a month.
+A £5m revenue company deploying its first 3 agents does not need enterprise transformation.
 
-That is not a compromise.
+It needs an operator who builds, measures, and hands over.
 
-That is the smarter hire.
+Day rates matter less than what you get for them.
 
-#FractionalCFO #StartupFinance #SeriesA
+#AIOperations #FractionalCFO #AIConsultant
