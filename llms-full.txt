@@ -11464,3 +11464,34 @@ StageAutomated providerTraditional firmTypical turnaround
 Pre-revenue / seed$990 – $
 
 ---
+
+## How Is a Software Company Valued When Sold?
+
+URL: https://beyondelevation.com/insights/how-is-a-software-company-valued-when-sold
+
+Most software companies sell for 3x to 6x annual revenue. According to Software Equity Group’s Q2 2026 analysis of 698 transactions, the median exit multiple is 4.0x trailing twelve-month revenue. The final number hinges on three things: how much revenue recurs, how fast you are growing, and how wide your gross margins run.
+
+Hayat Amin argues that most founders misread the range. They assume their company sits in the middle. It does not. The spread between a 2.5x exit and a 12x exit is structural, and every factor that drives it is fixable — if you start early enough.
+
+## In short
+
+- The median software exit multiple is 4.0x revenue in 2026 (Software Equity Group, 698 deals)
+
+- Companies under £5m revenue typically sell for 2.5x to 3.5x; companies above £50m sell for 5x to 6x
+
+- Recurring revenue above 80%, gross margins above 75%, and annual growth above 20% are the three biggest multiplier drivers
+
+## What multiple does a software company sell for by size?
+
+Smaller software companies sell for less per pound of revenue because buyers price in the risk of customer concentration, key-person dependency, and unproven retention. Here are the 2026 ranges across four revenue bands.
+
+Annual RevenueRevenue MultipleEBITDA Multiple
+
+Under £5m2.5x – 3.5x5x – 8x
+£5m – £20m3.2x – 5.0x8x – 12x
+£20m – £50m4.0x – 6.0x10x – 15x
+Above £50m5.0x – 8.0x13x – 20x
+
+Source: Software Equity Group Q2 2026 (698 deals); Aventis Advisors 2015–2025 (274 deals); Kroll Global Software Sector Update Summer 2
+
+---
