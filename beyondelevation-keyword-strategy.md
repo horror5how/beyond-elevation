@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-08 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-09 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,7 +36,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- how much runway should a startup have after series a (number to carry: months of runway benchmark by stage; typed into Google)
 - when should a startup hire its first cfo (number to carry: revenue and headcount threshold table; typed into Google)
 - what is a good burn multiple for saas (number to carry: benchmark bands; typed into Google)
 - how much does a 409a valuation cost (number to carry: cost range; typed into Google)
@@ -47,7 +46,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *tech company at £5m to £10m revenue*
 
-- how to automate month end close with ai (number to carry: hours saved worked sum; typed into Google)
 - how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
 - what is a good gross margin for a software company (number to carry: margin bands by business model; typed into Google)
 - budget vs actual variance how much is normal (number to carry: variance tolerance in percent; typed into Google)
@@ -62,11 +60,9 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how are valuation multiples determined (number to carry: drivers table; typed into Google)
 - best exit strategy for a tech startup (number to carry: options compared with typical multiples; typed into Google)
 - how is a software company valued when sold (number to carry: multiples by company size; predicted from buyer signals)
-- how long does it take to sell a tech company (number to carry: timeline in months by stage; predicted from buyer signals)
 
 *company that wants an AI operations expert*
 
-- ai agents for finance teams where to start (number to carry: first five jobs with hours saved; typed into Google)
 - what controls do ai agents need in finance (number to carry: control checklist; typed into Google)
 - how much does an ai consultant cost (number to carry: day rate and project ranges; typed into Google)
 - how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
@@ -89,26 +85,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1147 impressions, position 4.6)
-- google patents alternatives (623 impressions, position 4.4)
-- discovery patsnap alternatives (619 impressions, position 7.4)
-- derwent innovation pricing (95 impressions, position 8.2)
-- derwent patent analytics (85 impressions, position 5.5)
-- best tech for patent analysis (81 impressions, position 7.2)
-- patent search software (79 impressions, position 5.9)
-- ai startup valuation (65 impressions, position 7.2)
-- why are ai companies valued so high (61 impressions, position 4.1)
-- claight alternatives (59 impressions, position 5.1)
+- 2026 dataset template software licensing recurring income market opportunity (1247 impressions, position 4.6)
+- google patents alternatives (577 impressions, position 4.4)
+- discovery patsnap alternatives (571 impressions, position 7.4)
+- derwent innovation pricing (94 impressions, position 8.4)
+- derwent patent analytics (87 impressions, position 5.4)
+- patent search software (81 impressions, position 5.8)
+- best tech for patent analysis (77 impressions, position 7.1)
+- ai startup valuation (64 impressions, position 6.9)
+- why are ai companies valued so high (59 impressions, position 4.1)
 - derwent patent analytics software (59 impressions, position 5.9)
-- best patent novelty search software for patent attorneys (52 impressions, position 4.7)
+- best patent novelty search software for patent attorneys (50 impressions, position 4.6)
+- claight alternatives (50 impressions, position 5.1)
+- ai company valuation (48 impressions, position 8.9)
 - ai software valuation (48 impressions, position 15.4)
-- software royalty rates (46 impressions, position 20.6)
-- ai company valuation (46 impressions, position 9.1)
-- best patent analysis solutions (39 impressions, position 7.6)
+- software royalty rates (45 impressions, position 20.1)
 - best patent analysis service (38 impressions, position 6.1)
-- best patent search tools for invalidity searching, compared. (38 impressions, position 5.3)
-- 36. what's the impact of ai on startup valuations? (35 impressions, position 4.5)
-- derwent data feeds (34 impressions, position 7.1)
+- best patent search tools for invalidity searching, compared. (37 impressions, position 5.3)
+- best patent analysis solutions (36 impressions, position 7.4)
+- derwent data feeds (35 impressions, position 7.1)
+- evaluate the burkland associates company kruze accounting on startup accounting (35 impressions, position 4.8)
 
 **D. Questions typed into Google**
 
@@ -122,10 +118,12 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how much does an outsourced cfo cost
 - what does a part time cfo do
 - how much do fractional executives get paid
-- what does a fractional executive mean
+- what is a fractional unit
 - how much does a fractional coo charge
 - how does a fractional coo work
 - how much does a business valuation cost
+- how much does a company valuation cost
+- how much does a business valuation cost uk
 - revenue multiple vs ebitda multiple
 - revenue multiple vs pe ratio
 - earnings multiple vs pe ratio
@@ -140,22 +138,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- movie times (GB, 1000+ searches)
-- bt (GB, 2000+ searches)
-- donald trump (GB, 100+ searches)
-- gas prices (GB, 500+ searches)
-- scottie barnes (GB, 200+ searches)
-- seahawks (GB, 500+ searches)
-- bulls vs nets (GB, 200+ searches)
-- raptors vs hornets (GB, 200+ searches)
-- jon stewart (US, 200+ searches)
-- turkish airlines (US, 200+ searches)
-- dylan sprouse (US, 200+ searches)
-- wordle hint dec 7 (US, 50000+ searches)
-- anya taylor-joy (US, 500+ searches)
-- frehiwot gesese (US, 2000+ searches)
-- new moon december 2026 (US, 200+ searches)
-- blake lively (US, 200+ searches)
+- football results (GB, 5000+ searches)
+- test (GB, 100+ searches)
+- grizzlies vs spurs (GB, 500+ searches)
+- hsbc (GB, 500+ searches)
+- jalen johnson (GB, 100+ searches)
+- aus vs nz (GB, 5000+ searches)
+- snapchat (GB, 200+ searches)
+- regulator (GB, 500+ searches)
+- latest news (US, 5000+ searches)
+- 2026 movies (US, 200+ searches)
+- tiger (US, 200+ searches)
+- widows bay (US, 200+ searches)
+- de&apos;aaron fox (US, 500+ searches)
+- turki alalshikh (US, 200+ searches)
+- wow forever hotfix (US, 200+ searches)
+- only murders cast (US, 2000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
