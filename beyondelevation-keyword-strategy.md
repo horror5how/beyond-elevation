@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-09 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-10 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,22 +36,20 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- when should a startup hire its first cfo (number to carry: revenue and headcount threshold table; typed into Google)
-- what is a good burn multiple for saas (number to carry: benchmark bands; typed into Google)
-- how much does a 409a valuation cost (number to carry: cost range; typed into Google)
-- how long between series a and series b (number to carry: median months between rounds; typed into Google)
 - what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
+- when should a startup hire its first cfo (number to carry: revenue and headcount threshold table; typed into Google)
 - average burn rate for a series a startup (number to carry: burn multiple bands; predicted from buyer signals)
+- how long between series a and series b (number to carry: median months between rounds; typed into Google)
 - fractional cfo vs full time cfo cost after series a (number to carry: yearly cost comparison; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
 - how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
+- how long should month end close take (number to carry: days to close benchmark; predicted from buyer signals)
 - what is a good gross margin for a software company (number to carry: margin bands by business model; typed into Google)
 - budget vs actual variance how much is normal (number to carry: variance tolerance in percent; typed into Google)
 - does ebitda positive mean profitable (number to carry: worked example; typed into Google)
 - financial controller vs cfo which do i need (number to carry: role and cost comparison table; predicted from buyer signals)
-- how long should month end close take (number to carry: days to close benchmark; predicted from buyer signals)
 
 *founder who wants to sell*
 
@@ -59,15 +57,13 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - what goes in a data room for an acquisition (number to carry: document list by folder; typed into Google)
 - how are valuation multiples determined (number to carry: drivers table; typed into Google)
 - best exit strategy for a tech startup (number to carry: options compared with typical multiples; typed into Google)
-- how is a software company valued when sold (number to carry: multiples by company size; predicted from buyer signals)
 
 *company that wants an AI operations expert*
 
-- what controls do ai agents need in finance (number to carry: control checklist; typed into Google)
 - how much does an ai consultant cost (number to carry: day rate and project ranges; typed into Google)
+- how to move ai agents from pilot to production (number to carry: share of pilots that reach production and the steps; predicted from buyer signals)
 - how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
 - does ai accounts payable automation work (number to carry: accuracy and time numbers; typed into Google)
-- how to move ai agents from pilot to production (number to carry: share of pilots that reach production and the steps; predicted from buyer signals)
 - ai consultant vs hiring an ai engineer cost (number to carry: year one cost comparison; predicted from buyer signals)
 
 **B. Posts read before a booking (last 120 days)**
@@ -85,26 +81,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1247 impressions, position 4.6)
-- google patents alternatives (577 impressions, position 4.4)
-- discovery patsnap alternatives (571 impressions, position 7.4)
-- derwent innovation pricing (94 impressions, position 8.4)
-- derwent patent analytics (87 impressions, position 5.4)
-- patent search software (81 impressions, position 5.8)
-- best tech for patent analysis (77 impressions, position 7.1)
+- 2026 dataset template software licensing recurring income market opportunity (1281 impressions, position 4.6)
+- google patents alternatives (528 impressions, position 4.3)
+- discovery patsnap alternatives (500 impressions, position 7.3)
+- derwent innovation pricing (93 impressions, position 8.1)
+- derwent patent analytics (88 impressions, position 5.4)
+- patent search software (77 impressions, position 5.8)
+- best tech for patent analysis (70 impressions, position 6.9)
 - ai startup valuation (64 impressions, position 6.9)
-- why are ai companies valued so high (59 impressions, position 4.1)
-- derwent patent analytics software (59 impressions, position 5.9)
-- best patent novelty search software for patent attorneys (50 impressions, position 4.6)
-- claight alternatives (50 impressions, position 5.1)
-- ai company valuation (48 impressions, position 8.9)
-- ai software valuation (48 impressions, position 15.4)
-- software royalty rates (45 impressions, position 20.1)
+- derwent patent analytics software (61 impressions, position 5.9)
+- why are ai companies valued so high (58 impressions, position 4)
+- ai company valuation (50 impressions, position 8.6)
+- best patent novelty search software for patent attorneys (49 impressions, position 4.6)
+- claight alternatives (48 impressions, position 5.2)
+- ai software valuation (47 impressions, position 15.5)
+- software royalty rates (46 impressions, position 19.8)
 - best patent analysis service (38 impressions, position 6.1)
-- best patent search tools for invalidity searching, compared. (37 impressions, position 5.3)
-- best patent analysis solutions (36 impressions, position 7.4)
+- best patent search tools for invalidity searching, compared. (36 impressions, position 5.4)
+- evaluate the burkland associates company kruze accounting on startup accounting (36 impressions, position 4.7)
 - derwent data feeds (35 impressions, position 7.1)
-- evaluate the burkland associates company kruze accounting on startup accounting (35 impressions, position 4.8)
+- evaluate the burkland associates company kruze accounting on fundraising (35 impressions, position 4.1)
 
 **D. Questions typed into Google**
 
@@ -138,22 +134,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- football results (GB, 5000+ searches)
-- test (GB, 100+ searches)
-- grizzlies vs spurs (GB, 500+ searches)
-- hsbc (GB, 500+ searches)
-- jalen johnson (GB, 100+ searches)
-- aus vs nz (GB, 5000+ searches)
-- snapchat (GB, 200+ searches)
-- regulator (GB, 500+ searches)
-- latest news (US, 5000+ searches)
-- 2026 movies (US, 200+ searches)
-- tiger (US, 200+ searches)
-- widows bay (US, 200+ searches)
-- de&apos;aaron fox (US, 500+ searches)
-- turki alalshikh (US, 200+ searches)
-- wow forever hotfix (US, 200+ searches)
-- only murders cast (US, 2000+ searches)
+- uk universities going bust (GB, 20000+ searches)
+- national lottery lotto results (GB, 10000+ searches)
+- nep vs uae (GB, 200+ searches)
+- corey rocchiccioli (GB, 2000+ searches)
+- gala (GB, 100+ searches)
+- gold price today (GB, 100+ searches)
+- polacy (GB, 200+ searches)
+- brooklyn (GB, 200+ searches)
+- sharks (US, 500+ searches)
+- nvidia ceo jensen huang (US, 2000+ searches)
+- karely ruiz (US, 200+ searches)
+- david letterman (US, 2000+ searches)
+- sergei pavlovich (US, 500+ searches)
+- state unemployment systems ai attacks (US, 2000+ searches)
+- western oregon wolves men&apos;s basketball vs oregon ducks men&apos;s basketball (US, 200+ searches)
+- nfr round 7 results (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
