@@ -1,17 +1,15 @@
-Most founders frame this wrong.
+Your software company has 4 types of IP protection you never registered.
 
-Hiring an AI engineer: £80–120k salary, 6-month ramp, 30% employer costs on top.
+Copyright: automatic. Starts the day you write the code. Lasts 70 years past the author's death.
 
-An AI operations consultant: £800–2,000/day, project-scoped, no ramp, no overhead.
+UK unregistered design rights: automatic. 10 years. Most founders don't know the clock has started.
 
-Year one fully-loaded cost:
-Engineer: £140–165k
-Consultant: £40–80k (100 days of real work)
+Database rights: automatic. 15 years. Post-Brexit, they belong to UK companies by default.
 
-The consultant wins year one economics.
-The engineer wins when you have 250+ days of AI work per year.
-Most 20–50 person companies need 60–80 days.
+Trade secrets: never expire. Worth more than patents at exit — if documented.
 
-Hire the engineer at Series B. Until then, hire the operator.
+The catch: all 4 require evidence of creation date and control.
 
-#AIOperations #FractionalExecutive #AI
+No documentation. No protection.
+
+#IPStrategy #Founders #FractionalCIPO
