@@ -11580,3 +11580,30 @@ Market sizeTotal addressable marketSmall niche: capped upsideLarge and growing
 DefensibilityIP, patents, switching costsNo moat: commodity pricingSt
 
 ---
+
+## When Should a Startup Hire Its First CFO?
+
+URL: https://beyondelevation.com/insights/when-should-a-startup-hire-its-first-cfo
+
+**Most startups need their first CFO-grade finance hire between $1M and $3M in annual revenue, or around 15 to 25 employees.** Below that, outsourced accounting covers the work. Above it, founder-led finance becomes the most expensive mistake on your cap table — missed forecasts, botched fundraises, and board decks nobody trusts.
+
+## In short
+
+- Your first finance hire is rarely a full-time CFO — it is a fractional CFO or head of finance at $3,000 to $10,000 per month
+
+- The trigger is complexity (fundraising, revenue recognition, multiple entities), not a revenue number alone
+
+- A full-time CFO costs $335,000 to $500,000 fully loaded in year one — most pre-Series B startups cannot justify that
+
+Hayat Amin argues that most founders ask the wrong question. They ask "when do I need a CFO?" when the real question is "when will my finance complexity outrun my ability to manage it?" That moment, Hayat Amin says, almost always arrives before the founder expects it — usually around the first fundraise that requires a real financial model.
+
+## At what revenue should you make your first finance hire?
+
+The right hire depends on your stage, not a single revenue number. This table gives the benchmark for venture-backed startups based on data from Kruze Consulting, CRV, and Mercury advisory research.
+
+StageAnnual revenueHeadcountRight hireMonthly cost
+
+Pre-seed / SeedUnder $1MUnder 15Outsourced bookkeeping + fractional CFO on call$1,000 to $3,000
+Series A$1M to $5M15 to 50Fractional CFO, 
+
+---

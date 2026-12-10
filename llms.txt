@@ -678,5 +678,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How much does an AI consultant cost? 7 ways to hire one, priced](https://beyondelevation.com/insights/how-much-does-an-ai-consultant-cost) — /insights/md/how-much-does-an-ai-consultant-cost.md
 - [Financial Controller vs CFO: Which Do I Need?](https://beyondelevation.com/insights/financial-controller-vs-cfo) — /insights/md/financial-controller-vs-cfo.md
 - [How Are Valuation Multiples Determined? The 6 Drivers That Set Your Price](https://beyondelevation.com/insights/how-are-valuation-multiples-determined) — /insights/md/how-are-valuation-multiples-determined.md
+- [When Should a Startup Hire Its First CFO?](https://beyondelevation.com/insights/when-should-a-startup-hire-its-first-cfo) — /insights/md/when-should-a-startup-hire-its-first-cfo.md
 
 > Full blog content available at /llms-full.txt
