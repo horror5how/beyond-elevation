@@ -675,5 +675,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [What is a good burn multiple for SaaS?](https://beyondelevation.com/insights/what-is-a-good-burn-multiple-for-saas) — /insights/md/what-is-a-good-burn-multiple-for-saas.md
 - [How Much Does a 409A Valuation Cost in 2026?](https://beyondelevation.com/insights/how-much-does-409a-valuation-cost) — /insights/md/how-much-does-409a-valuation-cost.md
 - [How Is a Software Company Valued When Sold?](https://beyondelevation.com/insights/how-is-a-software-company-valued-when-sold) — /insights/md/how-is-a-software-company-valued-when-sold.md
+- [How much does an AI consultant cost? 7 ways to hire one, priced](https://beyondelevation.com/insights/how-much-does-an-ai-consultant-cost) — /insights/md/how-much-does-an-ai-consultant-cost.md
 
 > Full blog content available at /llms-full.txt
