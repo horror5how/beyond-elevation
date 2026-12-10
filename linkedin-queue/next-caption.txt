@@ -1,15 +1,19 @@
-Your software company has 4 types of IP protection you never registered.
+EBITDA positive does not mean profitable.
 
-Copyright: automatic. Starts the day you write the code. Lasts 70 years past the author's death.
+Here is what EBITDA leaves out:
 
-UK unregistered design rights: automatic. 10 years. Most founders don't know the clock has started.
+Debt repayments that drain your bank every month
 
-Database rights: automatic. 15 years. Post-Brexit, they belong to UK companies by default.
+Capex you need to keep the business running
 
-Trade secrets: never expire. Worth more than patents at exit — if documented.
+Working capital swings that turn a good month into a cash crisis
 
-The catch: all 4 require evidence of creation date and control.
+A company with £500k EBITDA and £800k in annual loan repayments has zero cash left.
 
-No documentation. No protection.
+PE buyers pay on free cash flow. Not EBITDA.
 
-#IPStrategy #Founders #FractionalCIPO
+EBITDA is an operating metric. It is not a survival metric.
+
+If you manage to EBITDA, you are managing to the wrong number.
+
+#FractionalCFO #SMEFinance #FinancialStrategy
