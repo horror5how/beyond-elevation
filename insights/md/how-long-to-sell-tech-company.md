@@ -14,7 +14,7 @@ Selling a mid-market tech company takes 6 to 12 months from the day you engage a
 ## In short
 
 - 9 months is the median close for tech companies valued between £5m and £50m
-- Preparation before going to market — 3 to 6 months of financial cleanup — is what separates a 6-month sale from an 18-month crawl
+- Preparation before going to market, 3 to 6 months of financial cleanup, is what separates a 6-month sale from an 18-month crawl
 - Financial due diligence is the single biggest delay, responsible for more broken deals than valuation disagreements
 
 ## What does the sale timeline look like by deal type?
@@ -47,7 +47,7 @@ Hayat Amin reminds founders that the 12-month preparation runway is not optional
 
 ## Can you sell a tech company faster than 6 months?
 
-Yes, but only if the preparation work was done before a buyer appeared. Inbound offers from strategic acquirers who already know your product can close in 3 to 4 months — if the data room is ready. Without it, even an eager buyer stalls. The companies that sell fast prepared early.
+Yes, but only if the preparation work was done before a buyer appeared. Inbound offers from strategic acquirers who already know your product can close in 3 to 4 months, if the data room is ready. Without it, even an eager buyer stalls. The companies that sell fast prepared early.
 
 
 

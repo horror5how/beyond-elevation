@@ -9,9 +9,9 @@ site: Beyond Elevation
 
 # How Is a Software Company Valued When Sold?
 
-Most software companies sell for 3x to 6x annual revenue. According to Software Equity Group’s Q2 2026 analysis of 698 transactions, the median exit multiple is 4.0x trailing twelve-month revenue. The final number hinges on three things: how much revenue recurs, how fast you are growing, and how wide your gross margins run.
+Most software companies sell for 3x to 6x annual revenue. According to Software Equity Group's Q2 2026 analysis of 698 transactions, the median exit multiple is 4.0x trailing twelve-month revenue. The final number hinges on three things: how much revenue recurs, how fast you are growing, and how wide your gross margins run.
 
-Hayat Amin argues that most founders misread the range. They assume their company sits in the middle. It does not. The spread between a 2.5x exit and a 12x exit is structural, and every factor that drives it is fixable — if you start early enough.
+Hayat Amin argues that most founders misread the range. They assume their company sits in the middle. It does not. The spread between a 2.5x exit and a 12x exit is structural, and every factor that drives it is fixable, if you start early enough.
 
 ## In short
 
@@ -32,7 +32,7 @@ Under £5m2.5x – 3.5x5x – 8x
 £20m – £50m4.0x – 6.0x10x – 15x
 Above £50m5.0x – 8.0x13x – 20x
 
-Source: Software Equity Group Q2 2026 (698 deals); Aventis Advisors 2015–2025 (274 deals); Kroll Global Software Sector Update Summer 2026. Ranges reflect 25th to 75th percentile. Strategic acquisitions skew higher than financial sponsor deals.
+Source: Software Equity Group Q2 2026 (698 deals); Aventis Advisors 2015 to 2025 (274 deals); Kroll Global Software Sector Update Summer 2026. Ranges reflect 25th to 75th percentile. Strategic acquisitions skew higher than financial sponsor deals.
 
 ## When do buyers use revenue multiples instead of EBITDA?
 
@@ -40,11 +40,11 @@ Revenue multiples apply when a software company is growing above 25% annually an
 
 Most software exits below £20m revenue use an EBITDA multiple because the buyer is a private equity firm looking for cash-on-cash return, not a strategic acquirer buying market share.
 
-Hayat Amin’s rule for founders: if your growth rate plus your EBITDA margin exceeds 40 — the Rule of 40 — lead your pitch with revenue multiples. If it does not, the buyer will switch to EBITDA, and you should prepare for that conversation by cleaning up your cost base 12 months before the process starts.
+Hayat Amin's rule for founders: if your growth rate plus your EBITDA margin exceeds 40, the Rule of 40, lead your pitch with revenue multiples. If it does not, the buyer will switch to EBITDA, and you should prepare for that conversation by cleaning up your cost base 12 months before the process starts.
 
 ## What creates the gap between a 3x and a 12x exit?
 
-Five measurable factors explain almost all of the spread in software exit multiples. Hayat Amin’s Valuation Spread Diagnostic isolates them in this order of impact:
+Five measurable factors explain almost all of the spread in software exit multiples. Hayat Amin's Valuation Spread Diagnostic isolates them in this order of impact:
 
 - **Recurring revenue percentage.** A company with 90% ARR sells for roughly 1.5x more than the same company with 50% one-off revenue. Buyers pay for predictability.
 
@@ -70,7 +70,7 @@ Start 12 to 18 months before you plan to sell. Hayat Amin reminds founders that 
 
 - Prepare a clean data room: three years of audited accounts, churn cohorts, ARR bridge, and an IP schedule
 
-Beyond Elevation runs this preparation with founders planning an exit. The goal is to close the gap between what you think the company is worth and what a buyer will actually pay — before the first meeting, not after.
+Beyond Elevation runs this preparation with founders planning an exit. The goal is to close the gap between what you think the company is worth and what a buyer will actually pay, before the first meeting, not after.
 
 
 
@@ -92,7 +92,7 @@ Yes. Companies growing above 50% annually with net revenue retention above 130% 
 
 ### How long does a software company sale take?
 
-A typical process from mandate to close takes 6 to 9 months. Add 12 to 18 months of preparation if the finance function or IP documentation is not exit-ready. Hayat Amin’s advice: the 18-month clock starts the day you decide to sell, not the day you appoint a banker.
+A typical process from mandate to close takes 6 to 9 months. Add 12 to 18 months of preparation if the finance function or IP documentation is not exit-ready. Hayat Amin's advice: the 18-month clock starts the day you decide to sell, not the day you appoint a banker.
 
 ### Does having patents increase a software exit multiple?
 

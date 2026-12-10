@@ -11308,13 +11308,13 @@ JobWhat the agent doesBenchmark to beat
 
 URL: https://beyondelevation.com/insights/how-much-runway-after-series-a
 
-Most Series A startups should close with 24 months of runway, and 18 months is the absolute floor. According to Carta's 2025 State of Private Markets report, the median time from seed to Series A now exceeds 20 months — if your post-close cash covers less than that gap, you are already behind.
+Most Series A startups should close with 24 months of runway, and 18 months is the absolute floor. According to Carta's 2025 State of Private Markets report, the median time from seed to Series A now exceeds 20 months, if your post-close cash covers less than that gap, you are already behind.
 
 This post is for the CEO who just closed a Series A and is planning the next 24 months. Hayat Amin, fractional CFO at Beyond Elevation, puts it bluntly: anything under 24 months of runway after close is a fundraising risk, not a fundraising plan.
 
 ## In short
 
-- Target 24 months of runway after your Series A close — 18 months is no longer enough given round-to-round timelines
+- Target 24 months of runway after your Series A close, 18 months is no longer enough given round-to-round timelines
 
 - The median Series A round in early 2026 was roughly $15 million (Crunchbase), giving about $625,000 per month at a 24-month pace
 
@@ -11331,7 +11331,7 @@ Seed24–30 months$50K–$200K9 months left
 Series A24 months$200K–$600K9–12 months left
 Series B18–24 months$500K–$1.5M9 months left
 
-Run the numbers on your own company. Divide your post-close cash by your monthly burn. If the answer is under 24, you either raised too little or you are spending 
+Run the numbers on your own company. Divide your post-close cash by your monthly burn. If the answer is under 24, you either raised too little or you are spending to
 
 ---
 
@@ -11344,14 +11344,14 @@ Selling a mid-market tech company takes 6 to 12 months from the day you engage a
 ## In short
 
 - 9 months is the median close for tech companies valued between £5m and £50m
-- Preparation before going to market — 3 to 6 months of financial cleanup — is what separates a 6-month sale from an 18-month crawl
+- Preparation before going to market, 3 to 6 months of financial cleanup, is what separates a 6-month sale from an 18-month crawl
 - Financial due diligence is the single biggest delay, responsible for more broken deals than valuation disagreements
 
 ## What does the sale timeline look like by deal type?
 
 The clock depends on what kind of deal you are running and how much diligence the buyer needs. A small acqui-hire skips most of it. A PE buyout adds a quality-of-earnings report that takes 6 to 10 weeks on its own.
 
-Deal typeTypical timelineWhat adds timeAcqui-hire (under £2m)2 to 4 monthsLight diligence, team retention termsBolt-on acquisition (£2m to £10m)6 to 9 monthsFinancial and IP due diligenceStrategic sale (£10m to £50m)9 to 14 monthsBoard approvals, regulatory reviewPE buyout (£10m and above)8 to 12 monthsQuali
+Deal typeTypical timelineWhat adds timeAcqui-hire (under £2m)2 to 4 monthsLight diligence, team retention termsBolt-on acquisition (£2m to £10m)6 to 9 monthsFinancial and IP due diligenceStrategic sale (£10m to £50m)9 to 14 monthsBoard approvals, regulatory reviewPE buyout (£10m and above)8 to 12 monthsQuality
 
 ---
 
@@ -11445,7 +11445,7 @@ URL: https://beyondelevation.com/insights/how-much-does-409a-valuation-cost
 
 A 409A valuation costs between $1,000 and $10,000 for most venture-backed startups in 2026. Seed-stage companies with a clean cap table pay $1,500 to $3,500. Series A or B companies with preferred stock, SAFEs and convertible notes pay $3,000 to $7,000. The price depends on stage, cap table complexity and turnaround time.
 
-This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame — it sets the number that decides how much wealth your option pool actually creates.
+This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame, it sets the number that decides how much wealth your option pool actually creates.
 
 ## In short
 
@@ -11461,7 +11461,7 @@ The cost scales with complexity. According to [Kruze Consulting's published 2026
 
 StageAutomated providerTraditional firmTypical turnaround
 
-Pre-revenue / seed$990 – $
+Pre-revenue / seed$990 – $2
 
 ---
 
@@ -11469,9 +11469,9 @@ Pre-revenue / seed$990 – $
 
 URL: https://beyondelevation.com/insights/how-is-a-software-company-valued-when-sold
 
-Most software companies sell for 3x to 6x annual revenue. According to Software Equity Group’s Q2 2026 analysis of 698 transactions, the median exit multiple is 4.0x trailing twelve-month revenue. The final number hinges on three things: how much revenue recurs, how fast you are growing, and how wide your gross margins run.
+Most software companies sell for 3x to 6x annual revenue. According to Software Equity Group's Q2 2026 analysis of 698 transactions, the median exit multiple is 4.0x trailing twelve-month revenue. The final number hinges on three things: how much revenue recurs, how fast you are growing, and how wide your gross margins run.
 
-Hayat Amin argues that most founders misread the range. They assume their company sits in the middle. It does not. The spread between a 2.5x exit and a 12x exit is structural, and every factor that drives it is fixable — if you start early enough.
+Hayat Amin argues that most founders misread the range. They assume their company sits in the middle. It does not. The spread between a 2.5x exit and a 12x exit is structural, and every factor that drives it is fixable, if you start early enough.
 
 ## In short
 
@@ -11492,7 +11492,7 @@ Under £5m2.5x – 3.5x5x – 8x
 £20m – £50m4.0x – 6.0x10x – 15x
 Above £50m5.0x – 8.0x13x – 20x
 
-Source: Software Equity Group Q2 2026 (698 deals); Aventis Advisors 2015–2025 (274 deals); Kroll Global Software Sector Update Summer 2
+Source: Software Equity Group Q2 2026 (698 deals); Aventis Advisors 2015 to 2025 (274 deals); Kroll Global Software Sector Update Summer
 
 ---
 

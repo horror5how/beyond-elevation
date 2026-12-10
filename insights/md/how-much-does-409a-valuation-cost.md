@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A 409A valuation costs between $1,000 and $10,000 for most venture-backed startups in 2026. Seed-stage companies with a clean cap table pay $1,500 to $3,500. Series A or B companies with preferred stock, SAFEs and convertible notes pay $3,000 to $7,000. The price depends on stage, cap table complexity and turnaround time.
 
-This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame — it sets the number that decides how much wealth your option pool actually creates.
+This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame, it sets the number that decides how much wealth your option pool actually creates.
 
 ## In short
 
@@ -32,13 +32,13 @@ Series A$1,500 – $3,000$3,000 – $5,0002 – 4 weeks
 Series B$2,500 – $5,000$5,000 – $8,0003 – 5 weeks
 Series C+$5,000 – $8,000$8,000 – $25,0004 – 6 weeks
 
-Expedited delivery — under 10 business days — adds 25 to 50 percent to most providers' fees. This is where founders lose money. They leave the 409A until a week before a board-approved option grant and pay rush fees that double the cost. A [fractional CFO](/insights/fractional-cfo-for-series-a/) puts the 409A on the annual finance calendar so the company never pays for urgency.
+Expedited delivery, under 10 business days, adds 25 to 50 percent to most providers' fees. This is where founders lose money. They leave the 409A until a week before a board-approved option grant and pay rush fees that double the cost. A [fractional CFO](/insights/fractional-cfo-for-series-a/) puts the 409A on the annual finance calendar so the company never pays for urgency.
 
 ## What is a 409A valuation and why does the IRS require one?
 
 A 409A valuation sets the fair market value of your company's common stock under Section 409A of the Internal Revenue Code. The IRS requires one before you grant stock options. Without it, your employees face a 20 percent penalty tax on every option they exercise, plus interest from the date of grant.
 
-The valuation determines the strike price of each option. A lower fair market value means a lower strike price, which means each option is worth more at exit. A higher FMV costs your team real money. Hayat Amin reminds founders that the 409A is not paperwork — it is the single number that decides whether your early hires make life-changing money or walk away with less than they expected.
+The valuation determines the strike price of each option. A lower fair market value means a lower strike price, which means each option is worth more at exit. A higher FMV costs your team real money. Hayat Amin reminds founders that the 409A is not paperwork, it is the single number that decides whether your early hires make life-changing money or walk away with less than they expected.
 
 ## What drives the cost up?
 
@@ -62,9 +62,9 @@ Beyond Elevation's fractional CFOs review the 409A methodology before the engage
 
 ## How often do you need a new one?
 
-Every 12 months at minimum. The IRS also requires a new valuation after any material event: a priced funding round, a significant change in revenue, an acquisition offer or a material pivot. Most Series A and B companies run two 409A valuations per year — one on schedule and one triggered by their latest round.
+Every 12 months at minimum. The IRS also requires a new valuation after any material event: a priced funding round, a significant change in revenue, an acquisition offer or a material pivot. Most Series A and B companies run two 409A valuations per year, one on schedule and one triggered by their latest round.
 
-Budget $4,000 to $10,000 per year for ongoing 409A costs at the Series A to B stage. Roll it into your [fractional CFO retainer](/insights/fractional-cfo-cost-2026/) and it becomes part of the finance function instead of a one-off surprise. Book a call at [beyondelevation.com](https://beyondelevation.com) to get your post-raise finance calendar — including the 409A — set up in the first week.
+Budget $4,000 to $10,000 per year for ongoing 409A costs at the Series A to B stage. Roll it into your [fractional CFO retainer](/insights/fractional-cfo-cost-2026/) and it becomes part of the finance function instead of a one-off surprise. Book a call at [beyondelevation.com](https://beyondelevation.com) to get your post-raise finance calendar, including the 409A, set up in the first week.
 
 
 

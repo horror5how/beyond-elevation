@@ -9,13 +9,13 @@ site: Beyond Elevation
 
 # How Much Runway Should a Startup Have After Series A?
 
-Most Series A startups should close with 24 months of runway, and 18 months is the absolute floor. According to Carta's 2025 State of Private Markets report, the median time from seed to Series A now exceeds 20 months — if your post-close cash covers less than that gap, you are already behind.
+Most Series A startups should close with 24 months of runway, and 18 months is the absolute floor. According to Carta's 2025 State of Private Markets report, the median time from seed to Series A now exceeds 20 months, if your post-close cash covers less than that gap, you are already behind.
 
 This post is for the CEO who just closed a Series A and is planning the next 24 months. Hayat Amin, fractional CFO at Beyond Elevation, puts it bluntly: anything under 24 months of runway after close is a fundraising risk, not a fundraising plan.
 
 ## In short
 
-- Target 24 months of runway after your Series A close — 18 months is no longer enough given round-to-round timelines
+- Target 24 months of runway after your Series A close, 18 months is no longer enough given round-to-round timelines
 
 - The median Series A round in early 2026 was roughly $15 million (Crunchbase), giving about $625,000 per month at a 24-month pace
 
@@ -36,7 +36,7 @@ Run the numbers on your own company. Divide your post-close cash by your monthly
 
 ## How do you calculate runway without fooling yourself?
 
-A single runway number is dangerous because it assumes everything goes to plan. Hayat Amin's Three-Scenario Runway Test — the first model Beyond Elevation builds for every new Series A client — calculates runway three ways: at current burn, at planned burn with the hires you intend to make, and at stressed burn where revenue comes in 30 percent below forecast.
+A single runway number is dangerous because it assumes everything goes to plan. Hayat Amin's Three-Scenario Runway Test, the first model Beyond Elevation builds for every new Series A client, calculates runway three ways: at current burn, at planned burn with the hires you intend to make, and at stressed burn where revenue comes in 30 percent below forecast.
 
 The lowest number is the one that matters.
 
@@ -64,7 +64,7 @@ The other silent killer is software spend. Post-Series A companies regularly add
 
 Nine months before you run out of cash, minimum. Twelve months is safer.
 
-A Series B process takes three to six months from first partner meeting to wire. Add two months for legal and diligence. If you start with nine months of cash, you close with two months of buffer. If you start with six, you close with zero — or you do not close at all.
+A Series B process takes three to six months from first partner meeting to wire. Add two months for legal and diligence. If you start with nine months of cash, you close with two months of buffer. If you start with six, you close with zero, or you do not close at all.
 
 The metric that matters most at Series B is your burn multiple: net new ARR divided by net cash burned. Investors want to see it under 2x (KeyBanc, 2024). Hayat Amin reminds founders that every dollar saved on burn improves that ratio, which directly affects the terms you get.
 
