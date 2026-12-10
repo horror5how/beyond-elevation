@@ -677,5 +677,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How Is a Software Company Valued When Sold?](https://beyondelevation.com/insights/how-is-a-software-company-valued-when-sold) — /insights/md/how-is-a-software-company-valued-when-sold.md
 - [How much does an AI consultant cost? 7 ways to hire one, priced](https://beyondelevation.com/insights/how-much-does-an-ai-consultant-cost) — /insights/md/how-much-does-an-ai-consultant-cost.md
 - [Financial Controller vs CFO: Which Do I Need?](https://beyondelevation.com/insights/financial-controller-vs-cfo) — /insights/md/financial-controller-vs-cfo.md
+- [How Are Valuation Multiples Determined? The 6 Drivers That Set Your Price](https://beyondelevation.com/insights/how-are-valuation-multiples-determined) — /insights/md/how-are-valuation-multiples-determined.md
 
 > Full blog content available at /llms-full.txt

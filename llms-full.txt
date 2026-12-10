@@ -11552,3 +11552,31 @@ A financial controller makes the numbers accurate and timely. They run the month
 The trigger to hire one: when your bookkeeper can no longer close the books within five working days of month end. At most companies this happens between £2 million and £5 million in revenue, or around 15 to 20 
 
 ---
+
+## How Are Valuation Multiples Determined? The 6 Drivers That Set Your Price
+
+URL: https://beyondelevation.com/insights/how-are-valuation-multiples-determined
+
+Valuation multiples are determined by six measurable drivers: revenue growth rate, gross margin, net revenue retention, addressable market size, defensibility and profitability path. According to Aventis Advisors' 2026 transaction data, the median software company trades at 3.4× revenue — but top-quartile companies reach 8× or more. The gap is these six factors.
+
+## In short
+
+- Growth rate is the single biggest driver. Companies growing above 40 per cent per year trade at two to three times the multiple of those below 20 per cent.
+
+- Gross margin separates industries. Software at 75 per cent or above earns higher multiples than services at 30–50 per cent on the same revenue.
+
+- Defensibility — patents, data moats, switching costs — is the driver most founders ignore and the one Hayat Amin argues moves the needle fastest before a sale.
+
+## The six drivers and what each does to your multiple
+
+Every acquirer and growth investor runs the same mental model, whether they use a spreadsheet or a napkin. These are the six inputs.
+
+DriverWhat a buyer measuresWeak (discount)Strong (premium)
+
+Revenue growthYear-on-year growth rateBelow 15 per cent: 2–3×Above 40 per cent: 6–10×
+Gross marginGross profit ÷ revenueBelow 50 per centAbove 75 per cent
+Net retentionNet revenue retention (NRR)Below 100 per cent: shrinkingAbove 120 per cent: expanding
+Market sizeTotal addressable marketSmall niche: capped upsideLarge and growing
+DefensibilityIP, patents, switching costsNo moat: commodity pricingSt
+
+---
