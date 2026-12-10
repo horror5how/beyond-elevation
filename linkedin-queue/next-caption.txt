@@ -1,19 +1,17 @@
-Most UK tech founders accept a 10% budget variance.
+Most founders frame this wrong.
 
-At £5M revenue, that is £500K you cannot explain to investors.
+Hiring an AI engineer: £80–120k salary, 6-month ramp, 30% employer costs on top.
 
-The acceptable tolerance is 3-5% by cost category, not total.
+An AI operations consultant: £800–2,000/day, project-scoped, no ramp, no overhead.
 
-Three signs your budget process is broken:
+Year one fully-loaded cost:
+Engineer: £140–165k
+Consultant: £40–80k (100 days of real work)
 
-Variances only surface at board meetings
+The consultant wins year one economics.
+The engineer wins when you have 250+ days of AI work per year.
+Most 20–50 person companies need 60–80 days.
 
-Your team doesn't know the monthly number until day 15
+Hire the engineer at Series B. Until then, hire the operator.
 
-You are reconciling actuals manually in a spreadsheet
-
-Most £5M-£10M companies have no one watching this week to week.
-
-A fractional CFO does. Week 1.
-
-#FractionalCFO #StartupFinance #UKFounders
+#AIOperations #FractionalExecutive #AI
