@@ -681,5 +681,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [When Should a Startup Hire Its First CFO?](https://beyondelevation.com/insights/when-should-a-startup-hire-its-first-cfo) — /insights/md/when-should-a-startup-hire-its-first-cfo.md
 - [Does AI accounts payable automation work?](https://beyondelevation.com/insights/does-ai-accounts-payable-automation-work) — /insights/md/does-ai-accounts-payable-automation-work.md
 - [How Long Between Series A and Series B?](https://beyondelevation.com/insights/how-long-between-series-a-and-series-b) — /insights/md/how-long-between-series-a-and-series-b.md
+- [Due Diligence Checklist for Selling a Tech Company: 174 Documents, 8 Areas, One Shot](https://beyondelevation.com/insights/due-diligence-checklist-selling-tech-company) — /insights/md/due-diligence-checklist-selling-tech-company.md
 
 > Full blog content available at /llms-full.txt

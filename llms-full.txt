@@ -11659,3 +11659,32 @@ Crunchbaseâ€™s 2024 analysis of US startups found a median of 28 months. Cartaâ€
 The Series B bar rose while the timeline stretched. Three force
 
 ---
+
+## Due Diligence Checklist for Selling a Tech Company: 174 Documents, 8 Areas, One Shot
+
+URL: https://beyondelevation.com/insights/due-diligence-checklist-selling-tech-company
+
+A sell-side due diligence checklist for a tech company covers around 174 document types across 8 workstreams, according to Bloomberg Law's M&A checklist framework. Miss a single area and the buyer reprices or walks. Hayat Amin argues that the founders who close at full price are the ones who run diligence on themselves before the buyer arrives, not after.
+
+## In short
+
+- Buyers request documents across 8 areas: financial, tax, legal, IP, technology, commercial, HR and regulatory.
+
+- Mid-market data rooms hold 1,500 to 4,500 files for deals between $50M and $100M, based on a Peony Q3 2026 benchmark of 733 completed deals.
+
+- Sellers who complete their own diligence before going to market close faster and lose fewer points on price.
+
+## What are the 8 areas of a tech company due diligence checklist?
+
+Every tech M&A buyer runs due diligence across the same 8 workstreams. The table below shows each area and what it typically includes.
+
+AreaTypical docsWhat buyers look for
+
+Financial193 years of audited accounts, monthly P&L, cash flow forecasts, working capital bridge
+Tax15Corporation tax returns, R&D tax credit claims, transfer pricing, VAT records
+Legal22Articles, shareholder agreements, board minutes, litigation history, insurance
+IP and technology28Patent schedule, trade secret register, open-source inventory, licence agreements, source code ownership
+Commercial24Top 20 customer contracts, revenue concentration, pipeline, pricing history, churn
+HR18Employment contracts, IP as
+
+---
