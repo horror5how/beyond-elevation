@@ -1,19 +1,19 @@
-Most founders have never built an IP data room.
+The median time from Series A to Series B is 23 months.
 
-That is the first thing an acquirer's lawyer will ask for.
+43% of Series A companies never raise a Series B.
 
-IP is 60-80% of your company's value at exit.
+Here is what separates the ones that do:
 
-7 documents every data room needs:
+They hit £5M ARR by month 14, not month 22.
 
-1. IP ownership register - founder, contractor, employee assignments
-2. Patent schedule - filed, granted, territories, renewals
-3. Trademark certificates - marks, classes, territories
-4. Source code ownership - contractor IP assignments specifically
-5. Licensing agreements - inbound and outbound
-6. Freedom to operate - third-party IP risk flagged
-7. Data processing agreements - your data assets documented
+They have CFO-level finance before the fundraise — not during it.
 
-Missing any one = price chip or walk.
+They know their unit economics cold: LTV, CAC, payback, gross margin by cohort.
 
-#IPStrategy #ExitStrategy #FractionalCFO
+Investors don't fund the company you are today.
+
+They fund the trajectory you can prove.
+
+If you are inside a Series B window and your numbers are still messy, that is a CFO problem.
+
+#FractionalCFO #SeriesB #StartupFinance
