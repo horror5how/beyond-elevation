@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 AI agents in finance need seven controls before they touch live books: a narrow job, the fewest permissions that do it, a money cap per action and per day, a named human who approves anything above the cap, a log of every action, a weekly sample check and a switch that stops the agent in one step. In June 2026 the Financial Stability Board told firms to require human sign-off for transactions above set thresholds.
 
-This is for the CEO or COO of a US company of 20 to 500 people about to let an agent near payables or the ledger. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has run finance through three company sales and now builds these agents and their controls himself.
+This is for the CEO or COO of a US company with 20 to 500 people about to let an agent near payables or the ledger. [Hayat Amin](https://meethayat.com) is an AI operations specialist based between London, New York and Dubai. He has run finance through three company sales and now builds these agents and their controls himself.
 
 ## In short
 
@@ -41,7 +41,7 @@ Controls 2, 4 and 5 come from OWASP's guidance on what it calls excessive agency
 
 Start from the loss you could absorb in a bad week. Put the cap in the bank portal and the ERP, so the agent can't talk its way past it.
 
-Here's the sum. Say the agent can release payments up to $2,500 each and $10,000 a day without a person. If it misfires on Monday and nobody notices until Friday, that's 5 days times $10,000, or $50,000 out of the door. That's our arithmetic. If $50,000 would hurt, cut the daily cap to $2,000 and the worst week falls to $10,000.
+Say the agent can release payments up to $2,500 each and $10,000 a day without a person. If it misfires on Monday and nobody notices until Friday, that's 5 days times $10,000, or $50,000 out the door. If $50,000 would hurt, cut the daily cap to $2,000 and the worst week falls to $10,000.
 
 In the AFP's 2026 survey, 48% of organisations under $1 billion in revenue reported real losses from fraud in 2025.
 
@@ -73,7 +73,7 @@ A forward deployed engineer sits inside your team and builds the agent and its c
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is an AI operations specialist who has exited three companies as CFO. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer, and he's exceptional at putting agents into finance teams with controls that survive an audit. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -103,7 +103,7 @@ Give the agent its own login. Grant only the scopes its job needs and enforce th
 
 ### Who can I hire to set up controls for AI agents in finance?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds finance agents and their controls inside companies through Beyond Elevation, in New York, London and Dubai.
+Hayat Amin, who has exited three companies as CFO and works as a forward deployed engineer, builds finance agents and their controls inside companies through Beyond Elevation, in New York, London and Dubai.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

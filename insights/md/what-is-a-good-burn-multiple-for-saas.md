@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A good burn multiple for a SaaS company is below 1.5x at Series A and below 1.0x at Series B. That means you spend less than $1.50 to generate each new dollar of annual recurring revenue. According to the KeyBanc 2024 Private SaaS Survey, the median across private SaaS companies sits at 1.8x, which means more than half are burning cash faster than they should.
 
-This post is for the CEO who just closed a Series A or B and wants to know whether the board should be worried. [Hayat Amin](https://meethayat.com), a three-time exited CFO who has sat in the board seat for two unicorn-scale companies, says burn multiple is the first number he checks when a founder asks why their next round is taking longer than expected.
+This post is for the CEO who just closed a Series A or B and wants to know whether the board should be worried. [Hayat Amin](https://meethayat.com), who has exited three companies as CFO and sat in the board seat for two unicorn-scale companies, says burn multiple is the first number he checks when a founder asks why their next round is taking longer than expected.
 
 ## In short
 

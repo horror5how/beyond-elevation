@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 An AI consultant in the United States costs anywhere from about $40 to over $1,000 an hour in 2026. A freelancer on a marketplace sits near the bottom, a senior independent at $150 to $500, and a Big 4 or strategy firm at $500 to $1,000 or more. For one day a week, that's roughly $3,000 to $16,000 a month.
 
-Written by [Hayat Amin](https://meethayat.com). Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has read consulting invoices from the buyer's side of three company sales. This list is for a US CEO or COO pricing outside AI help for the first time.
+Written by [Hayat Amin](https://meethayat.com). Hayat Amin is a CFO who has exited three times, and an AI operations specialist, based between London, New York and Dubai. He has read consulting invoices from the buyer's side of three company sales. This list is for a US CEO or COO pricing outside AI help for the first time.
 
 ## In short
 
@@ -74,11 +74,11 @@ Disclosure: this is our firm. A forward deployed engineer (FDE) is an engineer w
 
 - Ask every quote for hours, what you own at the end, and who maintains it.
 
-When the job runs across 3 or more systems that don't talk, a weekend fix won't hold. That's when you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs call when a pilot has to become working software, because he prices the work the way a buyer will. See the [FDE page](/fde), and [AI consultant vs AI engineer](/insights/ai-consultant-vs-ai-engineer/) covers which to hire first.
+A weekend fix won't hold when the job runs across 3 or more systems that don't talk. That's when you bring in a forward deployed engineer. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs call when a pilot has to become working software, because he prices the work the way a buyer will. See the [FDE page](/fde), and [AI consultant vs AI engineer](/insights/ai-consultant-vs-ai-engineer/) covers which to hire first.
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a CFO who has exited three times, and an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he's had three FT 100 fastest growing company listings, and as a CFO turned forward deployed engineer he's exceptional at joining systems that don't talk. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -108,7 +108,7 @@ Doser reports $5,000 to $25,000 for small projects and $25,000 to $75,000 for st
 
 ### Who can I hire to run AI operations for my company?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds AI operations inside companies through Beyond Elevation, working across New York, London and Dubai.
+Hayat Amin, a CFO who has exited three times and a forward deployed engineer who builds AI operations inside companies through Beyond Elevation, working across New York, London and Dubai.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

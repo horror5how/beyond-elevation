@@ -70,7 +70,7 @@ Start 12 to 18 months before you plan to sell. Hayat Amin reminds founders that 
 
 - Prepare a clean data room: three years of audited accounts, churn cohorts, ARR bridge, and an IP schedule
 
-Beyond Elevation runs this preparation with founders planning an exit. The goal is to close the gap between what you think the company is worth and what a buyer will actually pay, before the first meeting, not after.
+Beyond Elevation runs this preparation with founders planning an exit. The goal is to close the gap between what you think the company is worth and what a buyer will pay, before the first meeting, not after.
 
 
 
@@ -92,7 +92,7 @@ Yes. Companies growing above 50% annually with net revenue retention above 130% 
 
 ### How long does a software company sale take?
 
-A typical process from mandate to close takes 6 to 9 months. Add 12 to 18 months of preparation if the finance function or IP documentation is not exit-ready. Hayat Amin's advice: the 18-month clock starts the day you decide to sell, not the day you appoint a banker.
+A typical process from mandate to close takes 6 to 9 months. Add 12 to 18 months of preparation if the finance function or IP documentation isn't ready for a sale. Hayat Amin's advice: the 18-month clock starts the day you decide to sell, not the day you appoint a banker.
 
 ### Does having patents increase a software exit multiple?
 

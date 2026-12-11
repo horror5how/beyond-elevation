@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A 409A valuation costs between $1,000 and $10,000 for most venture-backed startups in 2026. Seed-stage companies with a clean cap table pay $1,500 to $3,500. Series A or B companies with preferred stock, SAFEs and convertible notes pay $3,000 to $7,000. The price depends on stage, cap table complexity and turnaround time.
 
-This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame, it sets the number that decides how much wealth your option pool actually creates.
+This post is for founders and CEOs who have raised or are raising a Series A or B and need to set a defensible option strike price without triggering a tax penalty. Hayat Amin says most post-raise founders treat the 409A as a compliance errand they hand to their lawyer. That is the wrong frame: it sets the number that decides how much wealth your option pool creates.
 
 ## In short
 
@@ -38,17 +38,17 @@ Expedited delivery, under 10 business days, adds 25 to 50 percent to most provid
 
 A 409A valuation sets the fair market value of your company's common stock under Section 409A of the Internal Revenue Code. The IRS requires one before you grant stock options. Without it, your employees face a 20 percent penalty tax on every option they exercise, plus interest from the date of grant.
 
-The valuation determines the strike price of each option. A lower fair market value means a lower strike price, which means each option is worth more at exit. A higher FMV costs your team real money. Hayat Amin reminds founders that the 409A is not paperwork, it is the single number that decides whether your early hires make life-changing money or walk away with less than they expected.
+The valuation determines the strike price of each option. A lower fair market value means a lower strike price, which means each option is worth more at exit. A higher FMV costs your team real money. Hayat Amin reminds founders that the 409A sets the single number that decides whether your early hires make life-changing money or walk away with less than they expected.
 
 ## What drives the cost up?
 
 Four factors move the price.
 
-**Cap table complexity.** Multiple share classes, SAFEs, convertible notes and secondary transactions each add work. A clean two-class structure (common and Series A preferred) is straightforward. Add bridge notes, warrants and anti-dilution provisions and the fee rises with the analyst hours.
+**Cap table complexity.** Multiple share classes, SAFEs, convertible notes and secondary transactions each add work. A clean structure of common stock and Series A preferred is straightforward. Add bridge notes, warrants and anti-dilution provisions and the fee rises with the analyst hours.
 
 **Revenue stage.** Pre-revenue companies use option-pricing models or probability-weighted expected return methods. Revenue-stage companies need a discounted cash flow plus comparable company analysis on top. More models means more hours.
 
-**Provider type.** Automated platforms (Carta, Pulley, Eqvista) run software-driven models with limited analyst time and charge less. Traditional valuation firms assign a dedicated analyst and produce a longer report. Not every cheap 409A will survive an IRS audit.
+**Provider type.** Automated platforms (Carta, Pulley, Eqvista) use software with limited analyst time and charge less. Traditional valuation firms assign a dedicated analyst and produce a longer report. Not every cheap 409A will survive an IRS audit.
 
 **Turnaround time.** Standard delivery is two to four weeks. Anything under 10 days costs extra. Plan ahead and the rush premium disappears.
 

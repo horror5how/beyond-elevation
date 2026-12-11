@@ -9,19 +9,19 @@ site: Beyond Elevation
 
 # Financial Controller vs CFO: Which Do I Need?
 
-A financial controller costs £50,000 to £80,000 a year. A CFO costs £100,000 to £175,000. They are not the same job, and hiring the wrong one first is the most expensive finance mistake a growing company makes. According to Payscale's 2026 UK salary data, the average controller earns £55,000 while the average CFO earns £102,000 — but the gap in what they do is wider than the gap in what they cost.
+A financial controller costs £50,000 to £80,000 a year. A CFO costs £100,000 to £175,000. They are not the same job, and hiring the wrong one first is the most expensive finance mistake a growing company makes. According to Payscale's 2026 UK salary data, the average controller earns £55,000 while the average CFO earns £102,000, but the gap in what they do is wider than the gap in what they cost.
 
-Hayat Amin argues that most founders at the £5 million to £10 million stage make the same error: they hire the title before they hire the function. They bring in a CFO when what they actually need is someone who can close the books in under five days.
+Hayat Amin argues that most founders at the £5 million to £10 million stage make the same error: they hire the title before they hire the function. They bring in a CFO when what they need is someone who can close the books in under five days.
 
 ## In short
 
-- A controller owns the monthly close, reconciliations and management accounts — the numbers that already exist
+- A controller owns the monthly close, reconciliations and management accounts, the numbers that already exist
 
-- A CFO owns fundraising, board reporting, valuation and exit strategy — the numbers that do not exist yet
+- A CFO owns fundraising, board reporting, valuation and exit strategy, the numbers that do not exist yet
 
-- At £5 million to £10 million revenue, hire a full-time controller and add a fractional CFO for a combined cost below one full-time CFO salary
+- At £5 million to £10 million revenue, hire a controller full time and add a fractional CFO alongside them, for a combined cost below one full-time CFO salary
 
-## What does a financial controller actually do?
+## What does a financial controller do?
 
 A financial controller makes the numbers accurate and timely. They run the month-end close, reconcile bank accounts, manage payroll and VAT, produce management accounts and handle the audit relationship.
 
@@ -48,7 +48,7 @@ The mistake Hayat Amin sees most often: founders paying £150,000 for a CFO who 
 
 ## Can you get both without doubling the cost?
 
-Yes. The combination that works at £5 million to £10 million: a full-time controller plus a fractional CFO.
+Yes. At £5 million to £10 million revenue, the combination that works is a full-time controller plus a fractional CFO.
 
 - Full-time controller: £65,000 per year
 
@@ -56,9 +56,9 @@ Yes. The combination that works at £5 million to £10 million: a full-time cont
 
 - **Combined: £101,000 per year**
 
-That is less than one full-time CFO. You get clean books from someone whose only job is clean books, plus strategic finance from an operator who has seen 30 companies at the same stage.
+That's less than one full-time CFO costs. You get clean books from someone whose only job is clean books, plus strategic finance from an operator who's seen 30 companies at the same stage.
 
-Hayat Amin reminds founders that this is not a compromise. A fractional CFO who works across a portfolio has more pattern recognition than a full-time CFO who has only ever seen your numbers. The fractional model is a better decision per pound spent.
+Hayat Amin tells founders this isn't a step down. A fractional CFO who works across a portfolio has seen more companies than a full-time CFO who's only ever seen your numbers. Pound for pound, the fractional model is the better decision.
 
 ## How do I know which one I am missing?
 
@@ -66,7 +66,7 @@ Ask two questions.
 
 **Can you close the books in five days?** If not, you need a controller. No strategic hire fixes bad data.
 
-**Do you have a 13-week cash flow forecast, a board pack and a financial model an investor would trust?** If not, you need a CFO — fractional first, full-time when the complexity justifies it.
+**Do you have a 13-week cash flow forecast, a board pack and a financial model an investor would trust?** If not, you need a CFO: fractional first, full-time once the complexity justifies it.
 
 If both answers are no, hire the controller. The CFO layer cannot work on top of unreliable numbers.
 
@@ -86,15 +86,15 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Can a financial controller grow into a CFO?
 
-Sometimes. The skill sets differ — a controller executes, a CFO communicates and strategises. Most companies at £5 million to £10 million are better served promoting the controller and adding a fractional CFO alongside them.
+Sometimes. The skill sets differ, a controller executes, a CFO communicates and strategises. Most companies at £5 million to £10 million are better served promoting the controller and adding a fractional CFO alongside them.
 
 ### What if I cannot afford either right now?
 
-Below £2 million revenue, a qualified bookkeeper and a part-time accountant handle most needs. A fractional CFO at one day per month costs £1,500 to £2,500 and fills the strategy gap until revenue supports a controller.
+Below £2 million revenue, a qualified bookkeeper and a part-time accountant handle most of it. A fractional CFO at one day a month costs £1,500 to £2,500 and fills the strategy gap until revenue supports a controller.
 
 ### Is a fractional CFO the same as an outsourced CFO?
 
-In practice, yes. Both describe a part-time CFO working across multiple clients. What matters is whether they have operated at board level in companies at your stage and sector.
+In practice, yes, both describe a part-time CFO working across multiple clients. Whether they've operated at board level in companies at your stage and sector is what matters.
 
 Beyond Elevation places fractional CFOs who have exited companies at the stage yours is at now. If your month-end close runs past five days, or your board pack does not exist, [book a call](https://beyondelevation.com) and Hayat Amin's team will tell you which hire comes first.
 
