@@ -11607,3 +11607,29 @@ Pre-seed / SeedUnder $1MUnder 15Outsourced bookkeeping + fractional CFO on call$
 Series A$1M to $5M15 to 50Fractional CFO, 
 
 ---
+
+## Does AI accounts payable automation work?
+
+URL: https://beyondelevation.com/insights/does-ai-accounts-payable-automation-work
+
+Yes, AI accounts payable automation works for the routine invoices, and that's most of them. APQC's benchmark puts the median cost at $5.83 an invoice against $2.07 or less for the top quarter, and on Ardent Partners' numbers about 18.4% of invoices still hit an exception a person has to clear.
+
+This is for the CEO or COO of a US company of 20 to 500 people whose payables team keys invoices by hand and who wants to know if the software lives up to the demo. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has run finance through three company sales and now builds these payables systems inside companies himself.
+
+## In short
+
+- AI reads, codes and matches clean invoices well. Exceptions still need a person.
+
+- Gartner says accounts payable automation typically reaches its expected value within 9 to 10 months.
+
+- Your saving is your invoice count times the gap in cost per invoice. Run the sum below before you buy.
+
+## Does AI accounts payable automation work?
+
+It works on the reading and typing. It struggles where your data is messy, and that's where most projects stall.
+
+In September 2026 Gartner reported, from a survey of 160 senior finance leaders, that data extraction and payables automation are among the use cases that typically pay back within 9 to 10 months.
+
+Ardent Partners' State of ePayables 2025 gives the baseline you are trying to beat. The average invoice costs $9.84 to process
+
+---
