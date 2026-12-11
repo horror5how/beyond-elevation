@@ -1,19 +1,19 @@
-73% of UK SMEs running AI have no ROI measurement in place.
+Most founders have never built an IP data room.
 
-They track features.
+That is the first thing an acquirer's lawyer will ask for.
 
-Not cash.
+IP is 60-80% of your company's value at exit.
 
-Here are the 3 numbers your CFO needs before approving the next AI spend:
+7 documents every data room needs:
 
-Cost per automated output — not hours saved.
+1. IP ownership register - founder, contractor, employee assignments
+2. Patent schedule - filed, granted, territories, renewals
+3. Trademark certificates - marks, classes, territories
+4. Source code ownership - contractor IP assignments specifically
+5. Licensing agreements - inbound and outbound
+6. Freedom to operate - third-party IP risk flagged
+7. Data processing agreements - your data assets documented
 
-Payback period in months — not go-live date.
+Missing any one = price chip or walk.
 
-Error rate reduction in £ — not accuracy percentage.
-
-A 2% invoice error drop at £5M payables is worth £100k.
-
-That is the number that gets you approved.
-
-#AIOperations #FractionalCFO #AI
+#IPStrategy #ExitStrategy #FractionalCFO
