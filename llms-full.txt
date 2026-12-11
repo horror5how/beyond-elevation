@@ -11688,3 +11688,30 @@ Commercial24Top 20 customer contracts, revenue concentration, pipeline, pricing 
 HR18Employment contracts, IP as
 
 ---
+
+## What Is a Good Gross Margin for a Software Company? Bands by Business Model
+
+URL: https://beyondelevation.com/insights/what-is-a-good-gross-margin-for-software
+
+A good gross margin for a software company is 75% or higher for pure SaaS and 50–60% for AI-native products. The Aleph × Benchmarkit 2026 benchmark of 342 private companies puts the median at 80% for subscription revenue. Drop below 70% and most growth-equity investors reprice your revenue multiple downward.
+
+This post is for the founder or CEO running a software business at £5M to £10M revenue who needs to know exactly where the line sits. [Hayat Amin](https://meethayat.com) is a fractional CFO and AI operations specialist who has exited three companies and now works between London, New York and Dubai. Hayat Amin argues that gross margin is the fastest signal investors use to decide whether you are a software company or a services company wearing a software label.
+
+## In short
+
+- Pure SaaS subscription margins sit at 75–85%. Below 70% triggers investor concern.
+
+- AI-native software averages 53% gross margin in 2026, projected to hit 59% by 2027 (ICONIQ State of AI, 300+ company survey).
+
+- Services revenue above 20% of total pulls your blended margin below the threshold where VCs reclassify you from software to services.
+
+## What margin does each software business model carry?
+
+Your gross margin band depends on your delivery model. Here are the ranges investors benchmark against, drawn from Aleph × Benchmarkit 2026 (342 companies, FY2025 data), KeyBanc 2025 and ICONIQ 2026.
+
+Business modelHealthy rangeInvestor red flag
+
+Pure SaaS (subscription)75–85%Below 70%
+Hybrid SaaS + 
+
+---
