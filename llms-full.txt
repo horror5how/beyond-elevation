@@ -11715,3 +11715,29 @@ Pure SaaS (subscription)75–85%Below 70%
 Hybrid SaaS + 
 
 ---
+
+## How to move AI agents from pilot to production
+
+URL: https://beyondelevation.com/insights/how-to-move-ai-agents-from-pilot-to-production
+
+To move AI agents from pilot to production, pick one job, test the agent on last month's real cases, set the error rate it must beat, name an owner, and connect it to the systems the work lives in. Most pilots never get there: MIT's 2025 study found 95% of company AI pilots showed no measurable profit impact.
+
+This is for the CEO or COO of a US company with 50 to 500 staff whose agent worked in the demo and then stalled. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Hayat Amin builds these agents inside companies himself, so the steps below are the ones he runs.
+
+## In short
+
+- MIT's 2025 GenAI Divide report found 95% of company AI pilots had no measurable P&L impact.
+
+- Gartner predicts over 40% of agentic AI projects will be cancelled by the end of 2027, for cost, unclear value or weak risk controls.
+
+- A pilot reaches production when it beats a number you set in advance, on your own data, with one named owner.
+
+## Why do AI pilots fail to scale?
+
+They fail at the joins between systems. MIT's researchers blame a "learning gap" and poor integration: generic tools don't adapt to how a company works.
+
+MIT NANDA's report, covered by Fortune in August 2025, drew on 150 leader interviews, 350 employee surveys and 300 public AI deployments. Bought tools from specialist vendors succeeded about 67% of the time. Internal builds succeeded one third as often.
+
+Gartner's June 2025 forecast says over
+
+---
