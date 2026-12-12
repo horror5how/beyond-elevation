@@ -1,19 +1,19 @@
-The median time from Series A to Series B is 23 months.
+Most companies have hired AI tools. Zero of them have an AI Operations specialist.
 
-43% of Series A companies never raise a Series B.
+The difference:
 
-Here is what separates the ones that do:
+AI tools team: buys subscriptions, runs pilots, writes prompts.
 
-They hit £5M ARR by month 14, not month 22.
+AI Operations specialist: owns the P&L impact of every automation.
 
-They have CFO-level finance before the fundraise — not during it.
+73% of AI pilots never reach production.
 
-They know their unit economics cold: LTV, CAC, payback, gross margin by cohort.
+The specialist's job is to get to that other 27%.
 
-Investors don't fund the company you are today.
+They measure one number: capacity added per pound spent.
 
-They fund the trajectory you can prove.
+If your AI spend doubled this year but your team is the same size, you don't have operations.
 
-If you are inside a Series B window and your numbers are still messy, that is a CFO problem.
+You have subscriptions.
 
-#FractionalCFO #SeriesB #StartupFinance
+#AIOperations #FractionalCTO #AIStrategy
