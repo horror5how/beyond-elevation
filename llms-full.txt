@@ -11795,3 +11795,33 @@ The metric became standard because it lets investors compare companies across di
 The problem: stripping them also strips reality. Interest is real cash leaving the account. Tax is due regardless of how the P&L is formatted. Capitalised development costs — wh
 
 ---
+
+## Best Exit Strategy for a Tech Startup: 5 Paths Ranked by Multiple
+
+URL: https://beyondelevation.com/insights/best-exit-strategy-for-tech-startup
+
+Strategic acquisition is the best exit strategy for most tech startups between £5M and £30M revenue, delivering 3–8× revenue multiples with an average close of 6–9 months. Five exit routes exist. Each fits a different company at a different stage. Hayat Amin reminds founders that most exits fail not because the price was wrong but because the founder picked the wrong route.
+
+## In short
+
+- Strategic acquisition closes fastest and pays the highest premium for companies under £30M revenue
+
+- PE buyout pays 5–12× EBITDA but requires £2M+ EBITDA and clean, audited financials
+
+- IPO is off the table until £50M+ revenue — most founders should not plan for one
+
+## What are the 5 tech startup exit strategy options?
+
+There are five realistic exit strategy paths for a tech startup, each with a different typical multiple, minimum revenue threshold, and timeline. The table below compares them side by side so you can match your company to the right route.
+
+Exit routeTypical multipleMinimum revenueTimelineBest for
+
+Strategic acquisition3–8× revenue£1M ARR6–9 monthsProduct or IP that fills a buyer's gap
+PE buyout5–12× EBITDA£2M EBITDA9–12 monthsProfitable, stable growth
+Secondary sale1–3× revenue£5M ARR3–6 monthsFounder liquidity without full exit
+Management buyout3–5× EBITDA£1M EBITDA6–12 monthsMature business, strong management team
+IPO8–20× revenue£50M+12–24 monthsHigh-growth, large addressable market
+
+These multiples are market medians from 2024–2026 tech M&A data. Your specific multipl
+
+---
