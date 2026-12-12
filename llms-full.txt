@@ -11741,3 +11741,35 @@ MIT NANDA's report, covered by Fortune in August 2025, drew on 150 leader interv
 Gartner's June 2025 forecast says over 40% of
 
 ---
+
+## Revenue Multiple vs EBITDA Multiple: The Wrong One Costs You 40% at Exit
+
+URL: https://beyondelevation.com/insights/revenue-multiple-vs-ebitda-multiple
+
+A revenue multiple values your company on total sales. An EBITDA multiple values it on profit before interest, tax, depreciation and amortisation. The wrong choice swings your exit price by 40 percent or more, because each multiple frames your company as a different type of investment. Hayat Amin argues that the multiple a founder leads with tells investors whether they are buying growth or buying cash flow — and most founders pick without knowing the difference.
+
+### In short
+
+- Revenue multiples suit pre-profit, high-growth companies where the buyer is paying for future scale.
+
+- EBITDA multiples suit profitable companies where the buyer is paying for cash the business already generates.
+
+- A £5M-revenue company at 25 percent EBITDA margin can be worth £40M on a revenue multiple or £25M on an EBITDA multiple — same company, 37 percent gap.
+
+## What is the difference between a revenue multiple and an EBITDA multiple?
+
+A revenue multiple divides your enterprise value by annual revenue. An EBITDA multiple divides it by earnings before interest, tax, depreciation and amortisation. Revenue ignores profitability. EBITDA isolates operating cash flow. That single difference changes the number on the term sheet.
+
+The table below shows how the same company looks under each method.
+
+Revenue multiple (8×)EBITDA multiple (20×)
+
+Annual revenue£5M£5M
+EBITDA margin—25%
+EBITDA—£1.25M
+Enterprise value£40M£25M
+Difference37.5% — same company, different story
+
+Now reverse it. A company at £10M 
+
+---

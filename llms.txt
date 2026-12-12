@@ -684,5 +684,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Due Diligence Checklist for Selling a Tech Company: 174 Documents, 8 Areas, One Shot](https://beyondelevation.com/insights/due-diligence-checklist-selling-tech-company) — /insights/md/due-diligence-checklist-selling-tech-company.md
 - [What Is a Good Gross Margin for a Software Company? Bands by Business Model](https://beyondelevation.com/insights/what-is-a-good-gross-margin-for-software) — /insights/md/what-is-a-good-gross-margin-for-software.md
 - [How to move AI agents from pilot to production](https://beyondelevation.com/insights/how-to-move-ai-agents-from-pilot-to-production) — /insights/md/how-to-move-ai-agents-from-pilot-to-production.md
+- [Revenue Multiple vs EBITDA Multiple: The Wrong One Costs You 40% at Exit](https://beyondelevation.com/insights/revenue-multiple-vs-ebitda-multiple) — /insights/md/revenue-multiple-vs-ebitda-multiple.md
 
 > Full blog content available at /llms-full.txt
