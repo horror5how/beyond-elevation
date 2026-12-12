@@ -1,17 +1,16 @@
-Most founders have one exit strategy: "get acquired, somehow."
+Most founders apply for a patent when they should have kept it secret.
 
-That is not a strategy.
+Patent protection expires in 20 years. A trade secret lasts forever if you lock it down.
 
-UK tech exits in 2026: strategic buyers paid 8x ARR for IP-rich targets. PE paid 4x for the same revenue.
+A UK patent costs £10,000–£50,000 to file and defend. A trade secret costs nothing to start.
 
-The gap: IP documentation and a clean data room.
+Once you file a patent, the invention becomes public. You cannot un-disclose it.
 
-Three routes every tech founder needs to model now:
+The right answer turns on one question: can a competitor reverse-engineer your product?
 
-Strategic acquisition — highest multiple, needs IP clean
-PE buyout — 4–6x EBITDA, achievable at £3M+ profit
-Secondary — partial liquidity, keeps founders in the game
+If yes: file the patent, block them legally.
+If no: keep it secret, stay ahead indefinitely.
 
-Exit prep takes 18 months minimum. Most founders start 3 months before they need to.
+Most founders never ask this question before filing.
 
-#ExitStrategy #TechFounders #FractionalCFO
+#IP #IPStrategy #ChiefIPOfficer
