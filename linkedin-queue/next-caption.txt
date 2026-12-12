@@ -1,19 +1,17 @@
-Most companies have hired AI tools. Zero of them have an AI Operations specialist.
+Most founders have one exit strategy: "get acquired, somehow."
 
-The difference:
+That is not a strategy.
 
-AI tools team: buys subscriptions, runs pilots, writes prompts.
+UK tech exits in 2026: strategic buyers paid 8x ARR for IP-rich targets. PE paid 4x for the same revenue.
 
-AI Operations specialist: owns the P&L impact of every automation.
+The gap: IP documentation and a clean data room.
 
-73% of AI pilots never reach production.
+Three routes every tech founder needs to model now:
 
-The specialist's job is to get to that other 27%.
+Strategic acquisition — highest multiple, needs IP clean
+PE buyout — 4–6x EBITDA, achievable at £3M+ profit
+Secondary — partial liquidity, keeps founders in the game
 
-They measure one number: capacity added per pound spent.
+Exit prep takes 18 months minimum. Most founders start 3 months before they need to.
 
-If your AI spend doubled this year but your team is the same size, you don't have operations.
-
-You have subscriptions.
-
-#AIOperations #FractionalCTO #AIStrategy
+#ExitStrategy #TechFounders #FractionalCFO
