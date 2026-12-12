@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Yes, AI accounts payable automation works for the routine invoices, and that's most of them. APQC's benchmark puts the median cost at $5.83 an invoice against $2.07 or less for the top quarter, and on Ardent Partners' numbers about 18.4% of invoices still hit an exception a person has to clear.
 
-This is for the CEO or COO of a US company of 20 to 500 people whose payables team keys invoices by hand and who wants to know if the software lives up to the demo. [Hayat Amin](https://meethayat.com) is a CFO who has exited three companies, now working as an AI operations specialist, based between London, New York and Dubai. He has run finance through three company sales and now builds these payables systems inside companies himself.
+This is for the CEO or COO of a US company of 20 to 500 people whose payables team keys invoices by hand and who wants to know if the software lives up to the demo. [Hayat Amin](https://meethayat.com) is a CFO who has exited three companies, now working in AI operations, based between London, New York and Dubai. He has run finance through three company sales and now builds these payables systems inside companies himself.
 
 ## In short
 
@@ -80,7 +80,7 @@ A forward deployed engineer works inside your team and builds the connections in
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at joining payables, purchasing and the bank so that the clean invoices pay themselves and the exceptions reach the right person the same day. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

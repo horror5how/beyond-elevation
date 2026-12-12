@@ -36,7 +36,7 @@ Profitability pathEBITDA margin or Rule of 40Cash burn, no planRule of 40 score 
 
 Growth rate. It explains more variation in multiples than any other single factor. The SEG SaaS Index for Q3 2026 shows a median of 4.1× EV/revenue across all public SaaS companies, but DevOps and security companies in that same index trade above 7.8×, almost always the fastest growers.
 
-Hayat Amin's Exit-Multiple IP Premium Model adds a second layer most founders miss: defensibility. Two companies can grow at the same rate, but the one with granted patents or proprietary data attracts a higher multiple because the buyer's risk is lower. Investors price the probability that growth continues, not only the growth itself.
+Hayat Amin's Exit-Multiple IP Premium Model adds a second layer most founders miss: defensibility. Two companies can grow at the same rate, but the one with granted patents or proprietary data attracts a higher multiple because the buyer's risk is lower. Investors price the probability that growth continues as much as the growth itself.
 
 ## Which driver matters most at your stage?
 

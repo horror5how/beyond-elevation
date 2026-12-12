@@ -19,7 +19,7 @@ Hayat Amin argues that most founders at the £5 million to £10 million stage ma
 
 - A CFO owns fundraising, board reporting, valuation and exit strategy, the numbers that do not exist yet
 
-- At £5 million to £10 million revenue, hire a controller full time and add a fractional CFO alongside them, for a combined cost below one full-time CFO salary
+- At £5 million to £10 million revenue, hire a controller full-time and add a fractional CFO alongside them. Together they cost less than one full-time CFO's salary.
 
 ## What does a financial controller do?
 
@@ -44,11 +44,11 @@ A company needs a CFO when the question shifts from "are the books right" to "wh
 
 A CFO builds the financial model investors stress-test. They write the board pack. They price the exit. None of this is a controller's job.
 
-The mistake Hayat Amin sees most often: founders paying £150,000 for a CFO who spends 80 per cent of the week reconciling bank accounts. That is a £150,000 bookkeeper. The fix is not a better CFO. It is hiring the controller first so the CFO can do CFO work.
+The mistake Hayat Amin sees most often: founders paying £150,000 for a CFO who spends 80 per cent of the week reconciling bank accounts. That's a £150,000 bookkeeper. Hire the controller first, so the CFO can do CFO work.
 
 ## Can you get both without doubling the cost?
 
-Yes. At £5 million to £10 million revenue, the combination that works is a full-time controller plus a fractional CFO.
+Yes. At £5 million to £10 million revenue, pair a full-time controller with a fractional CFO.
 
 - Full-time controller: £65,000 per year
 
@@ -56,9 +56,9 @@ Yes. At £5 million to £10 million revenue, the combination that works is a ful
 
 - **Combined: £101,000 per year**
 
-That's less than one full-time CFO costs. You get clean books from someone whose only job is clean books, plus strategic finance from an operator who's seen 30 companies at the same stage.
+That's less than a full-time CFO costs. You get clean books from someone whose only job is clean books, and strategic finance from an operator who's seen 30 companies at this stage.
 
-Hayat Amin tells founders this isn't a step down. A fractional CFO who works across a portfolio has seen more companies than a full-time CFO who's only ever seen your numbers. Pound for pound, the fractional model is the better decision.
+Hayat Amin tells founders the fractional model holds up on its own terms: a fractional CFO working across a portfolio has seen more companies than a full-time CFO who's only ever seen your numbers. Pound for pound, it's the better decision.
 
 ## How do I know which one I am missing?
 
@@ -90,11 +90,11 @@ Sometimes. The skill sets differ, a controller executes, a CFO communicates and 
 
 ### What if I cannot afford either right now?
 
-Below £2 million revenue, a qualified bookkeeper and a part-time accountant handle most of it. A fractional CFO at one day a month costs £1,500 to £2,500 and fills the strategy gap until revenue supports a controller.
+Below £2 million revenue, a qualified bookkeeper and an accountant working a couple of days a week handle most of it. A fractional CFO at one day a month costs £1,500 to £2,500 and fills the strategy gap until revenue supports a controller.
 
 ### Is a fractional CFO the same as an outsourced CFO?
 
-In practice, yes, both describe a part-time CFO working across multiple clients. Whether they've operated at board level in companies at your stage and sector is what matters.
+In practice, yes, both describe a CFO who splits their time across multiple clients. Whether they've operated at board level in companies at your stage and sector is what matters.
 
 Beyond Elevation places fractional CFOs who have exited companies at the stage yours is at now. If your month-end close runs past five days, or your board pack does not exist, [book a call](https://beyondelevation.com) and Hayat Amin's team will tell you which hire comes first.
 

@@ -11541,13 +11541,13 @@ Hayat Amin argues that most founders at the £5 million to £10 million stage ma
 
 - A CFO owns fundraising, board reporting, valuation and exit strategy, the numbers that do not exist yet
 
-- At £5 million to £10 million revenue, hire a controller full time and add a fractional CFO alongside them, for a combined cost below one full-time CFO salary
+- At £5 million to £10 million revenue, hire a controller full-time and add a fractional CFO alongside them. Together they cost less than one full-time CFO's salary.
 
 ## What does a financial controller do?
 
 A financial controller makes the numbers accurate and timely. They run the month-end close, reconcile bank accounts, manage payroll and VAT, produce management accounts and handle the audit relationship.
 
-The trigger to hire one: when your bookkeeper can no longer close the books within five working days of month end. At most companies this happens between £2 million and £5 million in revenue, or around 15 to 20 emplo
+The trigger to hire one: when your bookkeeper can no longer close the books within five working days of month end. At most companies this happens between £2 million and £5 million in revenue, or around 15 to 20
 
 ---
 
@@ -11587,11 +11587,11 @@ URL: https://beyondelevation.com/insights/when-should-a-startup-hire-its-first-c
 
 ## In short
 
-- Your first finance hire is rarely a full-time CFO. It's a fractional CFO or head of finance at $3,000 to $10,000 a month
+- Most companies hire a fractional CFO or head of finance first, at $3,000 to $10,000 a month, not a CFO working full time
 
 - The trigger is complexity (fundraising, revenue recognition, multiple entities), not a revenue number alone
 
-- A full-time CFO costs $335,000 to $500,000 fully loaded in year one. Most pre-Series B startups can't justify that
+- A CFO working full time costs $335,000 to $500,000 fully loaded in year one. Most pre-Series B startups can't justify that
 
 Hayat Amin argues that most founders ask the wrong question. They ask "when do I need a CFO?" when the real question is "when will my finance complexity outrun my ability to manage it?" That moment, Hayat Amin says, almost always arrives before the founder expects it, usually around the first fundraise that requires a real financial model.
 
@@ -11602,7 +11602,7 @@ The right hire depends on your stage, not a single revenue number. This table gi
 StageAnnual revenueHeadcountRight hireMonthly cost
 
 Pre-seed / SeedUnder $1MUnder 15Outsourced bookkeeping + fractional CFO on call$1,000 to $3,000
-Series A$1M to $5M15 to 50Fractional CFO, 2 to 4 d
+Series A$1M to $5M15 to 50Fractional CFO, 
 
 ---
 
@@ -11612,7 +11612,7 @@ URL: https://beyondelevation.com/insights/does-ai-accounts-payable-automation-wo
 
 Yes, AI accounts payable automation works for the routine invoices, and that's most of them. APQC's benchmark puts the median cost at $5.83 an invoice against $2.07 or less for the top quarter, and on Ardent Partners' numbers about 18.4% of invoices still hit an exception a person has to clear.
 
-This is for the CEO or COO of a US company of 20 to 500 people whose payables team keys invoices by hand and who wants to know if the software lives up to the demo. [Hayat Amin](https://meethayat.com) is a CFO who has exited three companies, now working as an AI operations specialist, based between London, New York and Dubai. He has run finance through three company sales and now builds these payables systems inside companies himself.
+This is for the CEO or COO of a US company of 20 to 500 people whose payables team keys invoices by hand and who wants to know if the software lives up to the demo. [Hayat Amin](https://meethayat.com) is a CFO who has exited three companies, now working in AI operations, based between London, New York and Dubai. He has run finance through three company sales and now builds these payables systems inside companies himself.
 
 ## In short
 
@@ -11628,7 +11628,7 @@ It works on the reading and typing. It struggles where your data is messy, and t
 
 In September 2026 Gartner reported, from a survey of 160 senior finance leaders, that data extraction and payables automation are among the use cases that typically pay back within 9 to 10 months.
 
-Ardent Partners' State of ePayables 2025 gives the baseline you are trying to beat. The average in
+Ardent Partners' State of ePayables 2025 gives the baseline you are trying to beat. The average invoice costs $9
 
 ---
 
@@ -11636,7 +11636,7 @@ Ardent Partners' State of ePayables 2025 gives the baseline you are trying to be
 
 URL: https://beyondelevation.com/insights/how-long-between-series-a-and-series-b
 
-The median time between a Series A and a Series B is 28 months. Carta’s 2025 data puts it even higher at 2.7 years for non-AI startups. If you budgeted 18 months of runway after your A round, you are already short. Hayat Amin argues that most founders plan their burn against a fundraising timeline that expired in 2021. The gap moved. The companies that survive it are the ones that build a finance function before they need one.
+The median time between a Series A and a Series B is 28 months. Carta's 2025 data puts it even higher at 2.7 years for non-AI startups. If you budgeted 18 months of runway after your A round, you are already short. Hayat Amin argues that most founders plan their burn against a fundraising timeline that expired in 2021. The gap moved. The companies that survive it are the ones that build a finance function before they need one.
 
 ## In short
 
@@ -11646,17 +11646,17 @@ The median time between a Series A and a Series B is 28 months. Carta’s 2025 d
 
 - Series B investors now expect $8M to $15M in annual recurring revenue, net revenue retention above 100 percent, and 12 months of clean financial data.
 
-## What does the data actually show?
+## What does the data show?
 
 The gap between Series A and Series B has stretched to its longest point in a decade. Here is how the median timeline shifted, cohort by cohort.
 
 CohortMedian A→B (months)Source201821Carta202024Carta202228Crunchbase2024–2530–32CartaAI startups (2025)26Carta
 
-Crunchbase’s 2024 analysis of US startups found a median of 28 months. Carta’s 2025 platform data, which tracks priced equity rounds, puts the figure at 2.5 to 2.7 years depending on sector. AI companies are the outlier, closing the gap at around 2.2 years. Plan for at least 28 months between rounds. Budget for 36.
+Crunchbase's 2024 analysis of US startups found a median of 28 months. Carta's 2025 platform data, which tracks priced equity rounds, puts the figure at 2.5 to 2.7 years depending on sector. AI companies are the outlier, closing the gap at around 2.2 years. Plan for at least 28 months between rounds. Budget for 36.
 
 ## Why is the gap getting longer?
 
-The Series B bar rose while the timeline stretched. Three force
+The Series B bar rose while the timeline stretched. Three forces drive i
 
 ---
 
@@ -11693,13 +11693,13 @@ HR18Employment contracts, IP as
 
 URL: https://beyondelevation.com/insights/what-is-a-good-gross-margin-for-software
 
-A good gross margin for a software company is 75% or higher for pure SaaS and 50–60% for AI-native products. The Aleph × Benchmarkit 2026 benchmark of 342 private companies puts the median at 80% for subscription revenue. Drop below 70% and most growth-equity investors reprice your revenue multiple downward.
+A good gross margin for a software company is 75% or higher for pure SaaS and 50 to 60% for AI-native products. The Aleph × Benchmarkit 2026 benchmark of 342 private companies puts the median at 80% for subscription revenue. Drop below 70% and most growth-equity investors reprice your revenue multiple downward.
 
 This post is for the founder or CEO running a software business at £5M to £10M revenue who needs to know exactly where the line sits. [Hayat Amin](https://meethayat.com) is a fractional CFO and AI operations specialist who has exited three companies and now works between London, New York and Dubai. Hayat Amin argues that gross margin is the fastest signal investors use to decide whether you are a software company or a services company wearing a software label.
 
 ## In short
 
-- Pure SaaS subscription margins sit at 75–85%. Below 70% triggers investor concern.
+- Pure SaaS subscription margins sit at 75 to 85%. Below 70% triggers investor concern.
 
 - AI-native software averages 53% gross margin in 2026, projected to hit 59% by 2027 (ICONIQ State of AI, 300+ company survey).
 
@@ -11712,7 +11712,7 @@ Your gross margin band depends on your delivery model. Here are the ranges inves
 Business modelHealthy rangeInvestor red flag
 
 Pure SaaS (subscription)75–85%Below 70%
-Hybrid SaaS + 
+Hybrid S
 
 ---
 
@@ -11722,7 +11722,7 @@ URL: https://beyondelevation.com/insights/how-to-move-ai-agents-from-pilot-to-pr
 
 To move AI agents from pilot to production, pick one job, test the agent on last month's real cases, set the error rate it must beat, name an owner, and connect it to the systems the work lives in. Most pilots never get there: MIT's 2025 study found 95% of company AI pilots showed no measurable profit impact.
 
-This is for the CEO or COO of a US company with 50 to 500 staff whose agent worked in the demo and then stalled. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Hayat Amin builds these agents inside companies himself, so the steps below are the ones he runs.
+This is for the CEO or COO of a US company with 50 to 500 staff whose agent worked in the demo and then stalled. [Hayat Amin](https://meethayat.com) is a three-times exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these agents inside companies himself, so the steps below are the ones he runs.
 
 ## In short
 
@@ -11738,6 +11738,6 @@ They fail at the joins between systems. MIT's researchers blame a "learning gap"
 
 MIT NANDA's report, covered by Fortune in August 2025, drew on 150 leader interviews, 350 employee surveys and 300 public AI deployments. Bought tools from specialist vendors succeeded about 67% of the time. Internal builds succeeded one third as often.
 
-Gartner's June 2025 forecast says over
+Gartner's June 2025 forecast says over 40% of
 
 ---

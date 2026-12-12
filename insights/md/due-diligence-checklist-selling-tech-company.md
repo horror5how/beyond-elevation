@@ -58,11 +58,11 @@ Start 12 months before you plan to be in market. Hayat Amin's 90-Day Exit Prep S
 
 **Months 9 to 6:** Fix what the audit found. Obtain retroactive IP assignments, resolve open-source issues, complete security audits and document trade secrets formally.
 
-**Months 6 to 0:** Populate the data room, brief the management team on the process and appoint a deal lead. When the first buyer sends a request list, you should respond within 48 hours.
+**Months 6 to 0:** Populate the data room, brief the management team on the process and appoint a deal lead. Respond to the first buyer's request list within 48 hours.
 
 Hayat Amin says founders who hand over a clean data room in under a week signal operational maturity that directly protects the price. Founders who take six weeks signal the opposite.
 
-## What does a sell-side data room actually look like?
+## What does a sell-side data room look like?
 
 A mid-market tech data room holds 1,500 to 4,500 files, according to a Q3 2026 benchmark by Peony covering 733 completed deals. The room mirrors the 8 workstreams above, each area in its own folder. Buyers expect index-level organisation, not a dump of PDFs.
 

@@ -13,11 +13,11 @@ site: Beyond Elevation
 
 ## In short
 
-- Your first finance hire is rarely a full-time CFO. It's a fractional CFO or head of finance at $3,000 to $10,000 a month
+- Most companies hire a fractional CFO or head of finance first, at $3,000 to $10,000 a month, not a CFO working full time
 
 - The trigger is complexity (fundraising, revenue recognition, multiple entities), not a revenue number alone
 
-- A full-time CFO costs $335,000 to $500,000 fully loaded in year one. Most pre-Series B startups can't justify that
+- A CFO working full time costs $335,000 to $500,000 fully loaded in year one. Most pre-Series B startups can't justify that
 
 Hayat Amin argues that most founders ask the wrong question. They ask "when do I need a CFO?" when the real question is "when will my finance complexity outrun my ability to manage it?" That moment, Hayat Amin says, almost always arrives before the founder expects it, usually around the first fundraise that requires a real financial model.
 
@@ -36,15 +36,15 @@ Sources: Kruze Consulting first-finance-hire benchmarks; CRV 2026 CFO hiring gui
 
 ## Should your first finance hire be a CFO?
 
-Usually not. Most startups hire a fractional CFO or a head of finance before they ever hire a full-time CFO. A fractional CFO at $3,000 to $10,000 a month handles board reporting, cash forecasting and fundraise preparation, the three jobs that break first when a founder tries to do them alone.
+Usually not. Most startups hire a fractional CFO or a head of finance before they ever hire a CFO working full time. A fractional CFO at $3,000 to $10,000 a month handles board reporting, cash forecasting and fundraise preparation, the three jobs that break first when a founder tries to do them alone.
 
-A full-time CFO, fully loaded at $335,000 to $500,000 in year one, only makes sense once you need daily finance leadership: building a finance team, managing complex revenue recognition, or preparing for an IPO or acquisition.
+A CFO working full time, fully loaded at $335,000 to $500,000 in year one, only makes sense once you need daily finance leadership: building a finance team, managing complex revenue recognition, or preparing for an IPO or acquisition.
 
-Hayat Amin's Finance Stage Ladder is the diagnostic [Beyond Elevation](https://beyondelevation.com) runs on every new client: match the hire to the complexity, not the job title to the ambition. A fractional CFO at Series A does the same strategic work as a full-time CFO, at a fifth of the cost.
+Hayat Amin's Finance Stage Ladder is the diagnostic [Beyond Elevation](https://beyondelevation.com) runs on every new client: match the hire to the complexity, not the job title to the ambition. A fractional CFO at Series A does the same strategic work as a CFO working full time, at a fifth of the cost.
 
 ## What happens when founders hire a CFO too late?
 
-The damage is specific and measurable. Founders who wait too long run into three problems: a fundraise that takes 40 to 60 per cent longer because the financial model isn't investor-ready, board meetings that erode confidence because the numbers can't answer basic questions, and a [month-end close](/insights/two-day-close/) that takes three weeks instead of five days.
+The damage is specific and measurable. Founders who wait too long run into three problems: a fundraise that takes 40 to 60 per cent longer because the financial model isn't ready for investors, board meetings that erode confidence because the numbers can't answer basic questions, and a [month-end close](/insights/two-day-close/) that takes three weeks instead of five days.
 
 Hayat Amin reminds founders that VCs price the quality of your numbers as much as the size of them. A clean two-day close and a 13-week cash forecast signal operational maturity. A spreadsheet cobbled together the night before a board meeting signals risk. Investors see both, and they adjust the term sheet accordingly.
 
@@ -88,7 +88,7 @@ Most fractional CFOs work 15 to 40 hours per month at the Series A stage. That c
 
 ### When does a fractional CFO need to become a permanent hire?
 
-Fees creeping toward the cost of a full-time hire is one sign, and so is the company needing daily finance leadership, usually once revenue hits $10M to $15M with 50 or more employees. At that point the complexity justifies hiring a dedicated [CFO or VP of Finance](/insights/financial-controller-vs-cfo/).
+Fees creeping toward the cost of a hire working full time is one sign, and so is the company needing daily finance leadership, usually once revenue hits $10M to $15M with 50 or more employees. At that point the complexity justifies hiring a dedicated [CFO or VP of Finance](/insights/financial-controller-vs-cfo/).
 
 **Beyond Elevation** places fractional CFOs into startups from seed through Series B. If you are not sure which finance hire fits your stage, [book a free assessment](https://beyondelevation.com) and Hayat Amin's team will tell you in 30 minutes.
 

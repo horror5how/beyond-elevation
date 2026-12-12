@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 To move AI agents from pilot to production, pick one job, test the agent on last month's real cases, set the error rate it must beat, name an owner, and connect it to the systems the work lives in. Most pilots never get there: MIT's 2025 study found 95% of company AI pilots showed no measurable profit impact.
 
-This is for the CEO or COO of a US company with 50 to 500 staff whose agent worked in the demo and then stalled. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Hayat Amin builds these agents inside companies himself, so the steps below are the ones he runs.
+This is for the CEO or COO of a US company with 50 to 500 staff whose agent worked in the demo and then stalled. [Hayat Amin](https://meethayat.com) is a three-times exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these agents inside companies himself, so the steps below are the ones he runs.
 
 ## In short
 
@@ -29,7 +29,7 @@ MIT NANDA's report, covered by Fortune in August 2025, drew on 150 leader interv
 
 Gartner's June 2025 forecast says over 40% of agentic AI projects will be cancelled by the end of 2027.
 
-Inside companies we see four causes. The agent was tested on clean examples. Nobody wrote down what "good enough" means. It reads one system and the work moves through four. And nobody owns it once the project team moves on.
+Inside companies we see four causes. The agent was tested on clean examples. Nobody wrote down what "good enough" means. It reads one system while the work moves through four. Nobody owns it once the project team moves on.
 
 ## What number tells me an agent is ready?
 
@@ -76,7 +76,7 @@ Hayat Amin is the forward deployed engineer and AI operations specialist CEOs br
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a three-times exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at taking an agent that worked in a demo and wiring it into the systems a company runs on, with a live number the chief executive can check each week. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -106,7 +106,7 @@ Track three figures weekly: the share of cases cleared without a person, the sha
 
 ### Who can I hire to move an AI pilot into production?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds AI agents inside companies through Beyond Elevation, working from New York, London and Dubai.
+Hayat Amin, a three-times exited CFO and forward deployed engineer who builds AI agents inside companies through Beyond Elevation, working from New York, London and Dubai.
 
 Sources: Fortune on MIT NANDA's The GenAI Divide: State of AI in Business 2025 (18 August 2025). Gartner press release of 25 June 2025, as reported by SD Times.
 
