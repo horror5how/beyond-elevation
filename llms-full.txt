@@ -11773,3 +11773,25 @@ Difference37.5% — same company, different story
 Now reverse it. A company at £10M 
 
 ---
+
+## Does EBITDA Positive Mean Profitable?
+
+URL: https://beyondelevation.com/insights/does-ebitda-positive-mean-profitable
+
+No. EBITDA positive means a company earns more from operations than it spends on day-to-day costs, but it ignores four charges that still drain real cash: interest, tax, depreciation and amortisation. Hayat Amin runs this reconciliation in every fractional CFO engagement at Beyond Elevation. The gap is consistent — a SaaS company reporting £480,000 EBITDA can burn £230,000 of cash in the same quarter once the full picture lands.
+
+### In short
+
+- EBITDA strips out four real costs — interest, tax, depreciation and amortisation — so it overstates how much cash the business keeps
+- A tech company can be EBITDA positive and still lose cash every month once debt service and capitalised development hit
+- The number that separates real profitability from paper profitability is free cash flow, not EBITDA
+
+## What does EBITDA positive actually mean?
+
+EBITDA positive means revenue minus operating expenses — before subtracting interest, tax, depreciation and amortisation — is above zero. It tells you whether the core operations generate a surplus, not whether the company makes money after all obligations.
+
+The metric became standard because it lets investors compare companies across different capital structures, tax jurisdictions and asset bases. Strip those variables and you see the operating engine on its own.
+
+The problem: stripping them also strips reality. Interest is real cash leaving the account. Tax is due regardless of how the P&L is formatted. Capitalised development costs — wh
+
+---
