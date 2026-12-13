@@ -1,16 +1,13 @@
-Most founders apply for a patent when they should have kept it secret.
+The average Series A startup burns £165k/month.
 
-Patent protection expires in 20 years. A trade secret lasts forever if you lock it down.
+61% have fewer than 9 months of runway at that rate.
 
-A UK patent costs £10,000–£50,000 to file and defend. A trade secret costs nothing to start.
+Investors do not track runway. They track burn multiple.
 
-Once you file a patent, the invention becomes public. You cannot un-disclose it.
+Burn multiple = net burn ÷ net new ARR.
 
-The right answer turns on one question: can a competitor reverse-engineer your product?
+Under 1.5x: healthy. Over 2.5x: fundraise now or start cutting.
 
-If yes: file the patent, block them legally.
-If no: keep it secret, stay ahead indefinitely.
+A fractional CFO costs £4,500/month. The model they build can get you to 1.5x.
 
-Most founders never ask this question before filing.
-
-#IP #IPStrategy #ChiefIPOfficer
+#FractionalCFO #StartupFinance #BurnRate
