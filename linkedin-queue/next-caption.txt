@@ -1,13 +1,17 @@
-The average Series A startup burns £165k/month.
+Your company's data is probably worth £200k–£800k per year as a licensed product.
 
-61% have fewer than 9 months of runway at that rate.
+Most founders give it away as a by-product of operations.
 
-Investors do not track runway. They track burn multiple.
+Three things you need to monetise it:
 
-Burn multiple = net burn ÷ net new ARR.
+A clean dataset someone else has to pay for.
 
-Under 1.5x: healthy. Over 2.5x: fundraise now or start cutting.
+A licensing tier structure — usage, territory, exclusivity.
 
-A fractional CFO costs £4,500/month. The model they build can get you to 1.5x.
+A Chief IP Officer who has done this before.
 
-#FractionalCFO #StartupFinance #BurnRate
+Reddit earns £60M/year licensing data to AI companies.
+
+You do not need their scale. You need their structure.
+
+#IPStrategy #DataMonetisation #FractionalCIPO
