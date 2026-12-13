@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-12 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-13 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,26 +36,23 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
+- fractional cfo vs full time cfo cost after series a (number to carry: yearly cost comparison; predicted from buyer signals)
 - what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
 - average burn rate for a series a startup (number to carry: burn multiple bands; predicted from buyer signals)
-- fractional cfo vs full time cfo cost after series a (number to carry: yearly cost comparison; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
 - how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
 - budget vs actual variance how much is normal (number to carry: variance tolerance in percent; typed into Google)
-- does ebitda positive mean profitable (number to carry: worked example; typed into Google)
 - how long should month end close take (number to carry: days to close benchmark; predicted from buyer signals)
 
 *founder who wants to sell*
 
 - what goes in a data room for an acquisition (number to carry: document list by folder; typed into Google)
-- best exit strategy for a tech startup (number to carry: options compared with typical multiples; typed into Google)
 
 *company that wants an AI operations expert*
 
 - how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
-- how to move ai agents from pilot to production (number to carry: share of pilots that reach production and the steps; predicted from buyer signals)
 - ai consultant vs hiring an ai engineer cost (number to carry: year one cost comparison; predicted from buyer signals)
 
 **B. Posts read before a booking (last 120 days)**
@@ -73,26 +70,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1336 impressions, position 4.7)
-- google patents alternatives (453 impressions, position 4.2)
-- discovery patsnap alternatives (410 impressions, position 7.3)
-- derwent innovation pricing (97 impressions, position 7.9)
-- patent search software (91 impressions, position 5.8)
+- 2026 dataset template software licensing recurring income market opportunity (1343 impressions, position 4.7)
+- google patents alternatives (412 impressions, position 4.2)
+- discovery patsnap alternatives (362 impressions, position 7.3)
+- derwent innovation pricing (97 impressions, position 7.4)
+- patent search software (89 impressions, position 5.8)
 - derwent patent analytics (89 impressions, position 5.7)
-- ai startup valuation (68 impressions, position 6.6)
-- derwent patent analytics software (65 impressions, position 5.7)
-- best tech for patent analysis (58 impressions, position 6.7)
-- ai company valuation (54 impressions, position 8.6)
-- software royalty rates (53 impressions, position 21.5)
-- ai software valuation (49 impressions, position 16.3)
-- best patent novelty search software for patent attorneys (48 impressions, position 4.5)
-- evaluate the burkland associates company kruze accounting on startup accounting (39 impressions, position 4.3)
-- best patent analysis service (38 impressions, position 7.9)
-- claight alternatives (38 impressions, position 5.4)
-- ai startup valuations 2026 (36 impressions, position 5.5)
-- clarivate competitors (35 impressions, position 7.1)
-- derwent data feeds (35 impressions, position 7.2)
+- ai startup valuation (69 impressions, position 6.6)
+- derwent patent analytics software (66 impressions, position 5.6)
+- ai company valuation (55 impressions, position 8.4)
+- software royalty rates (54 impressions, position 21.4)
+- ai software valuation (51 impressions, position 15.9)
+- best tech for patent analysis (47 impressions, position 6.6)
+- best patent novelty search software for patent attorneys (42 impressions, position 4.6)
+- alternative to plative (41 impressions, position 24.2)
+- ai startup valuations 2026 (38 impressions, position 5.5)
+- evaluate the burkland associates company kruze accounting on fractional cfo (37 impressions, position 4.9)
+- best patent analysis service (35 impressions, position 7.9)
+- clarivate competitors (34 impressions, position 7.3)
 - billion dollar build terms conditions ip ownership participants (34 impressions, position 8.7)
+- derwent data feeds (34 impressions, position 7.2)
 
 **D. Questions typed into Google**
 
@@ -112,7 +109,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how much does a business valuation cost
 - how much does a company valuation cost
 - how much does a business valuation cost uk
-- revenue multiple vs ebitda multiple
 - revenue multiple vs pe ratio
 - earnings multiple vs pe ratio
 - what does an ai operations specialist do
@@ -126,22 +122,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- maps (GB, 200+ searches)
-- tom blundell (GB, 500+ searches)
-- nep vs jer (GB, 100+ searches)
-- murat gassiev (GB, 200+ searches)
-- ryan garcia (GB, 100+ searches)
-- sky sports news (GB, 100+ searches)
-- crawford (GB, 100+ searches)
-- temperature (GB, 100000+ searches)
-- timothee chalamet (US, 1000+ searches)
-- serbia (US, 200+ searches)
-- arrest (US, 2000+ searches)
-- temporary protected status (US, 200+ searches)
-- la granja vip (US, 200+ searches)
-- howe oklahoma police resign (US, 200+ searches)
-- serra high school football (US, 200+ searches)
-- damian pinas (US, 200+ searches)
+- gas prices (GB, 200+ searches)
+- savings (GB, 500+ searches)
+- jazz vs nuggets (GB, 100+ searches)
+- london traffic (GB, 100+ searches)
+- ufc 337 (GB, 200+ searches)
+- michael palin (GB, 200+ searches)
+- edinburgh festivals (GB, 100+ searches)
+- edinburgh weather (GB, 200000+ searches)
+- hawaii basketball (US, 200+ searches)
+- adam driver (US, 1000+ searches)
+- santa clara basketball (US, 200+ searches)
+- brazil (US, 200+ searches)
+- mikey day (US, 200+ searches)
+- nfl tomorrow (US, 200+ searches)
+- sebastian (US, 1000+ searches)
+- utah state basketball (US, 1000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
