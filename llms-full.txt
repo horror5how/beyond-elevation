@@ -11886,3 +11886,32 @@ RevenueWithin ±5%±5% to 8%Above ±8%
 Cost of sal
 
 ---
+
+## Software Royalty Rates: What Percentage Should You Charge?
+
+URL: https://beyondelevation.com/insights/software-royalty-rates-2026
+
+Software royalty rates for technology licensing typically fall between 3% and 15% of licensee net revenue. The exact rate depends on exclusivity, how critical the software is to the licensee's product and the size of the addressable market. According to ktMINE's royalty rate database, the median across all software licence categories sits at 6.5% of net revenue.
+
+Written by [Hayat Amin](https://meethayat.com), a 3x exited operator who has priced and structured IP licence deals across a 66-patent portfolio at Position Imaging. This post is for the founder or CTO who has built licensable software and wants to know what rate the market will bear.
+
+## In short
+
+- SaaS sublicensing royalties typically run 10% to 15% of the licensee's end-user revenue.
+
+- Embedded software royalties range from 2% to 6% of the product's wholesale price.
+
+- Most founders underprice their first licence by 30% to 50% because they anchor to patent rates instead of software value.
+
+## What are typical software royalty rates by licence type?
+
+The rate depends on the licence model. SaaS sublicensing commands higher royalties than embedded software because the licensee is reselling recurring revenue, not shipping a one-off unit.
+
+Licence typeTypical royalty rangeBasisCommon floor
+
+SaaS sublicensing10% to 15%End-user subscription revenue£5,000 per quarter
+Embedded software2% to 6%Wholesale product price£1 to £3 per unit
+SDK or API3% to 8%Per call or per active user£2,000 per month
+White-label15% to 25%Licens
+
+---

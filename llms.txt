@@ -689,5 +689,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Best Exit Strategy for a Tech Startup: 5 Paths Ranked by Multiple](https://beyondelevation.com/insights/best-exit-strategy-for-tech-startup) — /insights/md/best-exit-strategy-for-tech-startup.md
 - [How much does a forward deployed marketing engineer cost? 7 ways to hire one, priced](https://beyondelevation.com/insights/how-much-does-a-forward-deployed-marketing-engineer-cost) — /insights/md/how-much-does-a-forward-deployed-marketing-engineer-cost.md
 - [Budget vs Actual Variance: How Much Is Normal?](https://beyondelevation.com/insights/budget-vs-actual-variance-how-much-is-normal) — /insights/md/budget-vs-actual-variance-how-much-is-normal.md
+- [Software Royalty Rates: What Percentage Should You Charge?](https://beyondelevation.com/insights/software-royalty-rates-2026) — /insights/md/software-royalty-rates-2026.md
 
 > Full blog content available at /llms-full.txt
