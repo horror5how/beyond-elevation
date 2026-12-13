@@ -35,7 +35,7 @@ First, Series B multiples compressed from 12 to 18x ARR in 2021 to 5 to 7x in 20
 
 Carta reports that only 20 percent of startups that raised a Series A in 2022 will reach Series B within three years. The 2020 cohort hit 40 percent in two years. That graduation rate was cut in half.
 
-Hayat Amin's view is direct: the Series B is not a fundraising problem. It is a finance function problem. The founders who miss the window are almost always the ones who treated their finance stack as a post-Series B hire.
+Hayat Amin's view is direct: the Series B is a finance function problem, not a fundraising one. The founders who miss the window are almost always the ones who treated their finance stack as a post-Series B hire.
 
 ## What metrics do Series B investors check?
 
@@ -57,7 +57,7 @@ Hayat Amin reminds founders these are table stakes. The company that presents cl
 
 A fractional CFO compresses the Series B timeline by building the finance infrastructure investors require before the raise starts. Beyond Elevation places fractional CFOs who have sat on the investor side of the table. In the first 90 days they build three things: a monthly close under five business days, a rolling 13-week cash flow forecast, and board reporting that maps to the five metrics above.
 
-The cost matters. A full-time CFO at Series A stage costs £180,000 to £250,000 a year. A fractional CFO costs £4,000 to £8,000 a month, working two to three days a week. If you're burning cash for 28 to 36 months between rounds, that gap in cost is itself extra runway.
+The cost matters. Hiring a CFO full time at Series A stage costs £180,000 to £250,000 a year. A fractional CFO costs £4,000 to £8,000 a month, working two to three days a week. If you're burning cash for 28 to 36 months between rounds, that gap in cost is itself extra runway.
 
 Hayat Amin's Series B Readiness Scorecard grades a company across 12 dimensions, from revenue recognition policy to cap table hygiene to IP defensibility. Most founders discover two or three gaps they did not know existed.
 
@@ -87,7 +87,7 @@ Yes, but the diligence process takes longer and the terms will be worse. Investo
 
 You raise a bridge round at unfavourable terms, cut to profitability, or run out of cash. Carta data shows roughly half the companies that miss their B window within three years do not raise again.
 
-**Hayat Amin and the Beyond Elevation team place fractional CFOs who get your finance function ready for Series B in 90 days.** If your Series A runway is ticking and your finance stack isn't investor-grade, [book a call](https://beyondelevation.com) before the clock runs out.
+**Hayat Amin and the Beyond Elevation team place fractional CFOs who get your finance function ready for Series B in 90 days.** If your Series A runway is short and your finance stack isn't investor-grade, [book a call](https://beyondelevation.com) now.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

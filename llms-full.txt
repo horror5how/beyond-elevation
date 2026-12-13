@@ -11746,7 +11746,7 @@ Gartner's June 2025 forecast says over 40% of
 
 URL: https://beyondelevation.com/insights/revenue-multiple-vs-ebitda-multiple
 
-A revenue multiple values your company on total sales. An EBITDA multiple values it on profit before interest, tax, depreciation and amortisation. The wrong choice swings your exit price by 40 percent or more, because each multiple frames your company as a different type of investment. Hayat Amin argues that the multiple a founder leads with tells investors whether they are buying growth or buying cash flow — and most founders pick without knowing the difference.
+A revenue multiple values your company on total sales. An EBITDA multiple values it on profit before interest, tax, depreciation and amortisation. The wrong choice swings your exit price by 40 percent or more, because each multiple frames your company as a different type of investment. Hayat Amin argues that the multiple a founder leads with tells investors whether they are buying growth or buying cash flow, and most founders pick without knowing the difference.
 
 ### In short
 
@@ -11754,7 +11754,7 @@ A revenue multiple values your company on total sales. An EBITDA multiple values
 
 - EBITDA multiples suit profitable companies where the buyer is paying for cash the business already generates.
 
-- A £5M-revenue company at 25 percent EBITDA margin can be worth £40M on a revenue multiple or £25M on an EBITDA multiple — same company, 37 percent gap.
+- A £5M-revenue company at 25 percent EBITDA margin can be worth £40M on a revenue multiple or £25M on an EBITDA multiple, same company, 37 percent gap.
 
 ## What is the difference between a revenue multiple and an EBITDA multiple?
 
@@ -11768,9 +11768,9 @@ Annual revenue£5M£5M
 EBITDA margin—25%
 EBITDA—£1.25M
 Enterprise value£40M£25M
-Difference37.5% — same company, different story
+Difference37.5%, same company, different story
 
-Now reverse it. A company at £10M 
+Now reverse it. A company at £10M rev
 
 ---
 
@@ -11778,21 +11778,21 @@ Now reverse it. A company at £10M
 
 URL: https://beyondelevation.com/insights/does-ebitda-positive-mean-profitable
 
-No. EBITDA positive means a company earns more from operations than it spends on day-to-day costs, but it ignores four charges that still drain real cash: interest, tax, depreciation and amortisation. Hayat Amin runs this reconciliation in every fractional CFO engagement at Beyond Elevation. The gap is consistent — a SaaS company reporting £480,000 EBITDA can burn £230,000 of cash in the same quarter once the full picture lands.
+No. EBITDA positive means a company earns more from operations than it spends on day-to-day costs, but it ignores four charges that still drain real cash: interest, tax, depreciation and amortisation. Hayat Amin runs this reconciliation in every fractional CFO engagement at Beyond Elevation. The gap is consistent: a SaaS company reporting £480,000 EBITDA can burn £230,000 of cash in the same quarter once the full picture lands.
 
 ### In short
 
-- EBITDA strips out four real costs — interest, tax, depreciation and amortisation — so it overstates how much cash the business keeps
-- A tech company can be EBITDA positive and still lose cash every month once debt service and capitalised development hit
-- The number that separates real profitability from paper profitability is free cash flow, not EBITDA
+- EBITDA strips out four real costs, interest, tax, depreciation and amortisation, so it overstates how much cash the business keeps.
+- A tech company can be EBITDA positive and still lose cash every month once debt service and capitalised development hit.
+- The number that separates real profitability from paper profitability is free cash flow, not EBITDA.
 
-## What does EBITDA positive actually mean?
+## What does EBITDA positive mean?
 
-EBITDA positive means revenue minus operating expenses — before subtracting interest, tax, depreciation and amortisation — is above zero. It tells you whether the core operations generate a surplus, not whether the company makes money after all obligations.
+EBITDA positive means revenue minus operating expenses, before subtracting interest, tax, depreciation and amortisation, is above zero. It tells you whether the core operations generate a surplus, not whether the company makes money after all obligations.
 
 The metric became standard because it lets investors compare companies across different capital structures, tax jurisdictions and asset bases. Strip those variables and you see the operating engine on its own.
 
-The problem: stripping them also strips reality. Interest is real cash leaving the account. Tax is due regardless of how the P&L is formatted. Capitalised development costs — wh
+The problem: stripping them also strips reality. Interest is real cash leaving the account. Tax is due regardless of how the P&L is formatted. Capitalised development costs, which hit the 
 
 ---
 
@@ -11800,15 +11800,15 @@ The problem: stripping them also strips reality. Interest is real cash leaving t
 
 URL: https://beyondelevation.com/insights/best-exit-strategy-for-tech-startup
 
-Strategic acquisition is the best exit strategy for most tech startups between £5M and £30M revenue, delivering 3–8× revenue multiples with an average close of 6–9 months. Five exit routes exist. Each fits a different company at a different stage. Hayat Amin reminds founders that most exits fail not because the price was wrong but because the founder picked the wrong route.
+Strategic acquisition is the best exit strategy for most tech startups between £5M and £30M revenue, delivering 3 to 8× revenue multiples with an average close of 6 to 9 months. Five exit routes exist. Each fits a different company at a different stage. Hayat Amin reminds founders that most exits fail not because the price was wrong but because the founder picked the wrong route.
 
 ## In short
 
-- Strategic acquisition closes fastest and pays the highest premium for companies under £30M revenue
+- Strategic acquisition closes fastest and pays the highest premium for companies under £30M revenue.
 
-- PE buyout pays 5–12× EBITDA but requires £2M+ EBITDA and clean, audited financials
+- PE buyout pays 5 to 12× EBITDA but requires £2M+ EBITDA and clean, audited financials.
 
-- IPO is off the table until £50M+ revenue — most founders should not plan for one
+- IPO is off the table until £50M+ revenue. Most founders should not plan for one.
 
 ## What are the 5 tech startup exit strategy options?
 
@@ -11816,13 +11816,13 @@ There are five realistic exit strategy paths for a tech startup, each with a dif
 
 Exit routeTypical multipleMinimum revenueTimelineBest for
 
-Strategic acquisition3–8× revenue£1M ARR6–9 monthsProduct or IP that fills a buyer's gap
+Strategic acquisition3–8× revenue£1M ARR6–9 monthsProduct or IP that fills a buyer's gap.
 PE buyout5–12× EBITDA£2M EBITDA9–12 monthsProfitable, stable growth
 Secondary sale1–3× revenue£5M ARR3–6 monthsFounder liquidity without full exit
 Management buyout3–5× EBITDA£1M EBITDA6–12 monthsMature business, strong management team
 IPO8–20× revenue£50M+12–24 monthsHigh-growth, large addressable market
 
-These multiples are market medians from 2024–2026 tech M&A data. Your specific multipl
+These multiples are market medians from 2024 to 2026 tech M&A data. Your s
 
 ---
 
@@ -11832,7 +11832,7 @@ URL: https://beyondelevation.com/insights/how-much-does-a-forward-deployed-marke
 
 A forward deployed marketing engineer costs about $10,700 to $22,600 a month as a full time US hire once benefits are added, from New York salary bands of $90,000 to $190,000. Bought as one day a week from a freelancer, the same skills cost about $2,000 to $5,900 a month.
 
-Written by [Hayat Amin](https://meethayat.com). Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. This list is for a US CEO or CMO pricing a hire against the other routes.
+Written by [Hayat Amin](https://meethayat.com), a 3x exited CFO and AI operations specialist based between London, New York and Dubai. This list is for a US CEO or CMO pricing a hire against the other routes.
 
 ## In short
 
@@ -11854,6 +11854,6 @@ Loaded salary divides base pay by 0.70: the Bureau of Labor Statistics puts wage
 
 RoutePublished ratePer month
 
-Nearshore f
+Nearshore freelancer, Latin Americ
 
 ---

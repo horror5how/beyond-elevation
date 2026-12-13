@@ -31,7 +31,7 @@ Ardent Partners' State of ePayables 2025 gives the baseline you are trying to be
 
 ## What could it save my company?
 
-Multiply your monthly invoice count by the gap between what you pay now and what a good team pays. Here's the sum for a company handling 2,000 invoices a month.
+Multiply your monthly invoice count by the gap between what you pay now and what a good team pays. The sum below is for a company handling 2,000 invoices a month.
 
 LineFigureSource
 
@@ -80,9 +80,9 @@ A forward deployed engineer works inside your team and builds the connections in
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at joining payables, purchasing and the bank so that the clean invoices pay themselves and the exceptions reach the right person the same day. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer. He joins payables, purchasing and the bank so that the clean invoices pay themselves and the exceptions reach the right person the same day. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you want to know whether your own payables are ready to automate, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 

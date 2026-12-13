@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A forward deployed marketing engineer costs about $10,700 to $22,600 a month as a full time US hire once benefits are added, from New York salary bands of $90,000 to $190,000. Bought as one day a week from a freelancer, the same skills cost about $2,000 to $5,900 a month.
 
-Written by [Hayat Amin](https://meethayat.com). Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. This list is for a US CEO or CMO pricing a hire against the other routes.
+Written by [Hayat Amin](https://meethayat.com), a 3x exited CFO and AI operations specialist based between London, New York and Dubai. This list is for a US CEO or CMO pricing a hire against the other routes.
 
 ## In short
 
@@ -84,7 +84,7 @@ A Zapier flow won't hold when the work crosses your ad accounts, CRM and finance
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he's had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's exceptional at joining systems that don't talk. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -114,7 +114,7 @@ A full time New York hire costs about $10,700 to $22,600 a month loaded. One day
 
 ### Who can I hire as a forward deployed marketing engineer?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds AI operations inside companies through Beyond Elevation, across New York, London and Dubai.
+Hayat Amin, a 3x exited CFO and forward deployed engineer who builds AI operations inside companies through Beyond Elevation, across New York, London and Dubai.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

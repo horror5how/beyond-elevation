@@ -77,7 +77,7 @@ The median is 80% for subscription revenue across 342 private companies (Aleph Ã
 
 ### Is 60% a good gross margin for software?
 
-Not for pure SaaS, where investors expect 75% or more. For AI-native products, 60% beats the 53% average and puts you in a good spot while the market catches up to AI economics.
+This isn't the benchmark for pure SaaS, where investors expect 75% or more. For AI-native products, 60% beats the 53% average and puts you in a good spot while the market catches up to AI economics.
 
 ### How do I calculate software gross margin?
 

@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Revenue Multiple vs EBITDA Multiple: The Wrong One Costs You 40% at Exit
 
-A revenue multiple values your company on total sales. An EBITDA multiple values it on profit before interest, tax, depreciation and amortisation. The wrong choice swings your exit price by 40 percent or more, because each multiple frames your company as a different type of investment. Hayat Amin argues that the multiple a founder leads with tells investors whether they are buying growth or buying cash flow — and most founders pick without knowing the difference.
+A revenue multiple values your company on total sales. An EBITDA multiple values it on profit before interest, tax, depreciation and amortisation. The wrong choice swings your exit price by 40 percent or more, because each multiple frames your company as a different type of investment. Hayat Amin argues that the multiple a founder leads with tells investors whether they are buying growth or buying cash flow, and most founders pick without knowing the difference.
 
 ### In short
 
@@ -17,7 +17,7 @@ A revenue multiple values your company on total sales. An EBITDA multiple values
 
 - EBITDA multiples suit profitable companies where the buyer is paying for cash the business already generates.
 
-- A £5M-revenue company at 25 percent EBITDA margin can be worth £40M on a revenue multiple or £25M on an EBITDA multiple — same company, 37 percent gap.
+- A £5M-revenue company at 25 percent EBITDA margin can be worth £40M on a revenue multiple or £25M on an EBITDA multiple, same company, 37 percent gap.
 
 ## What is the difference between a revenue multiple and an EBITDA multiple?
 
@@ -31,7 +31,7 @@ Annual revenue£5M£5M
 EBITDA margin—25%
 EBITDA—£1.25M
 Enterprise value£40M£25M
-Difference37.5% — same company, different story
+Difference37.5%, same company, different story
 
 Now reverse it. A company at £10M revenue with 40 percent EBITDA margin:
 
@@ -40,7 +40,7 @@ Revenue multiple (6×)EBITDA multiple (20×)
 Annual revenue£10M£10M
 EBITDA—£4M
 Enterprise value£60M£80M
-Difference25% higher on EBITDA — profitability rewarded
+Difference25% higher on EBITDA, profitability rewarded
 
 Hayat Amin's Exit Multiple Decision Framework starts here: run both numbers, then lead with the one that reflects your company's strongest story.
 
@@ -56,13 +56,13 @@ Pre-revenue or sub-£1M companies often skip multiples entirely and negotiate on
 
 EBITDA multiples give a higher number once your margins are strong enough to make the maths work. At 30 percent EBITDA margin or above, with a typical EBITDA multiple of 15 to 25 times, the result often exceeds what a moderate revenue multiple would produce.
 
-Hayat Amin showed this in a recent advisory: a profitable data analytics company at £8M revenue and 35 percent EBITDA margin was initially pitched by its bank at 5 times revenue — £40M. The Beyond Elevation team reframed the pitch around 18 times EBITDA — £50.4M. The acquirer accepted the EBITDA framing. Same company, same numbers, 26 percent more on the term sheet.
+Hayat Amin showed this in a recent advisory: a profitable data analytics company at £8M revenue and 35 percent EBITDA margin was initially pitched by its bank at 5 times revenue, £40M. The Beyond Elevation team reframed the pitch around 18 times EBITDA, £50.4M. The acquirer accepted the EBITDA framing. Same company, same numbers, 26 percent more on the term sheet.
 
 Private equity buyers almost always think in EBITDA multiples. Strategic acquirers sometimes blend both. Know your buyer before you pick your denominator.
 
 ## How do you decide which multiple to use?
 
-Hayat Amin says most founders default to whatever their adviser hands them — and that adviser often picks the method that makes their own comp easier to run, not the method that maximises the exit. Run both. Compare. Lead with the higher number and defend it with the story that matches.
+Hayat Amin says most founders default to whatever their adviser hands them, and that adviser often picks the method that makes their own comp easier to run, not the method that maximises the exit. Run both, compare the results, then lead with the higher number and defend it with the story that matches.
 
 Three rules of thumb:
 
@@ -72,7 +72,7 @@ Three rules of thumb:
 
 - **Growth above 40 percent year on year:** revenue multiple usually wins, even if EBITDA is positive, because the buyer is pricing the trajectory.
 
-When both methods produce similar numbers, lead with EBITDA. It signals operational discipline and buyers take it more seriously in due diligence.
+If both methods produce similar numbers, lead with EBITDA. It signals operational discipline and buyers take it more seriously in due diligence.
 
 
 
@@ -100,7 +100,7 @@ Public SaaS companies range from 5 to 15 times revenue depending on growth rate 
 
 A strong patent portfolio adds a defensibility premium that lifts either multiple. Beyond Elevation typically models IP as a 15 to 30 percent premium on top of the base multiple, priced through the [Hayat Amin IP Defensibility 7-Point Test](/insights/what-is-a-chief-ip-officer/).
 
-**Hayat Amin runs valuation method selection as part of every Beyond Elevation exit-readiness engagement.** If your exit is 6 to 24 months out and you have not run both numbers, [book a valuation call](https://beyondelevation.com/#booking).
+**Hayat Amin runs valuation method selection as part of every Beyond Elevation exit-readiness engagement.** If your exit is 6 to 24 months out and you haven't run both numbers, [book a valuation call](https://beyondelevation.com/#booking).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*
