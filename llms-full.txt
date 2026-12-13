@@ -11857,3 +11857,32 @@ RoutePublished ratePer month
 Nearshore freelancer, Latin Americ
 
 ---
+
+## Budget vs Actual Variance: How Much Is Normal?
+
+URL: https://beyondelevation.com/insights/budget-vs-actual-variance-how-much-is-normal
+
+For a tech company at £5m to £10m revenue, budget vs actual variance within 5% on revenue lines and within 10% on operating expenses is normal. According to Ramp's finance operations team (2024), well-run companies target total budget-to-actual variance within 5%. Above 15% on any recurring line means the forecast is broken, not the spending.
+
+Written by [Hayat Amin](https://meethayat.com), a 3x exited fractional CFO who builds finance functions for tech companies between London, New York and Dubai. This post is for the CEO or finance lead at a company turning over £5m to £10m who gets a budget vs actual report each month and does not know what good looks like.
+
+## In short
+
+- Revenue variance within ±5% signals a working forecast.
+
+- Operating expense variance within ±10% is standard at the growth stage.
+
+- Anything above ±15% on a recurring line needs immediate investigation.
+
+## What percentage budget variance is acceptable?
+
+It depends on the line. Hayat Amin uses a three-band system at Beyond Elevation: within 5% is on track, 5% to 10% needs a one-line explanation, and above 10% needs a root-cause fix before the next board meeting.
+
+This aligns with guidance from the Pedowitz Group: 0% to 5% variance is acceptable, 5% to 10% requires review, and 10% to 15% requires reallocation or correction. For a company at £5m to £10m revenue, here are reasonable bands by line item.
+
+Line itemOn trackNeeds explanationNeeds investigation
+
+RevenueWithin ±5%±5% to 8%Above ±8%
+Cost of sal
+
+---
