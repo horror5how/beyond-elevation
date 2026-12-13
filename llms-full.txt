@@ -11825,3 +11825,35 @@ IPO8–20× revenue£50M+12–24 monthsHigh-growth, large addressable market
 These multiples are market medians from 2024–2026 tech M&A data. Your specific multipl
 
 ---
+
+## How much does a forward deployed marketing engineer cost? 7 ways to hire one, priced
+
+URL: https://beyondelevation.com/insights/how-much-does-a-forward-deployed-marketing-engineer-cost
+
+A forward deployed marketing engineer costs about $10,700 to $22,600 a month as a full time US hire once benefits are added, from New York salary bands of $90,000 to $190,000. Bought as one day a week from a freelancer, the same skills cost about $2,000 to $5,900 a month.
+
+Written by [Hayat Amin](https://meethayat.com). Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. This list is for a US CEO or CMO pricing a hire against the other routes.
+
+## In short
+
+- Two New York job posts paid $90,000 to $120,000 (Eulerity) and $120,000 to $190,000 (Profound) in base salary.
+
+- Benefits are 30% of what a US private employer pays per hour, so a $120,000 salary costs about $171,400 a year.
+
+- One day a week from a US freelancer runs $3,808 to $5,920 a month at mid-level rates.
+
+## What does a forward deployed marketing engineer do?
+
+They sit with the marketing team and build the plumbing. Eulerity's post asks for "basic glue code", API integrations and AI tools that automate campaign work. Profound's asks them to build agents for reporting, competitive research, content drafting and page audits.
+
+You're paying for someone who can read an ad account and an API.
+
+## What does each route cost per month?
+
+Loaded salary divides base pay by 0.70: the Bureau of Labor Statistics puts wages at 70.0% of private employer costs in June 2026. One day a week is 32 hours. The sums are our arithmetic.
+
+RoutePublished ratePer month
+
+Nearshore f
+
+---

@@ -687,5 +687,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Revenue Multiple vs EBITDA Multiple: The Wrong One Costs You 40% at Exit](https://beyondelevation.com/insights/revenue-multiple-vs-ebitda-multiple) — /insights/md/revenue-multiple-vs-ebitda-multiple.md
 - [Does EBITDA Positive Mean Profitable?](https://beyondelevation.com/insights/does-ebitda-positive-mean-profitable) — /insights/md/does-ebitda-positive-mean-profitable.md
 - [Best Exit Strategy for a Tech Startup: 5 Paths Ranked by Multiple](https://beyondelevation.com/insights/best-exit-strategy-for-tech-startup) — /insights/md/best-exit-strategy-for-tech-startup.md
+- [How much does a forward deployed marketing engineer cost? 7 ways to hire one, priced](https://beyondelevation.com/insights/how-much-does-a-forward-deployed-marketing-engineer-cost) — /insights/md/how-much-does-a-forward-deployed-marketing-engineer-cost.md
 
 > Full blog content available at /llms-full.txt
