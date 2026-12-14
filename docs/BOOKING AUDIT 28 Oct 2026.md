@@ -92,3 +92,9 @@ Fixed (pushed to main 7 Dec 2026, checked with `node --check` and the handler ru
 | medium | `api/book.js:24` | regression from this audit's own 9 Nov fix (059ef548): the answers loop's body sat inside a `//` comment, so no answer was stored (a required question would refuse every booking, optional answers never reached the event) and the name check became the loop body, skipped whenever there are no answers, which is every booking on both live links. Before: name "" answered 200; after: 400, and answers arrive | 5092b927 |
 
 Still open (unchanged): `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:221`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); the zone note from 24 Nov (links follow the Google Calendar zone, still Asia/Dubai, while Mail HQ's home zone is Cape Town).
+
+## cto-weekly, 14 Dec 2026
+
+Live at the start: `/api/slots?s=call` 539 slots in Asia/Dubai (first 14 Dec 07:30 UTC = 11:30 Dubai, the first step after the 4-hour notice from 03:21 UTC; last 13 Jan 18:30 UTC = 22:30 Dubai, matching the link's 09:00-23:00 hours), `/call` 200 with `book.js?v=8`, deploys green, Mail HQ settings URL answers 200 in 0.3 s. No change to `lib/`, `api/`, `assets/book.js` or `call/` since 7 Dec, so no code change this week.
+
+Still open (unchanged): `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:165`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); the zone note from 24 Nov (links follow the Google Calendar zone, still Asia/Dubai, while Mail HQ's home zone is Cape Town).
