@@ -11998,3 +11998,30 @@ This number has been falling. In 2022 the median was 24%. By 2024 it dropped to 
 What m
 
 ---
+
+## How Much Does an Outsourced Accountant Cost vs a Fractional CFO?
+
+URL: https://beyondelevation.com/insights/outsourced-accountant-cost-vs-fractional-cfo
+
+An outsourced accountant costs £500 to £2,000 a month for a tech company turning over £5m to £10m. A fractional CFO costs £3,000 to £6,000 a month for the same company. According to the 2026 Accountancy Age Benchmarking Report, UK outsourced bookkeeping fees rose 14% year on year, while fractional CFO retainers held flat. This post is for the founder running a £5m to £10m company who is deciding whether the step up is worth the money. Hayat Amin argues it is not a step up at all — it is two different jobs, and confusing them is the most expensive finance mistake a scaling company makes.
+
+## In short
+
+- Outsourced accountants handle compliance and record-keeping for £6,000 to £24,000 a year. Fractional CFOs handle decisions and forecasting for £36,000 to £72,000 a year.
+
+- The gap closes fast: one missed tax relief, one badly priced round, or one late cash warning can cost more than a full year of CFO fees.
+
+- Most companies at £5m revenue need both — the accountant for the books, the CFO for the decisions the books inform.
+
+## What does an outsourced accountant actually cost?
+
+An outsourced accountant for a UK tech company at £5m to £10m revenue costs between £500 and £2,000 a month, depending on transaction volume, payroll headcount and VAT complexity. Here is what that fee buys and what it does not.
+
+### Typical annual cost breakdown
+
+ServiceMonthly costAnnual cost
+
+Bookkeeping only (Xero or QBO managed)£500 – £800£6,000 – £9,600
+Bookkeeping + VAT + payroll£1,000 – £1,500£1
+
+---
