@@ -1,19 +1,19 @@
-73% of AI pilots never reach production.
+An acquirer just made an offer on your company.
 
-The gap is not technical.
+Their first question is not about your revenue.
 
-No ROI owner → sponsor pulls funding at month 6.
+It is about your team's IP agreements.
 
-No change management → staff route around it.
+71% of tech acquisitions uncover missing IP assignments during due diligence.
 
-No handoff plan → it lives in a Slack channel forever.
+8 documents every acquirer checks: employment contracts, IP assignments, contractor agreements, NDAs, non-competes, patent ownership records, copyright registrations, and prior employer IP releases.
 
-Pilots that ship have three things in common:
+One gap pauses the deal.
 
-A named AI Operations lead.
-A 12-week handoff plan written on day one.
-An ROI number agreed before the first prompt runs.
+Three gaps kill the price.
 
-Most companies skip all three and blame the technology.
+A Chief IP Officer runs this audit before you go to market.
 
-#AIOperations #AIStrategy #FractionalCFO
+Not after the offer.
+
+#IPStrategy #ChiefIPOfficer #Acquisition
