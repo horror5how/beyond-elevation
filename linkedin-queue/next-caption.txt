@@ -1,21 +1,19 @@
-Most founders pay £18k/year for an accountant who cannot raise their Series A.
+73% of AI pilots never reach production.
 
-An outsourced accountant files your numbers.
+The gap is not technical.
 
-A fractional CFO builds the story that makes investors move.
+No ROI owner → sponsor pulls funding at month 6.
 
-At £5–10M revenue, three things your accountant will not give you:
+No change management → staff route around it.
 
-A fundraise-ready financial model
+No handoff plan → it lives in a Slack channel forever.
 
-Board-level covenant monitoring
+Pilots that ship have three things in common:
 
-A CFO narrative investors can stress-test
+A named AI Operations lead.
+A 12-week handoff plan written on day one.
+An ROI number agreed before the first prompt runs.
 
-Fractional CFO: £4k–£8k/month
+Most companies skip all three and blame the technology.
 
-Full-time CFO: £120k+ per year
-
-That gap is not a cost. It is a revenue event.
-
-#FractionalCFO #StartupFinance #SeriesA
+#AIOperations #AIStrategy #FractionalCFO
