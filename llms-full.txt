@@ -11972,3 +11972,29 @@ Hours a month642 x 4 x 8
 Share spent gathering and checking data47%, so 30 hoursOneStream 2026 surv
 
 ---
+
+## How much dilution at Series A and Series B?
+
+URL: https://beyondelevation.com/insights/how-much-dilution-at-series-a-and-series-b
+
+The median founder sells 20% of the company at Series A and 15% at Series B, according to Carta data from over 10,000 primary rounds. After both rounds plus option pool refreshes, the typical founding team owns 23%. This post is for the CEO who just raised or is about to raise, and needs the numbers before the next term sheet arrives.
+
+[Hayat Amin](https://meethayat.com), a three-time exited CFO who has sat on both sides of a fundraise, argues that most founders negotiate the headline valuation and never compound the dilution. Beyond Elevation runs this sum with every client before a round opens.
+
+## In short
+
+- Median Series A dilution is 20% and median Series B dilution is 15%, based on Carta data from over 10,000 US primary rounds (2024).
+
+- The median founding team owns 36% after Series A and 23% after Series B (Carta Founder Ownership Report, 2026).
+
+- Only 1 in 5 founding teams still hold a majority after Series A (Carta, 2025).
+
+## What is typical Series A dilution?
+
+The median Series A dilution is 20%, based on Carta data from over 10,000 primary rounds. The 25th percentile is 15% and the 75th percentile is 25%, so most Series A rounds fall in that band.
+
+This number has been falling. In 2022 the median was 24%. By 2024 it dropped to 20%. Larger rounds at higher valuations mean founders give up less equity for the same capital. AI companies are driving the trend, commanding valuations two to three times higher than same-stage software companies five years ago.
+
+What m
+
+---

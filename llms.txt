@@ -692,5 +692,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Software Royalty Rates: What Percentage Should You Charge?](https://beyondelevation.com/insights/software-royalty-rates-2026) — /insights/md/software-royalty-rates-2026.md
 - [How Much Does a Business Valuation Cost in 2026?](https://beyondelevation.com/insights/how-much-does-a-business-valuation-cost) — /insights/md/how-much-does-a-business-valuation-cost.md
 - [How to automate financial reporting with AI agents: 5 steps and the hours it saves](https://beyondelevation.com/insights/how-to-automate-financial-reporting-with-ai-agents) — /insights/md/how-to-automate-financial-reporting-with-ai-agents.md
+- [How much dilution at Series A and Series B?](https://beyondelevation.com/insights/how-much-dilution-at-series-a-and-series-b) — /insights/md/how-much-dilution-at-series-a-and-series-b.md
 
 > Full blog content available at /llms-full.txt
