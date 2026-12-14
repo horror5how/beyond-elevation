@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-13 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-14 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,24 +36,28 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- fractional cfo vs full time cfo cost after series a (number to carry: yearly cost comparison; predicted from buyer signals)
+- how much dilution at series a and series b (number to carry: dilution percent worked sum; typed into Google)
+- fractional cfo vs full time cfo cost after series a (number to carry: monthly cost comparison; predicted from buyer signals)
 - what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
-- average burn rate for a series a startup (number to carry: burn multiple bands; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
 - how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
-- budget vs actual variance how much is normal (number to carry: variance tolerance in percent; typed into Google)
-- how long should month end close take (number to carry: days to close benchmark; predicted from buyer signals)
+- how to calculate unit economics for a saas company (number to carry: ltv to cac worked sum; typed into Google)
+- how much does an outsourced accountant cost vs a cfo (number to carry: annual cost comparison; typed into Google)
 
 *founder who wants to sell*
 
 - what goes in a data room for an acquisition (number to carry: document list by folder; typed into Google)
+- what does a quality of earnings report cost (number to carry: fee range by deal size; typed into Google)
+- how to calculate ebitda multiple for private company (number to carry: worked sum; typed into Google)
+- what happens to staff when a company is acquired (number to carry: ip checklist; typed into Google)
 
 *company that wants an AI operations expert*
 
 - how to measure roi of ai agents (number to carry: worked payback sum; typed into Google)
-- ai consultant vs hiring an ai engineer cost (number to carry: year one cost comparison; predicted from buyer signals)
+- how to automate financial reporting with ai agents (number to carry: hours saved worked sum; typed into Google)
+- why do ai pilots fail to reach production (number to carry: failure rate and causes; typed into Google)
 
 **B. Posts read before a booking (last 120 days)**
 
@@ -70,26 +74,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1343 impressions, position 4.7)
-- google patents alternatives (412 impressions, position 4.2)
-- discovery patsnap alternatives (362 impressions, position 7.3)
-- derwent innovation pricing (97 impressions, position 7.4)
-- patent search software (89 impressions, position 5.8)
-- derwent patent analytics (89 impressions, position 5.7)
-- ai startup valuation (69 impressions, position 6.6)
+- 2026 dataset template software licensing recurring income market opportunity (1348 impressions, position 4.7)
+- google patents alternatives (333 impressions, position 4.2)
+- discovery patsnap alternatives (286 impressions, position 7.3)
+- derwent innovation pricing (98 impressions, position 7.5)
+- patent search software (91 impressions, position 5.9)
+- derwent patent analytics (88 impressions, position 5.6)
+- ai startup valuation (69 impressions, position 6.4)
+- alternative to plative (67 impressions, position 24.1)
 - derwent patent analytics software (66 impressions, position 5.6)
 - ai company valuation (55 impressions, position 8.4)
-- software royalty rates (54 impressions, position 21.4)
-- ai software valuation (51 impressions, position 15.9)
-- best tech for patent analysis (47 impressions, position 6.6)
-- best patent novelty search software for patent attorneys (42 impressions, position 4.6)
-- alternative to plative (41 impressions, position 24.2)
-- ai startup valuations 2026 (38 impressions, position 5.5)
-- evaluate the burkland associates company kruze accounting on fractional cfo (37 impressions, position 4.9)
-- best patent analysis service (35 impressions, position 7.9)
-- clarivate competitors (34 impressions, position 7.3)
+- ai software valuation (54 impressions, position 16.0)
+- ai startup valuations 2026 (37 impressions, position 5.6)
+- best novelty search tools (36 impressions, position 17.3)
+- best tech for patent analysis (35 impressions, position 6.4)
+- best patent novelty search software for patent attorneys (34 impressions, position 4.7)
 - billion dollar build terms conditions ip ownership participants (34 impressions, position 8.7)
-- derwent data feeds (34 impressions, position 7.2)
+- derwent data feeds (33 impressions, position 7.2)
+- ai valuation multiples (28 impressions, position 28.2)
+- best patent analysis service (28 impressions, position 8.3)
+- companies like clarivate (28 impressions, position 5.4)
 
 **D. Questions typed into Google**
 
@@ -106,7 +110,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - what is a fractional unit
 - how much does a fractional coo charge
 - how does a fractional coo work
-- how much does a business valuation cost
 - how much does a company valuation cost
 - how much does a business valuation cost uk
 - revenue multiple vs pe ratio
@@ -122,22 +125,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- gas prices (GB, 200+ searches)
-- savings (GB, 500+ searches)
-- jazz vs nuggets (GB, 100+ searches)
-- london traffic (GB, 100+ searches)
-- ufc 337 (GB, 200+ searches)
-- michael palin (GB, 200+ searches)
-- edinburgh festivals (GB, 100+ searches)
-- edinburgh weather (GB, 200000+ searches)
-- hawaii basketball (US, 200+ searches)
-- adam driver (US, 1000+ searches)
-- santa clara basketball (US, 200+ searches)
-- brazil (US, 200+ searches)
-- mikey day (US, 200+ searches)
-- nfl tomorrow (US, 200+ searches)
-- sebastian (US, 1000+ searches)
-- utah state basketball (US, 1000+ searches)
+- is instagram down (GB, 5000+ searches)
+- kings vs pelicans (GB, 100+ searches)
+- birmingham weather (GB, 100+ searches)
+- manchester traffic (GB, 100+ searches)
+- birmingham news (GB, 200+ searches)
+- london airport (GB, 100+ searches)
+- london news (GB, 100+ searches)
+- edinburgh traffic (GB, 100+ searches)
+- willer ditta (US, 1000+ searches)
+- instagram crash (US, 200+ searches)
+- muse outage (US, 200+ searches)
+- bills nfl standings (US, 200000+ searches)
+- deportes (US, 200+ searches)
+- la granja vip (US, 200+ searches)
+- mvp race nfl (US, 500+ searches)
+- chuvas (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
