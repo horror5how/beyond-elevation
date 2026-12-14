@@ -694,5 +694,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to automate financial reporting with AI agents: 5 steps and the hours it saves](https://beyondelevation.com/insights/how-to-automate-financial-reporting-with-ai-agents) — /insights/md/how-to-automate-financial-reporting-with-ai-agents.md
 - [How much dilution at Series A and Series B?](https://beyondelevation.com/insights/how-much-dilution-at-series-a-and-series-b) — /insights/md/how-much-dilution-at-series-a-and-series-b.md
 - [How Much Does an Outsourced Accountant Cost vs a Fractional CFO?](https://beyondelevation.com/insights/outsourced-accountant-cost-vs-fractional-cfo) — /insights/md/outsourced-accountant-cost-vs-fractional-cfo.md
+- [How to Calculate EBITDA Multiple for a Private Company](https://beyondelevation.com/insights/how-to-calculate-ebitda-multiple-private-company) — /insights/md/how-to-calculate-ebitda-multiple-private-company.md
 
 > Full blog content available at /llms-full.txt

@@ -12025,3 +12025,27 @@ Bookkeeping only (Xero or QBO managed)£500 – £800£6,000 – £9,600
 Bookkeeping + VAT + payroll£1,000 – £1,500£1
 
 ---
+
+## How to Calculate EBITDA Multiple for a Private Company
+
+URL: https://beyondelevation.com/insights/how-to-calculate-ebitda-multiple-private-company
+
+A private company's EBITDA multiple equals enterprise value divided by trailing twelve-month EBITDA. A software company doing £2 million adjusted EBITDA at a 7× multiple is priced at £14 million. Hayat Amin argues that most founders never run this sum before the first buyer conversation — and the buyer always has.
+
+## In short
+
+- EBITDA multiple = enterprise value ÷ EBITDA. The figure tells a buyer how many years of earnings they are paying for.
+
+- Private companies trade at 4× to 12× depending on sector, growth rate and margin quality.
+
+- Adjusted EBITDA adds back one-off costs, owner excess salary and non-cash charges. Skipping adjustments undersells the business by 20 to 40 percent.
+
+## What is an EBITDA multiple and why does it matter?
+
+An EBITDA multiple is the ratio of a company's enterprise value to its earnings before interest, taxes, depreciation and amortisation. It is the single number acquirers use to compare companies of different sizes, capital structures and tax positions on the same scale. For private companies with no public share price, the EBITDA multiple is how the market sets a starting valuation.
+
+Unlike revenue multiples, EBITDA multiples reward profitability. A company burning cash at 40 percent growth gets a revenue multiple. A company generating real earnings gets an EBITDA multiple, and buyers pay more per pound of EBITDA than per pound of revenue. The distinction matters when the buyer is writing a cheque, not modelling a future.
+
+## How do you cal
+
+---
