@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The median founder sells 20% of the company at Series A and 15% at Series B, according to Carta data from over 10,000 primary rounds. After both rounds plus option pool refreshes, the typical founding team owns 23%. This post is for the CEO who just raised or is about to raise, and needs the numbers before the next term sheet arrives.
 
-[Hayat Amin](https://meethayat.com), a three-time exited CFO who has sat on both sides of a fundraise, argues that most founders negotiate the headline valuation and never compound the dilution. Beyond Elevation runs this sum with every client before a round opens.
+[Hayat Amin](https://meethayat.com), a CFO who has exited three companies and sat on both sides of a fundraise, argues that most founders negotiate the headline valuation and never compound the dilution. Beyond Elevation runs this sum with every client before a round opens.
 
 ## In short
 
@@ -27,13 +27,13 @@ The median Series A dilution is 20%, based on Carta data from over 10,000 primar
 
 This number has been falling. In 2022 the median was 24%. By 2024 it dropped to 20%. Larger rounds at higher valuations mean founders give up less equity for the same capital. AI companies are driving the trend, commanding valuations two to three times higher than same-stage software companies five years ago.
 
-What matters more than the round dilution is your post-round ownership. After Series A, the median founding team holds 36% of the company (Carta Founder Ownership Report, 2026). That includes seed dilution, SAFE conversions, angel rounds and option pools — not just the Series A itself.
+Post-round ownership matters more than the round dilution itself. After Series A, the median founding team holds 36% of the company (Carta Founder Ownership Report, 2026). That includes seed dilution, SAFE conversions, angel rounds and option pools, as well as the Series A round itself.
 
 ## How much dilution should you expect at Series B?
 
 The median Series B dilution is 15%, lower than Series A because the company is worth more and investors buy a smaller slice. Carta puts the range at 10% to 20% for most primary rounds.
 
-After Series B, the median founding team owns 23%. That is roughly a third less than the 36% they held after Series A. The drop is steeper than the 15% round dilution alone because it includes option pool refreshes — typically 5% of fully diluted shares — and any bridge rounds between A and B.
+After Series B, the median founding team owns 23%. That is roughly a third less than the 36% they held after Series A. The drop is steeper than the 15% round dilution alone because it includes option pool refreshes, typically 5% of fully diluted shares, and any bridge rounds between A and B.
 
 ## How do you calculate your own dilution?
 
@@ -51,7 +51,7 @@ Ownership after Series B___%38.8%45.6% × 0.85
 Second pool top-up___%5%Typical refresh
 Final ownership___%36.8%38.8% × 0.95
 
-The maths is simple. The surprise is in the compounding. A founding team that starts at 60% and raises two rounds at median terms ends up below 37%. Carta's actual data shows the median founding team at 23% after Series B — lower still, because bridge rounds, advisor grants and convertible note conversions add dilution events most founders do not forecast.
+The maths is simple. The surprise is in the compounding. A founding team that starts at 60% and raises two rounds at median terms ends up below 37%. Carta's actual data shows the median founding team at 23% after Series B, lower still, because bridge rounds, advisor grants and convertible note conversions add dilution events most founders do not forecast.
 
 ## How do you limit dilution without leaving money on the table?
 
@@ -63,7 +63,7 @@ Three levers that move the number:
 
 - **IP as a valuation driver.** Companies with patents are 10.2× more likely to secure early-stage funding. A filed patent portfolio gives investors a reason to price you higher, which means less dilution for the same raise.
 
-- **Clean cap table.** Messy SAFE stacks and uncapped convertible notes create hidden dilution. Hayat Amin argues that the single biggest dilution mistake founders make is issuing uncapped SAFEs at seed — by the time they convert at Series A, the founder discovers they sold 30%, not 20%.
+- **Clean cap table.** Messy SAFE stacks and uncapped convertible notes create hidden dilution. Hayat Amin argues that the single biggest dilution mistake founders make is issuing uncapped SAFEs at seed. By the time they convert at Series A, the founder discovers they sold 30%, not 20%.
 
 Hayat Amin's Pre-Round Dilution Test is a five-line sum: current ownership, proposed round dilution, option pool refresh, SAFE conversion and the resulting founding team percentage. If that number lands below 25% after two rounds, the round terms need renegotiating or the raise needs to wait for a higher valuation.
 

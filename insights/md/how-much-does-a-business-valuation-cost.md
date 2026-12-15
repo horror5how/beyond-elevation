@@ -17,7 +17,7 @@ According to EtonVS's 2026 business valuation fee guide, standard valuations for
 
 - A basic specialist report costs £500 to £2,000. A formal valuation costs £5,000 to £15,000. Big-four work starts at £25,000.
 
-- The valuation method drives the cost. A discounted cash flow model costs more than a multiples-based comparison.
+- The method drives the cost. A discounted cash flow model costs more than a comparison based on multiples.
 
 - IP and data assets are where most valuations undercount. The right specialist adds those back in.
 
@@ -32,17 +32,17 @@ Fixed-fee specialist report£500 to £2,0003 to 10 daysEarly planning, internal 
 Formal independent valuation£5,000 to £15,0003 to 6 weeksFundraising, exit prep, shareholder disputes
 Big-four or top-tier advisory£25,000 to £100,000+4 to 12 weeksM&A transactions, litigation, regulatory
 
-A discounted cash flow analysis requires detailed financial modelling and costs more than a multiples-based comparison. Multiple entities, international operations, or a significant patent portfolio push toward the top of each band. A valuation for a court case or tax dispute needs a formal opinion letter, which adds £2,000 to £5,000 on its own.
+A discounted cash flow analysis requires detailed financial modelling and costs more than a comparison based on multiples. Multiple entities, international operations or a significant patent portfolio push toward the top of each band. A valuation for a court case or tax dispute needs a formal opinion letter, which adds £2,000 to £5,000 on its own.
 
 ## Should you use your accountant or a specialist valuer?
 
 Your accountant knows your numbers, but most general-practice accountants complete fewer than five valuations a year. A specialist valuer does hundreds. The gap matters most when intellectual property or proprietary data is involved.
 
-Accountants typically value IP and data at book cost, which is often zero on the balance sheet. A specialist values them at their income-generating potential. Hayat Amin says the IP component alone can swing a valuation by 30 to 60 percent. In one engagement Hayat Amin reviewed, the founder's accountant valued the company at £4.2 million. A specialist IP valuation found £2.8 million in licensable patent value the accountant had missed entirely. For a full breakdown of how IP is valued, see [IP Valuation Methods Explained](/insights/ip-valuation-methods-explained/).
+Accountants typically value IP and data at book cost, often zero on the balance sheet. A specialist values them at their income-generating potential. Hayat Amin says the IP component alone can swing a valuation by 30 to 60 percent. In one engagement Hayat Amin reviewed, the founder's accountant valued the company at £4.2 million. A specialist IP valuation found £2.8 million in licensable patent value the accountant had missed entirely. For a full breakdown of how IP is valued, see [IP Valuation Methods Explained](/insights/ip-valuation-methods-explained/).
 
 ## Which valuation method should you pick?
 
-The right method depends on what you are selling and who is buying. The three standard approaches are income (discounted cash flow), market (comparable transactions), and asset-based.
+The right method depends on what you are selling and who is buying. The three standard approaches are income (discounted cash flow), market (comparable transactions) and assets (net asset value).
 
 For UK tech companies at £5 million to £50 million revenue, the market approach using EBITDA multiples is the most common starting point. UK SME deal multiples typically sit between 3x and 7x EBITDA, according to UK corporate finance advisers. Technology-enabled or IP-rich businesses command the top of that range or above. Hayat Amin's rule for founders preparing to sell: run all three methods and triangulate. The buyer will run their own DCF. If your number holds on only one method, you lose the negotiation before it starts.
 
@@ -50,7 +50,7 @@ For UK tech companies at £5 million to £50 million revenue, the market approac
 
 A £500 report tells you a number. It does not tell you which parts of your business create that number, or which parts a buyer would pay extra for. If you are preparing for an exit, fundraise, or shareholder negotiation, the cheap report will not survive [due diligence](/insights/due-diligence-checklist-selling-tech-company/).
 
-Beyond Elevation starts with the IP and data layer — the assets most general valuations undercount — then builds the financial model around them. The difference between a valuation that counts your patents at filing cost and one that counts their licensing potential can be the difference between a 4x and a 7x exit multiple.
+Beyond Elevation starts with the IP and data layer, the assets most general valuations undercount, then builds the financial model around them. The difference between a valuation that counts your patents at filing cost and one that counts their licensing potential can be the difference between a 4x and a 7x exit multiple.
 
 
 

@@ -59,7 +59,7 @@ Hayat Amin's rule is to tag every variance above the tolerance band with one of 
 
 ## When does persistent variance mean you need a fractional CFO?
 
-When you are explaining the same variance three months in a row. That means the forecast model is wrong, not the spending.
+If you're explaining the same variance three months running, the forecast model is wrong, not the spending.
 
 Hayat Amin says the real question is not whether variance exists but whether anyone owns fixing it. If you are the CEO reading a budget report you do not understand, you do not have a CFO. You have a bookkeeper who can sort a spreadsheet.
 

@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How Much Does an Outsourced Accountant Cost vs a Fractional CFO?
 
-An outsourced accountant costs £500 to £2,000 a month for a tech company turning over £5m to £10m. A fractional CFO costs £3,000 to £6,000 a month for the same company. According to the 2026 Accountancy Age Benchmarking Report, UK outsourced bookkeeping fees rose 14% year on year, while fractional CFO retainers held flat. This post is for the founder running a £5m to £10m company who is deciding whether the step up is worth the money. Hayat Amin argues it is not a step up at all — it is two different jobs, and confusing them is the most expensive finance mistake a scaling company makes.
+An outsourced accountant costs £500 to £2,000 a month for a tech company turning over £5m to £10m. A fractional CFO costs £3,000 to £6,000 a month for the same company. According to the 2026 Accountancy Age Benchmarking Report, UK outsourced bookkeeping fees rose 14% year on year, while fractional CFO retainers held flat. This post is for the founder running a £5m to £10m company who is deciding whether the step up is worth the money. Hayat Amin argues the two are different jobs rather than a step up from one to the other, and confusing them is the most expensive finance mistake a scaling company makes.
 
 ## In short
 
@@ -17,9 +17,9 @@ An outsourced accountant costs £500 to £2,000 a month for a tech company turni
 
 - The gap closes fast: one missed tax relief, one badly priced round, or one late cash warning can cost more than a full year of CFO fees.
 
-- Most companies at £5m revenue need both — the accountant for the books, the CFO for the decisions the books inform.
+- Most companies at £5m revenue need both, the accountant for the books, the CFO for the decisions the books inform.
 
-## What does an outsourced accountant actually cost?
+## What does an outsourced accountant cost?
 
 An outsourced accountant for a UK tech company at £5m to £10m revenue costs between £500 and £2,000 a month, depending on transaction volume, payroll headcount and VAT complexity. Here is what that fee buys and what it does not.
 
@@ -30,7 +30,7 @@ ServiceMonthly costAnnual cost
 Bookkeeping only (Xero or QBO managed)£500 – £800£6,000 – £9,600
 Bookkeeping + VAT + payroll£1,000 – £1,500£12,000 – £18,000
 Full outsourced accounts function£1,500 – £2,000£18,000 – £24,000
-Fractional CFO (1–2 days per week)£3,000 – £6,000£36,000 – £72,000
+Fractional CFO (1 to 2 days per week)£3,000 – £6,000£36,000 – £72,000
 Full-time CFO hire (salary + NI + pension)£10,000 – £16,000£120,000 – £192,000
 
 Source: Beyond Elevation client benchmarking across 40 fractional engagements, cross-referenced with ICAEW 2026 Practice Benchmarking Survey figures for outsourced compliance fees.
@@ -43,7 +43,7 @@ Hayat Amin's Finance Function Ladder separates every company's finance needs int
 
 What the CFO layer adds:
 
-- Cash flow forecasting — 13-week rolling, updated weekly
+- Cash flow forecasting, 13-week rolling, updated weekly
 
 - Scenario modelling for hiring, pricing and fundraising
 
@@ -51,9 +51,9 @@ What the CFO layer adds:
 
 - Month-end close in under five days (most accountant-only companies run at 15 to 20 days)
 
-- Tax and R&D relief strategy — not just filing, but structuring to maximise claims
+- Tax and R&D relief strategy, structured to maximise claims rather than just filed
 
-Beyond Elevation's fractional CFO operators typically cut month-end close time by 60% in the first 90 days. That speed is not cosmetic — it means the founder sees last month's numbers while they can still act on them.
+Beyond Elevation's fractional CFO operators cut month-end close time by 60% in the first 90 days. That speed matters: it means the founder sees last month's numbers while they can still act on them.
 
 ## When does the cost gap pay for itself?
 
@@ -85,13 +85,13 @@ Five signals Hayat Amin tells founders to watch for:
 
 - You have hired more than 20 people and nobody owns the finance function
 
-If three or more apply, the accountant is not the problem. The gap is a missing CFO layer.
+If three or more apply, what you are missing is a CFO layer, not a better accountant.
 
 ## Can you keep both?
 
-Yes, and most companies should. The accountant handles the compliance — VAT returns, payroll, year-end statutory accounts. The fractional CFO handles the strategy — forecasting, reporting, fundraising prep, pricing decisions. Beyond Elevation runs this split-model for most of its £5m to £10m clients. The combined cost is still less than half of a full-time CFO hire, and the company gets both clean books and a finance function that drives decisions.
+Yes, and most companies should. The accountant handles the compliance, VAT returns, payroll, year-end statutory accounts. The fractional CFO handles the strategy, forecasting, reporting, fundraising prep, pricing decisions. Beyond Elevation runs this split-model for most of its £5m to £10m clients. The combined cost is still less than half of a full-time CFO hire, and the company gets both clean books and a finance function that drives decisions.
 
-Hayat Amin reminds founders that the question is never accountant *or* CFO. It is accountant *plus* CFO, timed to the stage where the CFO layer starts paying for itself — which, at £5m revenue, is now.
+Hayat Amin tells founders to use the accountant *and* the CFO together, timed to the stage where the CFO layer starts paying for itself, which, at £5m revenue, is now.
 
 
 
@@ -109,7 +109,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Is a fractional CFO worth it for a small company?
 
-Yes, if the company is past £2m revenue and growing. Below that, an accountant and a good bookkeeper are enough. Above it, the decisions a CFO informs — pricing, hiring pace, runway management — routinely save or earn more than the retainer.
+Yes, if the company is past £2m revenue and growing. Below that, an accountant and a good bookkeeper are enough. Above it, the decisions a CFO informs, pricing, hiring pace, runway management, routinely save or earn more than the retainer.
 
 ### How many days a week does a fractional CFO work?
 
@@ -117,7 +117,7 @@ One to two days a week is standard for a company at £5m to £10m revenue. That 
 
 ### Can an accountant do what a fractional CFO does?
 
-No. Accountants are trained in compliance and reporting. CFOs are trained in decision-making, forecasting and capital strategy. Asking an accountant to build a fundraising model is like asking a GP to perform surgery — adjacent skill set, different job entirely.
+No. Accountants are trained in compliance and reporting. CFOs are trained in decision-making, forecasting and capital strategy. Asking an accountant to build a fundraising model is like asking a GP to perform surgery, adjacent skill set, different job entirely.
 
 **Beyond Elevation places fractional CFO operators into companies at exactly this stage.** If your accountant is doing a good job on the books but nobody owns the numbers that drive decisions, [talk to Hayat Amin's team](https://beyondelevation.com) about what the CFO layer looks like for your company.
 

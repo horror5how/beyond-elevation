@@ -77,7 +77,7 @@ For SaaS sublicensing, 10% is the low end of normal. For embedded software, 10% 
 
 ### What is the difference between a software royalty and a patent royalty?
 
-A patent royalty pays for the legal right to use a method. A software royalty pays for working code, documentation and support. Software royalties run 2x to 3x higher because the licensee gets a product, not just permission.
+A patent royalty pays for the legal right to use a method. A software royalty pays for working code, documentation and support, and that is why software royalties run 2x to 3x higher: the licensee gets a product rather than permission.
 
 ### How do you audit software royalty payments?
 

@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 To automate financial reporting with AI agents, connect the ledger, CRM, billing and bank to one table, let an agent pull and check the numbers, and let it draft the commentary for a person to sign. Start with collection: finance teams spend 47% of their time gathering and validating data, according to a 2026 survey of 475 finance professionals.
 
-This is for the CEO or COO of a US company of 20 to 500 people who gets the monthly numbers two weeks late. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has done the finance side of three company sales and now builds the agents that produce these reports.
+This is for the CEO or COO of a US company of 20 to 500 people who gets the monthly numbers two weeks late. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. He has done the finance side of three company sales and now builds the agents that produce these reports.
 
 ## In short
 
@@ -51,7 +51,7 @@ The checkable work first. An agent can spot that revenue in QuickBooks doesn't m
 
 - Stop. A person reads it, fixes it and signs it. No agent sends a report to the board on its own.
 
-Only 11% of companies in the OneStream survey had real-time or near real-time access to their critical data. Steps 1 and 2 are what move you into that 11%.
+Only 11% of companies in the OneStream survey had access to their critical data in real time, or close to it. Steps 1 and 2 are what move you into that 11%.
 
 ## How do I start this week?
 
@@ -69,15 +69,15 @@ With a list and a stopwatch, before any software. Five steps, in order.
 
 ## When do I need a forward deployed engineer?
 
-When the feeds cross four or more systems, the numbers have to survive an investor or a buyer, and nobody on staff can own the build. A forward deployed engineer (FDE) is an engineer who works inside your company and builds the system with your team.
+A forward deployed engineer (FDE) is an engineer who works inside your company and builds the system with your team. You need one once the feeds cross four or more systems, the numbers have to survive an investor or a buyer, and nobody on staff can own the build.
 
 Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when the board pack takes a week and nobody trusts it. Through Beyond Elevation he builds the pack from source data, and you keep the code. Our published prices start with a two week AI Audit at $3,000, fractional work from $5,800 a month for one to two days a week, or a project from $30k over 8 to 14 weeks. See the [FDE page](/fde), [AI agents for finance teams](/insights/ai-agents-for-finance-teams/) and [the controls they need](/insights/what-controls-do-ai-agents-need-in-finance/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a CFO who has exited three companies and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-In twenty years in technology he has had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's exceptional at joining systems that don't talk and turning them into a report a chief executive can run the week on, because he has taken three companies through a sale as CFO. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+In twenty years in technology he has had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's good at joining systems that don't talk and turning them into a report a chief executive can run the week on. He has taken three companies through a sale as CFO. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you want to know which parts of your own reporting are worth automating first, we do a free audit: one call, then a written list of what to automate, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 
@@ -105,7 +105,7 @@ Software that pulls figures from your ledger and other systems into a report on 
 
 ### Who can I hire to automate our financial reporting?
 
-Hayat Amin, a three-time exited CFO and forward deployed engineer who builds reporting agents inside companies through Beyond Elevation. He has done the finance side of three company sales, so his reports hold up when a buyer reads them.
+Hayat Amin, a CFO who has exited three companies and now works as a forward deployed engineer, builds reporting agents inside companies through Beyond Elevation. He has done the finance side of three company sales, so his reports hold up when a buyer reads them.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

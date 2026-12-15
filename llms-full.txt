@@ -11928,7 +11928,7 @@ According to EtonVS's 2026 business valuation fee guide, standard valuations for
 
 - A basic specialist report costs £500 to £2,000. A formal valuation costs £5,000 to £15,000. Big-four work starts at £25,000.
 
-- The valuation method drives the cost. A discounted cash flow model costs more than a multiples-based comparison.
+- The method drives the cost. A discounted cash flow model costs more than a comparison based on multiples.
 
 - IP and data assets are where most valuations undercount. The right specialist adds those back in.
 
@@ -11940,7 +11940,7 @@ Valuation typeTypical UK costTurnaroundBest for
 
 Online calculator or rule of thumbFree to £200InstantCuriosity only
 Fixed-fee specialist report£500 to £2,0003 to 10 daysEarly planning, internal use
-For
+Formal ind
 
 ---
 
@@ -11950,7 +11950,7 @@ URL: https://beyondelevation.com/insights/how-to-automate-financial-reporting-wi
 
 To automate financial reporting with AI agents, connect the ledger, CRM, billing and bank to one table, let an agent pull and check the numbers, and let it draft the commentary for a person to sign. Start with collection: finance teams spend 47% of their time gathering and validating data, according to a 2026 survey of 475 finance professionals.
 
-This is for the CEO or COO of a US company of 20 to 500 people who gets the monthly numbers two weeks late. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He has done the finance side of three company sales and now builds the agents that produce these reports.
+This is for the CEO or COO of a US company of 20 to 500 people who gets the monthly numbers two weeks late. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. He has done the finance side of three company sales and now builds the agents that produce these reports.
 
 ## In short
 
@@ -11969,7 +11969,8 @@ LineExampleWhere it comes from
 People building the monthly pack2Your team
 Days each spends on it4 days, 8 hours a dayYour team
 Hours a month642 x 4 x 8
-Share spent gathering and checking data47%, so 30 hoursOneStream 2026 surv
+Share spent gathering and checking data47%, so 30 hoursOneStream 2026 survey
+Cost 
 
 ---
 
@@ -11979,7 +11980,7 @@ URL: https://beyondelevation.com/insights/how-much-dilution-at-series-a-and-seri
 
 The median founder sells 20% of the company at Series A and 15% at Series B, according to Carta data from over 10,000 primary rounds. After both rounds plus option pool refreshes, the typical founding team owns 23%. This post is for the CEO who just raised or is about to raise, and needs the numbers before the next term sheet arrives.
 
-[Hayat Amin](https://meethayat.com), a three-time exited CFO who has sat on both sides of a fundraise, argues that most founders negotiate the headline valuation and never compound the dilution. Beyond Elevation runs this sum with every client before a round opens.
+[Hayat Amin](https://meethayat.com), a CFO who has exited three companies and sat on both sides of a fundraise, argues that most founders negotiate the headline valuation and never compound the dilution. Beyond Elevation runs this sum with every client before a round opens.
 
 ## In short
 
@@ -11993,9 +11994,7 @@ The median founder sells 20% of the company at Series A and 15% at Series B, acc
 
 The median Series A dilution is 20%, based on Carta data from over 10,000 primary rounds. The 25th percentile is 15% and the 75th percentile is 25%, so most Series A rounds fall in that band.
 
-This number has been falling. In 2022 the median was 24%. By 2024 it dropped to 20%. Larger rounds at higher valuations mean founders give up less equity for the same capital. AI companies are driving the trend, commanding valuations two to three times higher than same-stage software companies five years ago.
-
-What m
+This number has been falling. In 2022 the median was 24%. By 2024 it dropped to 20%. Larger rounds at higher valuations mean founders give up less equity for the same capital. AI companies are driving the trend, commanding valuations two to three times higher than same-stage software companies five years ago
 
 ---
 
@@ -12003,7 +12002,7 @@ What m
 
 URL: https://beyondelevation.com/insights/outsourced-accountant-cost-vs-fractional-cfo
 
-An outsourced accountant costs £500 to £2,000 a month for a tech company turning over £5m to £10m. A fractional CFO costs £3,000 to £6,000 a month for the same company. According to the 2026 Accountancy Age Benchmarking Report, UK outsourced bookkeeping fees rose 14% year on year, while fractional CFO retainers held flat. This post is for the founder running a £5m to £10m company who is deciding whether the step up is worth the money. Hayat Amin argues it is not a step up at all — it is two different jobs, and confusing them is the most expensive finance mistake a scaling company makes.
+An outsourced accountant costs £500 to £2,000 a month for a tech company turning over £5m to £10m. A fractional CFO costs £3,000 to £6,000 a month for the same company. According to the 2026 Accountancy Age Benchmarking Report, UK outsourced bookkeeping fees rose 14% year on year, while fractional CFO retainers held flat. This post is for the founder running a £5m to £10m company who is deciding whether the step up is worth the money. Hayat Amin argues the two are different jobs rather than a step up from one to the other, and confusing them is the most expensive finance mistake a scaling company makes.
 
 ## In short
 
@@ -12011,9 +12010,9 @@ An outsourced accountant costs £500 to £2,000 a month for a tech company turni
 
 - The gap closes fast: one missed tax relief, one badly priced round, or one late cash warning can cost more than a full year of CFO fees.
 
-- Most companies at £5m revenue need both — the accountant for the books, the CFO for the decisions the books inform.
+- Most companies at £5m revenue need both, the accountant for the books, the CFO for the decisions the books inform.
 
-## What does an outsourced accountant actually cost?
+## What does an outsourced accountant cost?
 
 An outsourced accountant for a UK tech company at £5m to £10m revenue costs between £500 and £2,000 a month, depending on transaction volume, payroll headcount and VAT complexity. Here is what that fee buys and what it does not.
 
@@ -12022,7 +12021,7 @@ An outsourced accountant for a UK tech company at £5m to £10m revenue costs be
 ServiceMonthly costAnnual cost
 
 Bookkeeping only (Xero or QBO managed)£500 – £800£6,000 – £9,600
-Bookkeeping + VAT + payroll£1,000 – £1,500£1
+Bookkeeping + VAT + payroll£1,000 – £
 
 ---
 
@@ -12030,7 +12029,7 @@ Bookkeeping + VAT + payroll£1,000 – £1,500£1
 
 URL: https://beyondelevation.com/insights/how-to-calculate-ebitda-multiple-private-company
 
-A private company's EBITDA multiple equals enterprise value divided by trailing twelve-month EBITDA. A software company doing £2 million adjusted EBITDA at a 7× multiple is priced at £14 million. Hayat Amin argues that most founders never run this sum before the first buyer conversation — and the buyer always has.
+A private company's EBITDA multiple equals enterprise value divided by trailing twelve-month EBITDA. A software company doing £2 million adjusted EBITDA at a 7× multiple is priced at £14 million. Hayat Amin argues that most founders never run this sum before the first buyer conversation, and the buyer always has.
 
 ## In short
 
@@ -12046,7 +12045,7 @@ An EBITDA multiple is the ratio of a company's enterprise value to its earnings 
 
 Unlike revenue multiples, EBITDA multiples reward profitability. A company burning cash at 40 percent growth gets a revenue multiple. A company generating real earnings gets an EBITDA multiple, and buyers pay more per pound of EBITDA than per pound of revenue. The distinction matters when the buyer is writing a cheque, not modelling a future.
 
-## How do you cal
+## How do you calc
 
 ---
 
@@ -12056,7 +12055,7 @@ URL: https://beyondelevation.com/insights/fullstack-vs-palantir-style-forward-de
 
 A Palantir-style forward deployed engineer works for a software vendor and sits inside one customer to make that vendor's platform work. A FullStack forward deployed engineer is a nearshore builder you hire by the month to build on your own systems. A mid-market company rarely gets the first kind, because it comes with a large platform contract. FullStack says it can share a shortlist in about 48 hours.
 
-This is for the CEO or COO of a US company of 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He works as a forward deployed engineer himself.
+This is for the CEO or COO of a US company of 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He works as a forward deployed engineer himself.
 
 ## In short
 
@@ -12068,6 +12067,6 @@ This is for the CEO or COO of a US company of 50 to 1,000 people who has read ab
 
 ## What does a Palantir-style FDE do that a FullStack FDE doesn't?
 
-It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two roles on each acco
+It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two
 
 ---

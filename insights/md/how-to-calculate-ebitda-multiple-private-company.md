@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How to Calculate EBITDA Multiple for a Private Company
 
-A private company's EBITDA multiple equals enterprise value divided by trailing twelve-month EBITDA. A software company doing £2 million adjusted EBITDA at a 7× multiple is priced at £14 million. Hayat Amin argues that most founders never run this sum before the first buyer conversation — and the buyer always has.
+A private company's EBITDA multiple equals enterprise value divided by trailing twelve-month EBITDA. A software company doing £2 million adjusted EBITDA at a 7× multiple is priced at £14 million. Hayat Amin argues that most founders never run this sum before the first buyer conversation, and the buyer always has.
 
 ## In short
 
@@ -50,7 +50,7 @@ Enterprise value = adjusted EBITDA × multiple. At 7× our example company is wo
 
 ## What pushes a private company's EBITDA multiple higher?
 
-Buyers pay a premium for predictability. Recurring revenue, low customer concentration, clean financials, strong margins and defensible intellectual property all push the multiple up. Hayat Amin reminds founders that companies with documented and valued IP portfolios consistently command a 1× to 3× premium over comparable businesses without them. Beyond Elevation's work on [choosing the right valuation multiple](/insights/revenue-multiple-vs-ebitda-multiple/) exists for exactly this reason: the multiple is not fixed, it is earned.
+Buyers pay a premium for predictability. Recurring revenue, low customer concentration, clean financials, strong margins and defensible intellectual property all push the multiple up. Hayat Amin reminds founders that companies with documented and valued IP portfolios consistently command a 1× to 3× premium over comparable businesses without them. Beyond Elevation's work on [choosing the right valuation multiple](/insights/revenue-multiple-vs-ebitda-multiple/) exists for exactly this reason: a founder earns the multiple, rather than being handed one.
 
 Growth rate matters too. A company growing at 30 percent per year with 25 percent EBITDA margins attracts a higher multiple than one growing at 5 percent with the same margin. Buyers pay for the future earnings the current EBITDA implies.
 
