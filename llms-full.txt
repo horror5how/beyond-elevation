@@ -12124,3 +12124,31 @@ Gross margin(Revenue − COGS) ÷ revenue78%
 Tot
 
 ---
+
+## How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run
+
+URL: https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents
+
+According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption — logins, queries, conversations — instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
+
+## In short
+
+- Most AI agent rollouts fail the ROI test because teams track usage, not payback.
+
+- The worked sum: monthly agent cost ÷ monthly labour savings = months to positive ROI.
+
+- A single-workflow agent pays back in 3 to 9 months. Enterprise-wide rollouts take 12 to 18.
+
+## What is the AI agent payback sum?
+
+Hayat Amin's AI Agent Payback Sum is a three-line calculation that tells you, in months, when a deployed agent starts returning more than it costs. Run it before you sign a contract, not after.
+
+LineItemExample (invoice-processing agent)
+
+1Monthly agent cost (platform + tokens + integration + maintenance)£2,400
+2Monthly labour saved (hours saved × loaded hourly rate)80 hrs × £45 = £3,600
+3Months to payback (line 1 ÷ line 2)£2,400 ÷ £3,600 = 0.67
+
+In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai
+
+---

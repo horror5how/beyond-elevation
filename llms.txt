@@ -698,5 +698,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [FullStack forward deployed engineers vs Palantir-style FDEs: what is the difference for a mid-market company?](https://beyondelevation.com/insights/fullstack-vs-palantir-style-forward-deployed-engineers) — /insights/md/fullstack-vs-palantir-style-forward-deployed-engineers.md
 - [What Happens to Staff When a Company Is Acquired?](https://beyondelevation.com/insights/what-happens-to-staff-when-company-is-acquired) — /insights/md/what-happens-to-staff-when-company-is-acquired.md
 - [How to Calculate Unit Economics for a SaaS Company](https://beyondelevation.com/insights/how-to-calculate-unit-economics-saas) — /insights/md/how-to-calculate-unit-economics-saas.md
+- [How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run](https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents) — /insights/md/how-to-measure-roi-of-ai-agents.md
 
 > Full blog content available at /llms-full.txt
