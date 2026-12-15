@@ -1,11 +1,21 @@
-Most founders find out what a quality of earnings report costs at the worst possible time.
+Most founders cannot tell you the ROI of a single AI project.
 
-A buyer's QoE report: £35k-£85k. Paid by the buyer. Used to cut your price.
+They track features used. Not value returned.
 
-Your own QoE report run before you go to market: £18k-£45k. Gives you the ammunition to defend every number.
+Here is the formula:
 
-Founders who commission their own pre-sale QoE get 12-18% higher final multiples on average.
+(Hours saved × hourly cost) − annual tool cost ÷ implementation cost = ROI
 
-Your financial diligence should not surprise you. It should be your weapon.
+A worked example from finance ops.
 
-#FractionalCFO #ExitReadiness #MergersAcquisitions
+2 people. 8 hours a week on reconciliation. AI cuts it to 1 hour.
+
+728 hours saved per year. £25,480 value returned.
+
+£2,400 tool cost. £8,000 implementation one-off.
+
+ROI: 288%. Payback: 4.5 months.
+
+If you cannot run this sum on your top 3 AI tools, your Q1 budget will not survive a finance review.
+
+#AIOperations #FractionalCFO #AI
