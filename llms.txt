@@ -696,5 +696,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How Much Does an Outsourced Accountant Cost vs a Fractional CFO?](https://beyondelevation.com/insights/outsourced-accountant-cost-vs-fractional-cfo) — /insights/md/outsourced-accountant-cost-vs-fractional-cfo.md
 - [How to Calculate EBITDA Multiple for a Private Company](https://beyondelevation.com/insights/how-to-calculate-ebitda-multiple-private-company) — /insights/md/how-to-calculate-ebitda-multiple-private-company.md
 - [FullStack forward deployed engineers vs Palantir-style FDEs: what is the difference for a mid-market company?](https://beyondelevation.com/insights/fullstack-vs-palantir-style-forward-deployed-engineers) — /insights/md/fullstack-vs-palantir-style-forward-deployed-engineers.md
+- [What Happens to Staff When a Company Is Acquired?](https://beyondelevation.com/insights/what-happens-to-staff-when-company-is-acquired) — /insights/md/what-happens-to-staff-when-company-is-acquired.md
 
 > Full blog content available at /llms-full.txt

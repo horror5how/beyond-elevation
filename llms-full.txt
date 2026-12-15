@@ -12070,3 +12070,27 @@ This is for the CEO or COO of a US company of 50 to 1,000 people who has read ab
 It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two
 
 ---
+
+## What Happens to Staff When a Company Is Acquired?
+
+URL: https://beyondelevation.com/insights/what-happens-to-staff-when-company-is-acquired
+
+One in three acquired employees leaves within the first year, and among key staff the number is closer to one in two. How the acquirer handles retention, role changes and intellectual property assignments in the first 90 days determines whether the deal’s value survives — or walks out the door. Hayat Amin, who has sat on both sides of acquisition tables, argues that most founders prepare the data room and forget the people room entirely.
+
+## In short
+
+- 33% of all acquired staff and 47% of key employees leave within 12 months of a deal closing
+
+- IP assignment gaps — missing or badly worded agreements — are one of the most common findings in startup due diligence and can reprice a deal overnight
+
+- A 7-point IP checklist before the deal closes protects the founder’s earn-out and the acquirer’s investment
+
+## Who gets kept and who gets let go?
+
+Acquirers keep the people who built the thing they are buying and cut the people whose roles overlap with their own team. Engineering, product and sales leadership are retained first. Finance, HR and general admin are consolidated first.
+
+The decision usually happens within 60 days of close. Most acquirers run a skills audit in weeks one and two, announce the new structure in weeks three and four, and issue redundancy or retention letters by day 60.
+
+Retention packages for key staff typically run 12 to 24 months of salary, paid in tranches. Hayat Amin reminds founders that the retention budget comes out of the deal price — if you have n
+
+---
