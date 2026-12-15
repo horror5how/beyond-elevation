@@ -12049,3 +12049,25 @@ Unlike revenue multiples, EBITDA multiples reward profitability. A company burni
 ## How do you cal
 
 ---
+
+## FullStack forward deployed engineers vs Palantir-style FDEs: what is the difference for a mid-market company?
+
+URL: https://beyondelevation.com/insights/fullstack-vs-palantir-style-forward-deployed-engineers
+
+A Palantir-style forward deployed engineer works for a software vendor and sits inside one customer to make that vendor's platform work. A FullStack forward deployed engineer is a nearshore builder you hire by the month to build on your own systems. A mid-market company rarely gets the first kind, because it comes with a large platform contract. FullStack says it can share a shortlist in about 48 hours.
+
+This is for the CEO or COO of a US company of 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He works as a forward deployed engineer himself.
+
+## In short
+
+- Palantir calls its forward deployed engineers Deltas. FullStack quotes Palantir's contrast: product engineers do "one capability, many customers", FDEs do "one customer, many capabilities".
+
+- FullStack sells nearshore engineers in Latin America on US hours (EST plus or minus 2), with a two-week trial and no published rates.
+
+- Kabir Sial, who spent almost five years as an FDE at Palantir, wrote in CIO on 7 August 2026 that hiring the builder kind is usually a mistake for a vendor, outside cases like Fortune 500-scale customers with legacy systems.
+
+## What does a Palantir-style FDE do that a FullStack FDE doesn't?
+
+It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two roles on each acco
+
+---
