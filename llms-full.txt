@@ -12094,3 +12094,33 @@ The decision usually happens within 60 days of close. Most acquirers run a skill
 Retention packages for key staff typically run 12 to 24 months of salary, paid in tranches. Hayat Amin reminds founders that the retention budget comes out of the deal price — if you have n
 
 ---
+
+## How to Calculate Unit Economics for a SaaS Company
+
+URL: https://beyondelevation.com/insights/how-to-calculate-unit-economics-saas
+
+Unit economics for a SaaS company boil down to four numbers: customer lifetime value (LTV), customer acquisition cost (CAC), the ratio between them, and payback period. A healthy SaaS business at £5M–£10M revenue should show LTV:CAC of at least 3:1 and a CAC payback under 15 months.
+
+Hayat Amin runs unit economics reviews for SaaS companies at this stage and says most founders know the formula but have never run the actual sum on their own numbers. The gap between knowing the terms and calculating the figures costs companies rounds.
+
+## In short
+
+- **LTV** = average revenue per account × gross margin ÷ monthly churn rate. A £5M ARR company with 3% monthly churn and 78% gross margin has an LTV of roughly £54,000.
+
+- **CAC** = total sales and marketing spend ÷ new customers acquired. Include salaries, tools, and ad spend — most founders undercount by 30–40%.
+
+- **LTV:CAC below 3:1** means you are spending more to acquire customers than they are worth. Above 5:1 means you are probably underinvesting in growth.
+
+## The worked sum: LTV and CAC for a £5M ARR SaaS company
+
+Here is a worked example for a £5M ARR SaaS company. Swap the right column for your own numbers.
+
+MetricFormulaExample (£5M ARR)
+
+Monthly revenue per accountARR ÷ 12 ÷ number of customers£5M ÷ 12 ÷ 200 = £2,083
+Monthly churn rateChurned customers ÷ total customers6 ÷ 200 = 3.0%
+Gross margin(Revenue − COGS) ÷ revenue78%
+**Customer LTV****(Monthly rev × gross margin) ÷ churn****(£2,083 × 0.78) ÷ 0.03 = £54,160**
+Tot
+
+---
