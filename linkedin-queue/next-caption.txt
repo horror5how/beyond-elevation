@@ -1,21 +1,17 @@
-Most founders cannot tell you the ROI of a single AI project.
+Most founders raising Series B expect a 10x revenue multiple.
 
-They track features used. Not value returned.
+The 2026 median is 6.4x.
 
-Here is the formula:
+Here is what actually moves the multiple at Series B:
 
-(Hours saved × hourly cost) − annual tool cost ÷ implementation cost = ROI
+Net Revenue Retention above 110%: adds 1.5–2x to your multiple.
 
-A worked example from finance ops.
+Gross margin above 70%: baseline for top-quartile SaaS multiples.
 
-2 people. 8 hours a week on reconciliation. AI cuts it to 1 hour.
+Rule of 40 above 40: the benchmark most growth-stage VCs use first.
 
-728 hours saved per year. £25,480 value returned.
+If your Rule of 40 is below 25, fix unit economics before you pitch.
 
-£2,400 tool cost. £8,000 implementation one-off.
+The multiple is not negotiated. It is built in the 12 months before the raise.
 
-ROI: 288%. Payback: 4.5 months.
-
-If you cannot run this sum on your top 3 AI tools, your Q1 budget will not survive a finance review.
-
-#AIOperations #FractionalCFO #AI
+#SaaS #SeriesB #FractionalCFO
