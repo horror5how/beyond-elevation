@@ -700,5 +700,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to Calculate Unit Economics for a SaaS Company](https://beyondelevation.com/insights/how-to-calculate-unit-economics-saas) — /insights/md/how-to-calculate-unit-economics-saas.md
 - [How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run](https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents) — /insights/md/how-to-measure-roi-of-ai-agents.md
 - [Procore integrations: the 7 connections contractors make first](https://beyondelevation.com/insights/procore-integrations) — /insights/md/procore-integrations.md
+- [What Does a Quality of Earnings Report Cost in 2026? Real Fees by Deal Size](https://beyondelevation.com/insights/quality-of-earnings-report-cost) — /insights/md/quality-of-earnings-report-cost.md
 
 > Full blog content available at /llms-full.txt
