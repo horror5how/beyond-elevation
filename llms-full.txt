@@ -12223,3 +12223,28 @@ Every acquisition data room follows the same structure. Buyers — whether priva
 Fo
 
 ---
+
+## What Does an AI Operations Manager Do? The 7 Deliverables in the First 90 Days
+
+URL: https://beyondelevation.com/insights/what-does-an-ai-operations-manager-do
+
+An AI operations manager owns the gap between a working pilot and a production system that runs without the data team nursing it. According to Gartner's 2024 AI in the Enterprise survey, only 48 per cent of AI projects reach production. The role exists to close that gap. Hayat Amin argues the job title barely matters: &ldquo;What matters is whether someone in the building is accountable for every model running, every pound it costs and every hour it saves.&rdquo; [Beyond Elevation](https://beyondelevation.com) places operators who deliver that accountability in 90 days.
+
+## In short
+
+- An AI operations manager takes AI from pilot to production and keeps it running.
+
+- The role covers deployment pipelines, model monitoring, vendor management and cost control.
+
+- Companies with a dedicated AI ops function reach production twice as fast and spend less on wasted vendor contracts.
+
+## What does an AI operations manager actually deliver?
+
+Seven deliverables in the first 90 days. If the hire cannot name them before day one, they are a consultant, not an operator. Hayat Amin's AI Operations 90-Day Checklist — the same framework [Beyond Elevation](https://beyondelevation.com) runs with every new placement — breaks the quarter into these milestones:
+
+WeekDeliverableWhy it matters
+
+2AI inventoryEvery model, API and vendor in one register. Most companies cannot answer &ldquo;how many AI tools are we paying for?&rdquo;
+4Deployment pipelineA repeatable code-to-production path with testing 
+
+---
