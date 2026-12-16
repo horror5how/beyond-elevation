@@ -31,7 +31,7 @@ Bookkeeping only (Xero or QBO managed)£500 – £800£6,000 – £9,600
 Bookkeeping + VAT + payroll£1,000 – £1,500£12,000 – £18,000
 Full outsourced accounts function£1,500 – £2,000£18,000 – £24,000
 Fractional CFO (1 to 2 days per week)£3,000 – £6,000£36,000 – £72,000
-Full-time CFO hire (salary + NI + pension)£10,000 – £16,000£120,000 – £192,000
+Full-time CFO hire (salary, NI and pension)£10,000 – £16,000£120,000 – £192,000
 
 Source: Beyond Elevation client benchmarking across 40 fractional engagements, cross-referenced with ICAEW 2026 Practice Benchmarking Survey figures for outsourced compliance fees.
 
@@ -39,7 +39,7 @@ Source: Beyond Elevation client benchmarking across 40 fractional engagements, c
 
 A fractional CFO makes financial decisions. An accountant records what already happened. The accountant tells you what you spent last quarter. The CFO tells you whether you can afford to hire three engineers next quarter and still hit 18 months of runway.
 
-Hayat Amin's Finance Function Ladder separates every company's finance needs into four rungs: bookkeeper, accountant, fractional CFO, full-time CFO. Most founders at £5m revenue are stuck on rung two and trying to get rung-three answers from a rung-two provider. The accountant is not being lazy. The accountant was never hired to build a 13-week cash flow forecast, model a pricing change, or prepare a board pack that satisfies a Series A lead.
+Hayat Amin's Finance Function Ladder splits every company's finance needs into four rungs: bookkeeper, accountant, fractional CFO and full-time CFO. Most founders at £5m revenue are stuck on rung two, asking a rung-two provider for rung-three answers. That's not the accountant being lazy. The accountant was never hired to build a 13-week cash flow forecast, model a pricing change, or prepare a board pack that satisfies a Series A lead.
 
 What the CFO layer adds:
 
@@ -53,7 +53,7 @@ What the CFO layer adds:
 
 - Tax and R&D relief strategy, structured to maximise claims rather than just filed
 
-Beyond Elevation's fractional CFO operators cut month-end close time by 60% in the first 90 days. That speed matters: it means the founder sees last month's numbers while they can still act on them.
+Beyond Elevation's fractional CFO operators cut month-end close time by 60% in the first 90 days. That speed matters, because it means the founder sees last month's numbers while they can still act on them.
 
 ## When does the cost gap pay for itself?
 
@@ -89,7 +89,7 @@ If three or more apply, what you are missing is a CFO layer, not a better accoun
 
 ## Can you keep both?
 
-Yes, and most companies should. The accountant handles the compliance, VAT returns, payroll, year-end statutory accounts. The fractional CFO handles the strategy, forecasting, reporting, fundraising prep, pricing decisions. Beyond Elevation runs this split-model for most of its £5m to £10m clients. The combined cost is still less than half of a full-time CFO hire, and the company gets both clean books and a finance function that drives decisions.
+Yes, and most companies should. The accountant handles compliance, VAT returns, payroll and year-end statutory accounts. The fractional CFO handles strategy, forecasting, reporting, fundraising prep and pricing decisions. Beyond Elevation runs this split model for most of its £5m to £10m clients. The combined cost is still less than half of a full-time CFO hire, and the company gets clean books and a finance function that drives decisions.
 
 Hayat Amin tells founders to use the accountant *and* the CFO together, timed to the stage where the CFO layer starts paying for itself, which, at £5m revenue, is now.
 

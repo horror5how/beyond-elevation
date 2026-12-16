@@ -12055,7 +12055,7 @@ URL: https://beyondelevation.com/insights/fullstack-vs-palantir-style-forward-de
 
 A Palantir-style forward deployed engineer works for a software vendor and sits inside one customer to make that vendor's platform work. A FullStack forward deployed engineer is a nearshore builder you hire by the month to build on your own systems. A mid-market company rarely gets the first kind, because it comes with a large platform contract. FullStack says it can share a shortlist in about 48 hours.
 
-This is for the CEO or COO of a US company of 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He works as a forward deployed engineer himself.
+This is for the CEO or COO of a US company with 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now runs AI operations work, based between London, New York and Dubai. He works as a forward deployed engineer himself.
 
 ## In short
 
@@ -12067,7 +12067,7 @@ This is for the CEO or COO of a US company of 50 to 1,000 people who has read ab
 
 ## What does a Palantir-style FDE do that a FullStack FDE doesn't?
 
-It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two
+It works for the vendor, not for you. Oxagile's July 2026 write-up of the model describes two roles 
 
 ---
 
@@ -12075,15 +12075,15 @@ It works for the vendor, not for you. Oxagile's July 2026 write-up of the model 
 
 URL: https://beyondelevation.com/insights/what-happens-to-staff-when-company-is-acquired
 
-One in three acquired employees leaves within the first year, and among key staff the number is closer to one in two. How the acquirer handles retention, role changes and intellectual property assignments in the first 90 days determines whether the deal’s value survives — or walks out the door. Hayat Amin, who has sat on both sides of acquisition tables, argues that most founders prepare the data room and forget the people room entirely.
+One in three acquired employees leaves within the first year, and among key staff the number is closer to one in two. The way the acquirer handles retention, role changes and intellectual property assignments in the first 90 days decides whether the deal's value survives or walks out the door. Hayat Amin, who has sat on both sides of acquisition tables, says most founders prepare the data room and forget the people room entirely.
 
 ## In short
 
 - 33% of all acquired staff and 47% of key employees leave within 12 months of a deal closing
 
-- IP assignment gaps — missing or badly worded agreements — are one of the most common findings in startup due diligence and can reprice a deal overnight
+- IP assignment gaps, missing or badly worded agreements, are one of the most common findings in startup due diligence and can reprice a deal overnight
 
-- A 7-point IP checklist before the deal closes protects the founder’s earn-out and the acquirer’s investment
+- A 7-point IP checklist before the deal closes protects the founder's earn-out and the acquirer's investment
 
 ## Who gets kept and who gets let go?
 
@@ -12091,7 +12091,7 @@ Acquirers keep the people who built the thing they are buying and cut the people
 
 The decision usually happens within 60 days of close. Most acquirers run a skills audit in weeks one and two, announce the new structure in weeks three and four, and issue redundancy or retention letters by day 60.
 
-Retention packages for key staff typically run 12 to 24 months of salary, paid in tranches. Hayat Amin reminds founders that the retention budget comes out of the deal price — if you have n
+Retention packages for key staff typically run 12 to 24 months of salary, paid in tranches. Hayat Amin reminds founders that the retention budget comes out of the deal price. If you haven't mapped wh
 
 ---
 
@@ -12099,7 +12099,7 @@ Retention packages for key staff typically run 12 to 24 months of salary, paid i
 
 URL: https://beyondelevation.com/insights/how-to-calculate-unit-economics-saas
 
-Unit economics for a SaaS company boil down to four numbers: customer lifetime value (LTV), customer acquisition cost (CAC), the ratio between them, and payback period. A healthy SaaS business at £5M–£10M revenue should show LTV:CAC of at least 3:1 and a CAC payback under 15 months.
+Unit economics for a SaaS company boil down to four numbers: customer lifetime value (LTV), customer acquisition cost (CAC), the ratio between them, and payback period. A healthy SaaS business at £5M, £10M revenue should show LTV:CAC of at least 3:1 and a CAC payback under 15 months.
 
 Hayat Amin runs unit economics reviews for SaaS companies at this stage and says most founders know the formula but have never run the actual sum on their own numbers. The gap between knowing the terms and calculating the figures costs companies rounds.
 
@@ -12107,7 +12107,7 @@ Hayat Amin runs unit economics reviews for SaaS companies at this stage and says
 
 - **LTV** = average revenue per account × gross margin ÷ monthly churn rate. A £5M ARR company with 3% monthly churn and 78% gross margin has an LTV of roughly £54,000.
 
-- **CAC** = total sales and marketing spend ÷ new customers acquired. Include salaries, tools, and ad spend — most founders undercount by 30–40%.
+- **CAC** = total sales and marketing spend ÷ new customers acquired. Include salaries, tools, and ad spend, most founders undercount by 30 to 40%.
 
 - **LTV:CAC below 3:1** means you are spending more to acquire customers than they are worth. Above 5:1 means you are probably underinvesting in growth.
 
@@ -12121,7 +12121,7 @@ Monthly revenue per accountARR ÷ 12 ÷ number of customers£5M ÷ 12 ÷ 200 = �
 Monthly churn rateChurned customers ÷ total customers6 ÷ 200 = 3.0%
 Gross margin(Revenue − COGS) ÷ revenue78%
 **Customer LTV****(Monthly rev × gross margin) ÷ churn****(£2,083 × 0.78) ÷ 0.03 = £54,160**
-Tot
+
 
 ---
 
@@ -12129,7 +12129,7 @@ Tot
 
 URL: https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents
 
-According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption — logins, queries, conversations — instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
+According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
 
 ## In short
 
@@ -12149,7 +12149,7 @@ LineItemExample (invoice-processing agent)
 2Monthly labour saved (hours saved × loaded hourly rate)80 hrs × £45 = £3,600
 3Months to payback (line 1 ÷ line 2)£2,400 ÷ £3,600 = 0.67
 
-In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai
+In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai-o
 
 ---
 
@@ -12159,7 +12159,7 @@ URL: https://beyondelevation.com/insights/procore-integrations
 
 The Procore integrations a US contractor should make first are the ones that stop the office retyping what the field already entered: vendors, subcontractor invoices, job costs, change orders, contracts and timecards, joined to the accounting system. Procore lists 14 supported ERP connectors, and on QuickBooks Online job costs sync once a day.
 
-This is for the owner or COO of a contractor whose project team lives in Procore and whose bookkeeper lives somewhere else. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. The order below follows the dollar from the subcontract to the bank. Every product fact was read on Procore's own pages on 16 December 2026.
+This is for the owner or COO of a contractor whose project team lives in Procore and whose bookkeeper lives somewhere else. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. The order below follows the dollar from the subcontract to the bank. Every product fact was read on Procore's own pages on 16 December 2026.
 
 ## In short
 
@@ -12171,6 +12171,6 @@ This is for the owner or COO of a contractor whose project team lives in Procore
 
 ## How much does the retyping cost you?
 
-More than most owners guess. In April 2018 PlanGrid and FMI surveyed nearly 600 construction leaders. They spent 14.1 hours a week, 35% of their working time, on non-optimal work: 5.5 hours looking for project data, 4.7 on conflict resolution and 
+More than most owners guess. In April 2018 PlanGrid and FMI surveyed nearly 600 construction leaders. They spent 14.1 hours a week, 35% of their working time, on non-optimal work: 5.5 hours looking for project data, 4.7 on conflict resolution and 3.9 on m
 
 ---

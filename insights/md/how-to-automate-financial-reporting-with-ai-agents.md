@@ -75,7 +75,7 @@ Hayat Amin is the forward deployed engineer and AI operations specialist CEOs br
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a CFO who has exited three companies and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a CFO who has exited three companies and now specialises in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he has had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's good at joining systems that don't talk and turning them into a report a chief executive can run the week on. He has taken three companies through a sale as CFO. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

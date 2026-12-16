@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run
 
-According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption — logins, queries, conversations — instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
+According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
 
 ## In short
 
@@ -41,17 +41,17 @@ Token costs scale with volume. A customer-service agent handling 500 conversatio
 
 ## Where does the financial return come from?
 
-The return is hours saved multiplied by the loaded hourly cost of the person who would have done the work. Loaded cost means salary plus employer taxes, benefits and overhead — typically 1.3 to 1.5 times gross salary.
+The return is hours saved multiplied by the loaded hourly cost of the person who would have done the work. Loaded cost means salary plus employer taxes, benefits and overhead, typically 1.3 to 1.5 times gross salary.
 
 Capgemini's 2025 research found cost reductions of 26 to 31 per cent in procurement, customer service, supply chain and financial operations where AI automation was deployed. Those savings came from fewer manual hours, faster cycle times and lower error-rework costs.
 
-Hayat Amin reminds founders that the return must name a real person doing a real task for a real number of hours. If the agent does not free someone from actual work, it is a demo, not a deployment. For a broader breakdown, see [how to measure AI ROI](/insights/how-to-measure-ai-roi/) when the spend has nothing to show yet.
+Hayat Amin reminds founders that the return must name a real person doing a real task for a real number of hours. If the agent doesn't free someone from actual work, it's a demo. For a broader breakdown, see [how to measure AI ROI](/insights/how-to-measure-ai-roi/) when the spend has nothing to show yet.
 
 ## What payback period should you expect?
 
-A single high-volume workflow agent — invoice processing, query triage, data entry — pays back in 3 to 9 months. Enterprise-wide rollouts across multiple departments take 12 to 18 months, based on Salesforce's 2026 survey of over 2,000 agentic AI decision-makers.
+A single high-volume workflow agent, invoice processing, query triage, data entry, pays back in 3 to 9 months. Enterprise-wide rollouts across multiple departments take 12 to 18 months, based on Salesforce's 2026 survey of over 2,000 agentic AI decision-makers.
 
-Anything above 18 months is a warning. Hayat Amin says the most common cause is automating a process that should have been eliminated, not accelerated. The first question in any [AI operations](/insights/what-is-ai-operations/) audit at Beyond Elevation is whether the process needs to exist at all.
+Anything above 18 months is a warning. Hayat Amin says the most common cause is automating a process that should have been eliminated instead of accelerated. The first question in any [AI operations](/insights/what-is-ai-operations/) audit at Beyond Elevation is whether the process needs to exist at all.
 
 ## What mistakes kill the AI agent ROI case?
 

@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The Procore integrations a US contractor should make first are the ones that stop the office retyping what the field already entered: vendors, subcontractor invoices, job costs, change orders, contracts and timecards, joined to the accounting system. Procore lists 14 supported ERP connectors, and on QuickBooks Online job costs sync once a day.
 
-This is for the owner or COO of a contractor whose project team lives in Procore and whose bookkeeper lives somewhere else. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. The order below follows the dollar from the subcontract to the bank. Every product fact was read on Procore's own pages on 16 December 2026.
+This is for the owner or COO of a contractor whose project team lives in Procore and whose bookkeeper lives somewhere else. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. The order below follows the dollar from the subcontract to the bank. Every product fact was read on Procore's own pages on 16 December 2026.
 
 ## In short
 
@@ -42,7 +42,7 @@ These seven, ranked by where each sits between the subcontract and the bank and 
 
 ### 1. Directory companies into vendor records
 
-When a company is exported from Procore to QuickBooks Online, a vendor record is created there automatically. Do this first, because every invoice inherits the vendor. Wrong for: firms with 10 subs who never change.
+Export a company from Procore to QuickBooks Online and a vendor record is created there automatically. Do this first, because every invoice inherits the vendor. Wrong for: firms with 10 subs who never change.
 
 ### 2. Subcontractor invoices into vendor bills
 
@@ -50,7 +50,7 @@ Procore exports an approved subcontractor invoice to QuickBooks Online as a vend
 
 ### 3. Job costs back into the Procore budget
 
-Costs flow from the books into Procore's Budget and Direct Costs tools once a day. The catch: journal entries posted straight to a general ledger account aren't retrieved. If your bookkeeper codes that way, the project manager's budget is wrong.
+Costs flow from the books into Procore's Budget and Direct Costs tools once a day, but journal entries posted straight to a general ledger account aren't retrieved. If your bookkeeper codes that way, the project manager's budget is wrong.
 
 ### 4. Change orders to accounting acceptance
 
@@ -70,11 +70,11 @@ Once links 1 to 6 hold, build the view an owner runs the week on: budget, commit
 
 ## When do I need outside help?
 
-When the gaps need custom rules, or you want the live view built across all of it. That's when you bring in a forward deployed engineer who sits inside the firm and builds the links in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist contractors bring in for this, because he reads a job cost report the way a bank or a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. You own everything built. See the [FDE page](/fde), [AI for construction companies](/insights/ai-for-construction-companies/) and [how to break down data silos](/insights/how-to-break-down-data-silos/).
+Bring in a forward deployed engineer when the gaps need custom rules, or you want the live view built across all of it. They sit inside the firm and build the links in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist contractors bring in for this, because he reads a job cost report the way a bank or a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. You own everything built. See the [FDE page](/fde), [AI for construction companies](/insights/ai-for-construction-companies/) and [how to break down data silos](/insights/how-to-break-down-data-silos/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology and took three companies into the FT 100 fastest growing companies list. He's exceptional at connecting systems that don't talk to each other and building the live view an owner runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

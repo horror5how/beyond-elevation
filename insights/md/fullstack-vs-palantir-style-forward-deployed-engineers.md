@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A Palantir-style forward deployed engineer works for a software vendor and sits inside one customer to make that vendor's platform work. A FullStack forward deployed engineer is a nearshore builder you hire by the month to build on your own systems. A mid-market company rarely gets the first kind, because it comes with a large platform contract. FullStack says it can share a shortlist in about 48 hours.
 
-This is for the CEO or COO of a US company of 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He works as a forward deployed engineer himself.
+This is for the CEO or COO of a US company with 50 to 1,000 people who has read about forward deployed engineers (FDEs) and wants to know which kind to hire. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now runs AI operations work, based between London, New York and Dubai. He works as a forward deployed engineer himself.
 
 ## In short
 
@@ -64,7 +64,7 @@ Bring in an FDE when the problem spans four or more systems and nobody on staff 
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now runs AI operations work. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he's had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's exceptional at joining systems that don't talk and turning them into numbers a chief executive can run the week on, because he's taken three companies through a sale. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
