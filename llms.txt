@@ -701,5 +701,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run](https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents) — /insights/md/how-to-measure-roi-of-ai-agents.md
 - [Procore integrations: the 7 connections contractors make first](https://beyondelevation.com/insights/procore-integrations) — /insights/md/procore-integrations.md
 - [What Does a Quality of Earnings Report Cost in 2026? Real Fees by Deal Size](https://beyondelevation.com/insights/quality-of-earnings-report-cost) — /insights/md/quality-of-earnings-report-cost.md
+- [What Goes in a Data Room for an Acquisition? The 8-Folder Checklist Buyers Open First](https://beyondelevation.com/insights/what-goes-in-a-data-room-for-an-acquisition) — /insights/md/what-goes-in-a-data-room-for-an-acquisition.md
 
 > Full blog content available at /llms-full.txt
