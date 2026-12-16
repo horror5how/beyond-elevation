@@ -1,11 +1,11 @@
-Most UK founders find out what an IP audit costs at the worst possible moment: when a buyer is already in the room.
+Most finance teams run 14 manual tasks every close cycle that an AI agent finishes in 4 hours.
 
-The range: £8k–£18k for a startup with a software product and 2–5 patents.
-£18k–£40k if you add trademarks, registered design rights and code from overseas contractors.
-£40k+ for a mature portfolio heading into due diligence.
+Bank recs. Invoice matching. Variance commentary. All automated.
 
-The audit itself is not the expensive part.
+The companies that have deployed it cut close time from 8 days to 2.
 
-Finding that your contractor code was never formally assigned — after the LOI is signed — is what actually kills deals.
+Your finance team is not slow. Your tools are.
 
-#IPStrategy #ChiefIPOfficer #IPAudit
+This is what AI Operations looks like inside a CFO function.
+
+#AIOperations #FractionalCFO #AI
