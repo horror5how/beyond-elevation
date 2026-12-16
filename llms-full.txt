@@ -12152,3 +12152,25 @@ LineItemExample (invoice-processing agent)
 In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai
 
 ---
+
+## Procore integrations: the 7 connections contractors make first
+
+URL: https://beyondelevation.com/insights/procore-integrations
+
+The Procore integrations a US contractor should make first are the ones that stop the office retyping what the field already entered: vendors, subcontractor invoices, job costs, change orders, contracts and timecards, joined to the accounting system. Procore lists 14 supported ERP connectors, and on QuickBooks Online job costs sync once a day.
+
+This is for the owner or COO of a contractor whose project team lives in Procore and whose bookkeeper lives somewhere else. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. The order below follows the dollar from the subcontract to the bank. Every product fact was read on Procore's own pages on 16 December 2026.
+
+## In short
+
+- Procore supports 14 ERP connectors, including QuickBooks Online and Desktop, Sage 300 CRE, Sage Intacct, NetSuite, Acumatica, CMiC, Trimble Vista and Trimble Spectrum.
+
+- On QuickBooks Online, commitments, budgets, prime contracts, prime contract change orders and timecards do not sync. Your team fills those gaps by hand.
+
+- Construction leaders lose 5.5 hours a week looking for project data, in a PlanGrid and FMI survey of nearly 600 of them.
+
+## How much does the retyping cost you?
+
+More than most owners guess. In April 2018 PlanGrid and FMI surveyed nearly 600 construction leaders. They spent 14.1 hours a week, 35% of their working time, on non-optimal work: 5.5 hours looking for project data, 4.7 on conflict resolution and 
+
+---
