@@ -12248,3 +12248,35 @@ WeekDeliverableWhy it matters
 4Deployment pipelineA repeatable code-to-production path with testing 
 
 ---
+
+## Logistics KPI dashboard: the 8 numbers a US trucking CEO should see live
+
+URL: https://beyondelevation.com/insights/logistics-kpi-dashboard
+
+A logistics KPI dashboard should show a US trucking or freight CEO 8 numbers every morning, led by margin per load, read live from the TMS (transportation management system), the trucks and the bank. It matters because the average truck cost $2.336 a mile to run in 2025, and truckload carriers kept operating margins below 1%.
+
+This is for the owner or COO of a US carrier or brokerage who sees last month's margin weeks late. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every figure below was read on 17 December 2026.
+
+## In short
+
+- ATRI put the average cost to run a truck at $2.336 a mile in 2025, up 3.4% on 2024.
+
+- Drivers were detained at 39.3% of stops in 2023. Fleets charge detention, but fewer than half of those invoices get paid.
+
+- At margins under 1%, a single empty run can cancel a week of profit. A month end report shows that too late.
+
+## Why is month end too late for a trucking company?
+
+Because the margin is too thin to wait. The American Transportation Research Institute (ATRI) said on 15 July 2026 that truckload and refrigerated carriers ran operating margins below 1.0% in 2025. Flatbed averaged a loss of 0.5%.
+
+Run the sum on one load. The $2.40 rate is our example, not a market figure. The cost is ATRI's 2025 average.
+
+LineFigure
+
+Rate per mile (example)$2.40
+Cost per mile (ATRI 2025 average)$2.336
+Profit on a 500 mile load$32
+Cost of 50 extra empty miles$116.80
+Loads o
+
+---
