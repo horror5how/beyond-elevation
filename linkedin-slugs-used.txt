@@ -968,3 +968,4 @@ ai-agents-finance-accounting-2027
 business-valuation-cost-uk-2027
 forward-deployed-engineer-vs-ai-operations-2027
 how-much-does-a-patent-cost-uk-2027
+fractional-coo-cost-per-month-2027
