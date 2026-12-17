@@ -1,13 +1,17 @@
-Most companies deploying AI are hiring the wrong person.
+Most UK founders think getting a patent costs £1,500.
 
-A forward deployed engineer ships AI into your customers' environments. That is a product role.
+That is the UKIPO filing fee.
 
-What your internal operations need is an AI Operations operator. Someone who deploys agents into your own processes.
+By the time you reach grant you have spent £18,000 to £30,000.
 
-AP automation. Close cycle. Contract review. Data room prep.
+And waited 4 years.
 
-None of it needs a software developer. All of it needs an operator who has run a finance or ops function and already knows how agents fail.
+Here is what the money pays for — and when it makes sense to stop.
 
-61% of AI deployments with a dedicated ops owner reach production. Without one, failure rate is 73%.
+Filing and search fee: £2,850
+Examination and grant fee: £4,500 to £8,000
+Attorney fees to grant: £12,000 to £20,000
 
-#AIOperations #FractionalExecutive #AI
+A patent with no licensing plan behind it is an expensive filing cabinet.
+
+#IPStrategy #Patents #FractionalCIPO
