@@ -966,3 +966,4 @@ ai-startup-series-b-revenue-multiple-2027
 ip-audit-cost-uk-2027
 ai-agents-finance-accounting-2027
 business-valuation-cost-uk-2027
+forward-deployed-engineer-vs-ai-operations-2027

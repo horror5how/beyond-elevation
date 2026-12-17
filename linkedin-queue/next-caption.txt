@@ -1,17 +1,13 @@
-Most UK founders have no idea what a business valuation costs until they need one.
+Most companies deploying AI are hiring the wrong person.
 
-Here are the real numbers.
+A forward deployed engineer ships AI into your customers' environments. That is a product role.
 
-Pre-revenue startups: £1,500–£3,000 for a simple cap table valuation.
+What your internal operations need is an AI Operations operator. Someone who deploys agents into your own processes.
 
-Series A/B companies: £5,000–£18,000 for a full strategic valuation.
+AP automation. Close cycle. Contract review. Data room prep.
 
-Exit-ready companies: £15,000–£50,000+ if you need a report that holds up in due diligence.
+None of it needs a software developer. All of it needs an operator who has run a finance or ops function and already knows how agents fail.
 
-The gap is not the report. It is what you do with it.
+61% of AI deployments with a dedicated ops owner reach production. Without one, failure rate is 73%.
 
-Founders who commission a valuation before fundraising close 40% faster than those who do it mid-process.
-
-Know your number before the conversation starts.
-
-#startups #businessvaluation #fractionalcfo
+#AIOperations #FractionalExecutive #AI
