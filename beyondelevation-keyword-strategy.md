@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-16 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-17 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,21 +36,17 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- what goes in a board pack after series a (number to carry: board pack contents checklist; predicted from buyer signals)
 - what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
+- fractional cfo vs full time cfo cost after series a (number to carry: monthly cost comparison; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
 - how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
 
-*founder who wants to sell*
-
-- what goes in a data room for an acquisition (number to carry: document list by folder; typed into Google)
-- what does a quality of earnings report cost (number to carry: fee range by deal size; typed into Google)
-
 *company that wants an AI operations expert*
 
 - why do ai pilots fail to reach production (number to carry: failure rate and causes; typed into Google)
+- how to calculate roi for ai projects (number to carry: roi formula worked sum; typed into Google)
 
 **B. Posts read before a booking (last 120 days)**
 
@@ -67,26 +63,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1354 impressions, position 4.7)
-- business valuation pricing (220 impressions, position 4.0)
-- google patents alternatives (135 impressions, position 4.6)
-- discovery patsnap alternatives (105 impressions, position 6.9)
-- alternative to plative (102 impressions, position 24.3)
-- patent search software (93 impressions, position 5.9)
-- derwent innovation pricing (93 impressions, position 7.8)
+- 2026 dataset template software licensing recurring income market opportunity (1363 impressions, position 4.7)
+- alternative to plative (103 impressions, position 24.2)
+- patent search software (92 impressions, position 5.9)
+- derwent innovation pricing (89 impressions, position 7.2)
 - derwent patent analytics (88 impressions, position 5.6)
-- ai startup valuation (70 impressions, position 6.2)
+- ai startup valuation (78 impressions, position 5.9)
+- google patents alternatives (73 impressions, position 4.5)
 - derwent patent analytics software (68 impressions, position 5.6)
-- ai software valuation (57 impressions, position 16.4)
-- ai company valuation (52 impressions, position 8.6)
-- ai startup valuations 2026 (40 impressions, position 5.8)
-- best novelty search tools (40 impressions, position 17.2)
+- ai software valuation (65 impressions, position 16.0)
+- discovery patsnap alternatives (65 impressions, position 6.6)
+- derwent data feeds (57 impressions, position 6.7)
+- ai company valuation (53 impressions, position 8.7)
+- ai startup valuations 2026 (41 impressions, position 5.8)
+- best novelty search tools (40 impressions, position 17.6)
+- compare chemical patent search tools for substance extraction and speed (38 impressions, position 7.6)
 - billion dollar build terms conditions ip ownership participants (34 impressions, position 8.7)
 - ai valuation multiples (29 impressions, position 28.4)
-- derwent data feeds (29 impressions, position 7.2)
-- companies like clarivate (28 impressions, position 5.4)
-- entreprise patent tool (28 impressions, position 17.2)
-- compare chemical patent search tools for substance extraction and speed (27 impressions, position 8.4)
+- companies like clarivate (27 impressions, position 5.5)
+- derwent data analyzer (27 impressions, position 17.6)
+- entreprise patent tool (27 impressions, position 17.3)
 
 **D. Questions typed into Google**
 
@@ -107,7 +103,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - revenue multiple vs pe ratio
 - earnings multiple vs pe ratio
 - what does an ai operations specialist do
-- what does an ai operations manager do
 - what does an ai operations analyst do
 - ai agents for finance and accounting
 - ai agents for d365 finance and operations
@@ -117,22 +112,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- trail blazers vs nuggets (GB, 100+ searches)
-- william hill (GB, 200+ searches)
-- tesla (GB, 200+ searches)
-- infinity vision (GB, 100+ searches)
-- perijove covid symptoms (GB, 500+ searches)
-- ipl auction 2027 (GB, 200+ searches)
-- cavaliers vs spurs (GB, 1000+ searches)
-- meryl streep (GB, 200+ searches)
-- cole hutson (US, 200+ searches)
-- esquire (US, 500+ searches)
-- kevin hart (US, 200+ searches)
-- black panther (US, 200+ searches)
-- jarred shaw (US, 200+ searches)
-- disney hulu hallmark streaming deal (US, 200+ searches)
-- demar derozan (US, 1000+ searches)
-- deni avdija (US, 2000+ searches)
+- claude ai (GB, 100+ searches)
+- trump (GB, 100+ searches)
+- lakers (GB, 500+ searches)
+- grizzlies vs heat (GB, 100+ searches)
+- timberwolves vs lakers (GB, 1000+ searches)
+- pelicans vs knicks (GB, 200+ searches)
+- patrick stewart (GB, 200+ searches)
+- julia roberts (GB, 200+ searches)
+- jason momoa (US, 1000+ searches)
+- vanessa kirby (US, 500+ searches)
+- walker kessler (US, 500+ searches)
+- politico (US, 200+ searches)
+- cale makar (US, 200+ searches)
+- major richard star act (US, 200+ searches)
+- subway (US, 2000+ searches)
+- letitia wright (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
