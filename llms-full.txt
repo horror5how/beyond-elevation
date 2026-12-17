@@ -12338,3 +12338,30 @@ Under &pound;5M revenue, single entity5–7 days3–5 daysUnder 3 days
 These numbers include the full cycle: sub-ledger reconciliation, intercompany elimination, accruals, review and reporting package assembly. Find your row, compare, and you know 
 
 ---
+
+## How to Calculate ROI for AI Projects: The Formula and a Worked Example
+
+URL: https://beyondelevation.com/insights/how-to-calculate-roi-for-ai-projects
+
+Divide the annual benefit your AI project creates — cost savings plus new revenue — by the total you spent building and running it, then multiply by 100. According to IBM&rsquo;s 2026 AI research (citing Think Circle), only 29 per cent of executives can confidently measure their AI ROI. The rest never set a baseline before deployment. Hayat Amin argues that this measurement gap is the real reason AI budgets get cut: &ldquo;If you cannot put a number on the return, the CFO will put a number on the cut.&rdquo;
+
+## In short
+
+- AI ROI = (Annual benefit &minus; Annual AI cost) &divide; Total AI investment &times; 100
+
+- You need a pre-deployment baseline measured before the tool goes live, not a post-launch guess
+
+- Well-scoped AI projects typically pay back in 9 to 14 months
+
+## What is the formula for AI project ROI?
+
+The formula has three lines: baseline cost, AI cost and net benefit. Measure all three before you deploy, not after. Beyond Elevation runs every AI operations engagement against what Hayat Amin calls the Three-Line ROI Test before any agent goes live. Here is the test applied to a real scenario — an accounts team that reconciles vendor invoices manually.
+
+LineWhat you measureExample
+
+A. Baseline process costHours &times; hourly rate &times; 1240 hrs &times; &pound;65 &times; 12 = &pound;31,200/yr
+B. AI-assisted process costHours &times; hourly rate &times; 128 hrs &times; &pound;65 &times; 12 = &pound;6,240/yr
+C. Annual saving (A &minus; B)&pound;24,960
+D. AI cost:
+
+---

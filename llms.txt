@@ -706,5 +706,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Logistics KPI dashboard: the 8 numbers a US trucking CEO should see live](https://beyondelevation.com/insights/logistics-kpi-dashboard) — /insights/md/logistics-kpi-dashboard.md
 - [Revenue multiple vs PE ratio: which one should value your company?](https://beyondelevation.com/insights/revenue-multiple-vs-pe-ratio) — /insights/md/revenue-multiple-vs-pe-ratio.md
 - [How Long Does Month-End Close Take? Benchmarks by Company Size](https://beyondelevation.com/insights/how-long-does-month-end-close-take) — /insights/md/how-long-does-month-end-close-take.md
+- [How to Calculate ROI for AI Projects: The Formula and a Worked Example](https://beyondelevation.com/insights/how-to-calculate-roi-for-ai-projects) — /insights/md/how-to-calculate-roi-for-ai-projects.md
 
 > Full blog content available at /llms-full.txt
