@@ -12307,3 +12307,34 @@ Growth, near breakevenRevenue multiple plus EBITDA checkBuyers start modelling e
 Profitable, £5M+ EBITDAPE ra
 
 ---
+
+## How Long Does Month-End Close Take? Benchmarks by Company Size
+
+URL: https://beyondelevation.com/insights/how-long-does-month-end-close-take
+
+The median company closes its books in 6.4 business days, according to APQC data across 11,000 organisations. Top-quartile teams close in under 4 days. If your close takes 10 or more, something in the process is broken — not understaffed, broken. Hayat Amin argues that close speed is the single fastest diagnostic for whether a finance function runs on systems or on memory.
+
+## In short
+
+- Median month-end close: 6.4 business days. Best-in-class: under 4. Bottom quartile: 10 or more.
+
+- Close speed is a process problem, not a headcount problem. Adding staff rarely shortens the close.
+
+- Investors read close speed as a signal of financial control. A slow close raises due diligence risk.
+
+## What is a good month-end close time?
+
+A good month-end close takes 4 to 6 business days from period end to final reporting package. That is the range where finance teams catch errors without delaying board decisions or investor reporting.
+
+Here are the benchmarks by company stage, drawn from APQC and Vena Solutions data (2025–2026 surveys):
+
+Company stageTypical closeGood closeBest-in-class
+
+Under &pound;5M revenue, single entity5–7 days3–5 daysUnder 3 days
+&pound;5M–&pound;20M revenue7–10 days5–7 days4 days
+&pound;20M–&pound;50M, multi-entity8–12 days6–8 days5 days
+&pound;50M+ revenue10–15 days7–10 daysUnder 7 days
+
+These numbers include the full cycle: sub-ledger reconciliation, intercompany elimination, accruals, review and reporting package assembly. Find your row, compare, and you know 
+
+---
