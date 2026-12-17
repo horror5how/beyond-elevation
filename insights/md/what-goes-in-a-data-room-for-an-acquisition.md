@@ -9,11 +9,11 @@ site: Beyond Elevation
 
 # What Goes in a Data Room for an Acquisition? The 8-Folder Checklist Buyers Open First
 
-A complete acquisition data room holds 300 to 600 documents sorted into 8 folders — corporate records, financials, tax, contracts, HR, intellectual property, legal, and operations. According to [Diligent's 2025 Transaction Readiness Survey](https://www.businesswire.com/news/home/20251009419179/en/Survey-Reveals-Widespread-Challenges-in-Transaction-Readiness-97-of-Organizations-Unprepared-for-Major-Deals) of 233 executives, 97 per cent of organisations were not ready for a major transaction — and 49 per cent had delayed deals as a direct result. The data room is where that unreadiness shows first. Hayat Amin, who runs exit preparation engagements as a fractional CFO at Beyond Elevation, argues that a buyer who opens a half-built data room will reprice the deal before the second meeting.
+A complete acquisition data room holds 300 to 600 documents sorted into 8 folders, corporate records, financials, tax, contracts, HR, intellectual property, legal, and operations. According to [Diligent's 2025 Transaction Readiness Survey](https://www.businesswire.com/news/home/20251009419179/en/Survey-Reveals-Widespread-Challenges-in-Transaction-Readiness-97-of-Organizations-Unprepared-for-Major-Deals) of 233 executives, 97 per cent of organisations were not ready for a major transaction, and 49 per cent had delayed deals as a direct result. The data room is where that unreadiness shows first. Hayat Amin, who runs exit preparation engagements as a fractional CFO at Beyond Elevation, argues that a buyer who opens a half-built data room will reprice the deal before the second meeting.
 
 ## In short
 
-- Buyers open financials, customer contracts, and corporate records first — if any are incomplete, diligence stalls on day one.
+- Buyers open financials, customer contracts, and corporate records first, if any are incomplete, diligence stalls on day one.
 
 - A mid-market acquisition data room typically holds 300 to 600 documents across 8 folders, built 90 to 120 days before the process opens.
 
@@ -21,7 +21,7 @@ A complete acquisition data room holds 300 to 600 documents sorted into 8 folder
 
 ## What are the 8 folders in an acquisition data room?
 
-Every acquisition data room follows the same structure. Buyers — whether private equity, trade acquirers, or strategic investors — send a diligence request list that maps to these 8 categories. This is the checklist Beyond Elevation builds for every exit engagement.
+Every acquisition data room follows the same structure. Buyers, whether private equity, trade acquirers, or strategic investors, send a diligence request list that maps to these 8 categories. This is the checklist Beyond Elevation builds for every exit engagement.
 
 FolderWhat goes in itTypical docs
 
@@ -38,15 +38,15 @@ Total: 330 to 510 documents for a typical mid-market company. Add a large patent
 
 ## Which folders do buyers open first?
 
-Buyers almost always open folders 2, 4, and 1 — in that order. Financial statements tell them whether the numbers match the information memorandum. Customer contracts tell them whether revenue survives the acquisition. Corporate records tell them whether the cap table is clean enough to close.
+Buyers almost always open folders 2, 4, and 1, in that order. Financial statements tell them whether the numbers match the information memorandum. Customer contracts tell them whether revenue survives the acquisition. Corporate records tell them whether the cap table is clean enough to close.
 
-Hayat Amin reminds founders that the first 48 hours of diligence set the tone for the entire deal. If a buyer opens the financial folder and finds unaudited management accounts with unexplained adjustments, the offer gets repriced before the week is out. Start with those three folders — the rest can follow. See the [exit preparation playbook](/insights/fractional-cfo-exit-preparation/) for the full timeline.
+Hayat Amin reminds founders that the first 48 hours of diligence set the tone for the entire deal. If a buyer opens the financial folder and finds unaudited management accounts with unexplained adjustments, the offer gets repriced before the week is out. Start with those three folders, the rest can follow. See the [exit preparation playbook](/insights/fractional-cfo-exit-preparation/) for the full timeline.
 
 ## How far ahead should you build the data room?
 
 Start 90 to 120 days before you open the sale process. The same Diligent survey found that 49 per cent of executives had delayed deals because of readiness gaps. A pre-built data room cuts weeks off the diligence timeline and gives the buyer fewer reasons to chip the price.
 
-Hayat Amin says the data room is a selling document, not an admin chore. Every missing file is a question the buyer writes down. Every question is a reason to lower the price or extend the timeline. Build it the way you would build a pitch deck — it should tell the story of a company that runs itself.
+Hayat Amin says the data room is a selling document, not an admin chore. Every missing file is a question the buyer writes down. Every question is a reason to lower the price or extend the timeline. Build it the way you would build a pitch deck, it should tell the story of a company that runs itself.
 
 ## What data room mistakes kill acquisition deals?
 
@@ -84,7 +84,7 @@ Google Drive works for early-stage fundraising. For an acquisition, use a virtua
 
 Financial statements, then customer contracts, then corporate records. If any of those three are incomplete, diligence stalls before the buyer reaches the rest.
 
-Hayat Amin and the Beyond Elevation team build exit-ready data rooms as part of every fractional CFO engagement. If you are preparing to sell and need the 8-folder structure built properly, [book a call with the team](https://beyondelevation.com).
+Hayat Amin and the Beyond Elevation team build data rooms ready for exit as part of every fractional CFO engagement. If you're preparing to sell and need the 8-folder structure built properly, [book a call with the team](https://beyondelevation.com).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

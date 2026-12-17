@@ -91,7 +91,7 @@ Monthly, using a trailing 3-month or 6-month window depending on your sales cycl
 
 ### Can unit economics be too good?
 
-Yes. LTV:CAC above 7:1 usually means the company is underinvesting in sales and marketing. Investors read this as a growth ceiling, not a strength. The ideal range at growth stage is 3:1 to 5:1.
+Yes. LTV:CAC above 7:1 usually means the company is underinvesting in sales and marketing. Investors read this as a growth ceiling. The ideal range at growth stage is 3:1 to 5:1.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

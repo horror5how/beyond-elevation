@@ -19,9 +19,9 @@ A quality of earnings report costs between $5,000 and $50,000 for most founder-l
 
 - Above $50M: $100,000 to $250,000 or more, often with Big Four or large regional firms
 
-## What does a QoE report actually cost by deal size?
+## What does a QoE report cost by deal size?
 
-The fee scales with deal complexity, not just purchase price. A $3 million acquisition with clean accrual-basis books typically generates a $10,000 to $15,000 QoE fee. A $30 million deal with three entities and cash-basis accounting can run to $75,000. Here is what founders typically pay in 2026.
+The fee scales with deal complexity more than with purchase price. A $3 million acquisition with clean accrual-basis books typically generates a $10,000 to $15,000 QoE fee. A $30 million deal with three entities and cash-basis accounting can run to $75,000. Here is what founders typically pay in 2026.
 
 Deal sizeTypical QoE feeTurnaround
 
@@ -38,11 +38,11 @@ Four factors push QoE costs above the typical range: messy books, multiple legal
 
 Multiple entities add 30 to 50 percent. Cash-basis books add 20 to 50 percent because the provider converts everything to accrual. Rush delivery adds a premium on top of all of it.
 
-Hayat Amin's Exit-Ready Books Test asks one question: can a third-party accountant audit your numbers in under a week? If the answer is no, clean the books before the process starts. Beyond Elevation's exit preparation work begins here — getting the numbers audit-ready so the QoE is fast, clean and cheap.
+Hayat Amin's Exit-Ready Books Test asks one question: can a third-party accountant audit your numbers within a week? If the answer is no, clean the books before the process starts. Beyond Elevation's exit preparation work begins here, getting your numbers ready for audit so the QoE is fast, clean and cheap.
 
 ## Should you commission a sell-side QoE?
 
-A growing number of sellers commission their own sell-side quality of earnings report before going to market. The buyer will still run their own buy-side report, but the sell-side version lets you find and fix problems first — before a buyer uses them to cut your price.
+A growing number of sellers commission their own sell-side quality of earnings report before going to market. The buyer will still run their own buy-side report, but the sell-side version lets you find and fix problems first, before a buyer uses them to cut your price.
 
 A sell-side QoE typically costs 30 to 50 percent less than a buy-side engagement because your accountant already knows the books. Hayat Amin argues this is the single highest-ROI spend in exit preparation: QoE findings broke 21 percent of failed letters of intent in 2025, according to [Acquisition Stars](https://acquisitionstars.com/blog/quality-of-earnings-small-acquisition). A $10,000 sell-side report can protect millions in enterprise value.
 
@@ -54,9 +54,9 @@ If you are selling a business in this size range and the buyer is using SBA fina
 
 ## Can you skip the QoE on a small deal?
 
-On deals below $1 million, some buyers substitute a CPA review or focused financial analysis instead of a full quality of earnings report. It costs less but covers less. Above $1 million, skipping the QoE is a gamble most experienced acquirers refuse to take — the report's cost is small next to the risk of overpaying for inflated EBITDA.
+On deals below $1 million, some buyers substitute a CPA review or focused financial analysis instead of a full quality of earnings report. It costs less but covers less. Above $1 million, skipping the QoE is a gamble most experienced acquirers refuse to take, the report's cost is small next to the risk of overpaying for inflated EBITDA.
 
-Hayat Amin reminds founders: the number on the LOI is not the number you close at. The QoE is where the real price gets set. For a full breakdown of what QoE providers actually examine, read our guide on [what quality of earnings reports check](/insights/quality-of-earnings-report-kills-deals/). And to calculate the multiple your buyer will use, see [how to calculate an EBITDA multiple for a private company](/insights/how-to-calculate-ebitda-multiple-private-company/).
+Hayat Amin reminds founders: the number on the LOI isn't the number you close at. The QoE is where the real price gets set. For a full breakdown of what QoE providers examine, read our guide on [what quality of earnings reports check](/insights/quality-of-earnings-report-kills-deals/). And to calculate the multiple your buyer will use, see [how to calculate an EBITDA multiple for a private company](/insights/how-to-calculate-ebitda-multiple-private-company/).
 
 
 
@@ -84,7 +84,7 @@ Yes. A sell-side QoE costs 30 to 50 percent less than a buy-side report and lets
 
 Your own accountant can prepare a sell-side QoE. The buyer will still commission an independent buy-side report. Having both is common in mid-market transactions and strengthens your negotiating position.
 
-Hayat Amin and the [Beyond Elevation](https://beyondelevation.com) team prepare founders for this stage of the exit. If you are planning a sale in the next 12 months, [book a call](https://beyondelevation.com) to get your numbers QoE-ready before the buyer arrives.
+Hayat Amin and the [Beyond Elevation](https://beyondelevation.com) team prepare founders for this stage of the exit. If you're planning a sale in the next 12 months, [book a call](https://beyondelevation.com) to get your numbers in shape for QoE before the buyer arrives.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

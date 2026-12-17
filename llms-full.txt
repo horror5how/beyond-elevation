@@ -12129,11 +12129,11 @@ Gross margin(Revenue − COGS) ÷ revenue78%
 
 URL: https://beyondelevation.com/insights/how-to-measure-roi-of-ai-agents
 
-According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
+According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues the reason is that most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
 
 ## In short
 
-- Most AI agent rollouts fail the ROI test because teams track usage, not payback.
+- Most AI agent rollouts fail the ROI test because teams track usage instead of payback.
 
 - The worked sum: monthly agent cost ÷ monthly labour savings = months to positive ROI.
 
@@ -12149,7 +12149,7 @@ LineItemExample (invoice-processing agent)
 2Monthly labour saved (hours saved × loaded hourly rate)80 hrs × £45 = £3,600
 3Months to payback (line 1 ÷ line 2)£2,400 ÷ £3,600 = 0.67
 
-In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai-o
+In this example the agent pays for itself in under three weeks. If line 3 returns a number above 12, the business case is weak. Beyond Elevation runs this sum on every AI operations engagement before recommending a build. For more on measuring AI returns, see our guide on [the three numbers that prove AI operations ROI](/insights/ai-ope
 
 ---
 
@@ -12189,16 +12189,16 @@ A quality of earnings report costs between $5,000 and $50,000 for most founder-l
 
 - Above $50M: $100,000 to $250,000 or more, often with Big Four or large regional firms
 
-## What does a QoE report actually cost by deal size?
+## What does a QoE report cost by deal size?
 
-The fee scales with deal complexity, not just purchase price. A $3 million acquisition with clean accrual-basis books typically generates a $10,000 to $15,000 QoE fee. A $30 million deal with three entities and cash-basis accounting can run to $75,000. Here is what founders typically pay in 2026.
+The fee scales with deal complexity more than with purchase price. A $3 million acquisition with clean accrual-basis books typically generates a $10,000 to $15,000 QoE fee. A $30 million deal with three entities and cash-basis accounting can run to $75,000. Here is what founders typically pay in 2026.
 
 Deal sizeTypical QoE feeTurnaround
 
 $1M to $3M$5,000 to $10,0002 to 3 weeks
 $3M to $10M$10,000 to $25,0003 to 4 weeks
 $10M to $50M$25,000 to $75,0004 to 6 weeks
-$
+$50M 
 
 ---
 
@@ -12206,11 +12206,11 @@ $
 
 URL: https://beyondelevation.com/insights/what-goes-in-a-data-room-for-an-acquisition
 
-A complete acquisition data room holds 300 to 600 documents sorted into 8 folders — corporate records, financials, tax, contracts, HR, intellectual property, legal, and operations. According to [Diligent's 2025 Transaction Readiness Survey](https://www.businesswire.com/news/home/20251009419179/en/Survey-Reveals-Widespread-Challenges-in-Transaction-Readiness-97-of-Organizations-Unprepared-for-Major-Deals) of 233 executives, 97 per cent of organisations were not ready for a major transaction — and 49 per cent had delayed deals as a direct result. The data room is where that unreadiness shows first. Hayat Amin, who runs exit preparation engagements as a fractional CFO at Beyond Elevation, argues that a buyer who opens a half-built data room will reprice the deal before the second meeting.
+A complete acquisition data room holds 300 to 600 documents sorted into 8 folders, corporate records, financials, tax, contracts, HR, intellectual property, legal, and operations. According to [Diligent's 2025 Transaction Readiness Survey](https://www.businesswire.com/news/home/20251009419179/en/Survey-Reveals-Widespread-Challenges-in-Transaction-Readiness-97-of-Organizations-Unprepared-for-Major-Deals) of 233 executives, 97 per cent of organisations were not ready for a major transaction, and 49 per cent had delayed deals as a direct result. The data room is where that unreadiness shows first. Hayat Amin, who runs exit preparation engagements as a fractional CFO at Beyond Elevation, argues that a buyer who opens a half-built data room will reprice the deal before the second meeting.
 
 ## In short
 
-- Buyers open financials, customer contracts, and corporate records first — if any are incomplete, diligence stalls on day one.
+- Buyers open financials, customer contracts, and corporate records first, if any are incomplete, diligence stalls on day one.
 
 - A mid-market acquisition data room typically holds 300 to 600 documents across 8 folders, built 90 to 120 days before the process opens.
 
@@ -12218,9 +12218,9 @@ A complete acquisition data room holds 300 to 600 documents sorted into 8 folder
 
 ## What are the 8 folders in an acquisition data room?
 
-Every acquisition data room follows the same structure. Buyers — whether private equity, trade acquirers, or strategic investors — send a diligence request list that maps to these 8 categories. This is the checklist Beyond Elevation builds for every exit engagement.
+Every acquisition data room follows the same structure. Buyers, whether private equity, trade acquirers, or strategic investors, send a diligence request list that maps to these 8 categories. This is the checklist Beyond Elevation builds for every exit engagement.
 
-Fo
+FolderW
 
 ---
 
@@ -12228,7 +12228,7 @@ Fo
 
 URL: https://beyondelevation.com/insights/what-does-an-ai-operations-manager-do
 
-An AI operations manager owns the gap between a working pilot and a production system that runs without the data team nursing it. According to Gartner's 2024 AI in the Enterprise survey, only 48 per cent of AI projects reach production. The role exists to close that gap. Hayat Amin argues the job title barely matters: &ldquo;What matters is whether someone in the building is accountable for every model running, every pound it costs and every hour it saves.&rdquo; [Beyond Elevation](https://beyondelevation.com) places operators who deliver that accountability in 90 days.
+An AI operations manager owns the gap between a working pilot and a production system that runs without the data team nursing it. According to Gartner's 2024 AI in the Enterprise survey, only 48 per cent of AI projects reach production. The role exists to close that gap. Hayat Amin argues the job title barely matters: "What matters is whether someone in the building is accountable for every model running, every pound it costs and every hour it saves." [Beyond Elevation](https://beyondelevation.com) places operators who deliver that accountability in 90 days.
 
 ## In short
 
@@ -12238,14 +12238,14 @@ An AI operations manager owns the gap between a working pilot and a production s
 
 - Companies with a dedicated AI ops function reach production twice as fast and spend less on wasted vendor contracts.
 
-## What does an AI operations manager actually deliver?
+## What does an AI operations manager deliver?
 
-Seven deliverables in the first 90 days. If the hire cannot name them before day one, they are a consultant, not an operator. Hayat Amin's AI Operations 90-Day Checklist — the same framework [Beyond Elevation](https://beyondelevation.com) runs with every new placement — breaks the quarter into these milestones:
+Seven deliverables in the first 90 days. If the hire can't name them before day one, they're a consultant, not an operator. Hayat Amin's AI Operations 90-Day Checklist, the same framework [Beyond Elevation](https://beyondelevation.com) runs with every new placement, breaks the quarter into these milestones:
 
 WeekDeliverableWhy it matters
 
-2AI inventoryEvery model, API and vendor in one register. Most companies cannot answer &ldquo;how many AI tools are we paying for?&rdquo;
-4Deployment pipelineA repeatable code-to-production path with testing 
+2AI inventoryEvery model, API and vendor in one register. Most companies can't answer "how many AI tools are we paying for?"
+4Deployment pipelineA repeatable code-to-production path with testing gates so shipping a model stops being 
 
 ---
 
@@ -12255,7 +12255,7 @@ URL: https://beyondelevation.com/insights/logistics-kpi-dashboard
 
 A logistics KPI dashboard should show a US trucking or freight CEO 8 numbers every morning, led by margin per load, read live from the TMS (transportation management system), the trucks and the bank. It matters because the average truck cost $2.336 a mile to run in 2025, and truckload carriers kept operating margins below 1%.
 
-This is for the owner or COO of a US carrier or brokerage who sees last month's margin weeks late. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every figure below was read on 17 December 2026.
+This is for the owner or COO of a US carrier or brokerage who sees last month's margin weeks late. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. Every figure below was read on 17 December 2026.
 
 ## In short
 
@@ -12277,6 +12277,6 @@ Rate per mile (example)$2.40
 Cost per mile (ATRI 2025 average)$2.336
 Profit on a 500 mile load$32
 Cost of 50 extra empty miles$116.80
-Loads o
+Loads of profit
 
 ---

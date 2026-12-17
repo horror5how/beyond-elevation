@@ -9,11 +9,11 @@ site: Beyond Elevation
 
 # How to Measure ROI of AI Agents: The Payback Sum Most Teams Never Run
 
-According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues that the reason is simple: most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
+According to McKinsey's 2026 State of AI survey, only 37 per cent of organisations report that AI has contributed positively to EBIT. The other 63 per cent cannot prove payback. Hayat Amin argues the reason is that most teams measure adoption, logins, queries, conversations, instead of running the one sum that matters. That sum gives you months to payback, and it takes three lines.
 
 ## In short
 
-- Most AI agent rollouts fail the ROI test because teams track usage, not payback.
+- Most AI agent rollouts fail the ROI test because teams track usage instead of payback.
 
 - The worked sum: monthly agent cost ÷ monthly labour savings = months to positive ROI.
 

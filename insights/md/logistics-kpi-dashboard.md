@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A logistics KPI dashboard should show a US trucking or freight CEO 8 numbers every morning, led by margin per load, read live from the TMS (transportation management system), the trucks and the bank. It matters because the average truck cost $2.336 a mile to run in 2025, and truckload carriers kept operating margins below 1%.
 
-This is for the owner or COO of a US carrier or brokerage who sees last month's margin weeks late. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every figure below was read on 17 December 2026.
+This is for the owner or COO of a US carrier or brokerage who sees last month's margin weeks late. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. Every figure below was read on 17 December 2026.
 
 ## In short
 
@@ -81,11 +81,11 @@ Second, pull empty miles by truck from your telematics and join them by truck an
 
 ## When does a dashboard need a forward deployed engineer?
 
-When the joins have to run every day without a person in the middle. A forward deployed engineer sits inside the company and wires the TMS, telematics, accounting and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist logistics CEOs bring in for this, because he reads margin per load the way a lender or a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. See the [FDE page](/fde), [AI for logistics companies](/insights/ai-for-logistics-companies/) and [freight broker back office automation](/insights/freight-broker-back-office-automation/).
+The joins need to run every day without a person in the middle. A forward deployed engineer sits inside the company and wires the TMS, telematics, accounting and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist logistics CEOs bring in for this, because he reads margin per load the way a lender or a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. See the [FDE page](/fde), [AI for logistics companies](/insights/ai-for-logistics-companies/) and [freight broker back office automation](/insights/freight-broker-back-office-automation/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology and took three companies into the FT 100 fastest growing companies list. He's exceptional at connecting systems that don't talk to each other and building the live view an owner runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

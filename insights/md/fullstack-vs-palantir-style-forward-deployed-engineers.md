@@ -36,7 +36,7 @@ RouteWhat you payTime to startSource
 Palantir-style, from your software vendorInside the platform contractTied to the vendor dealOxagile, 2026
 Hire your own FDEAbout $174,000 median base salary8 to 12 weeks to hireBloomberry and FullStack
 FullStack nearshore builderTailored quote, no published rateShortlist in about 48 hours, onboarding in 7 to 10 daysfullstack.com
-Beyond Elevation fractional FDEFrom $5,800 a month, so $69,600 a year, for 1 to 2 days a weekAfter a $3,000 two week auditbeyondelevation.com/fde
+Beyond Elevation fractional FDEFrom $5,800 a month, so $69,600 a year, for 1 to 2 days a weekAfter a $3,000 two-week auditbeyondelevation.com/fde
 
 FullStack says Latin American full-stack developers cost 50% to 80% less than equivalent US in-house hires. Apply that to the $174,000 base and you get $34,800 to $87,000 a year. That's our arithmetic, not a FullStack price.
 
