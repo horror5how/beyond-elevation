@@ -12280,3 +12280,30 @@ Cost of 50 extra empty miles$116.80
 Loads of profit
 
 ---
+
+## Revenue multiple vs PE ratio: which one should value your company?
+
+URL: https://beyondelevation.com/insights/revenue-multiple-vs-pe-ratio
+
+A revenue multiple divides enterprise value by revenue. A PE ratio divides share price by earnings per share. The median public SaaS company trades at 3.2x revenue in mid-2026, according to the [SaaS Capital Index](https://www.saas-capital.com/blog-posts/four-early-2026-saas-trends/). The S&P 500 forward PE sits near 22x, per [GuruFocus](https://www.gurufocus.com/economic_indicators/6061/sp-500-pe-ratio-with-forward-estimate). Hayat Amin's rule: use revenue multiples for growth-stage and pre-profit companies, PE for profitable and stable ones.
+
+## In short
+
+- Revenue multiples (EV &divide; revenue) value companies on topline growth. PE ratios (price &divide; earnings) value them on bottom-line profit.
+
+- A pre-profit company has no meaningful PE. The number is negative or undefined. Revenue multiples are the only option.
+
+- At exit, the buyer often switches your metric. Know which one they will use before the negotiation starts.
+
+## Which metric applies at your stage?
+
+The right metric depends on whether your company has real, positive earnings. This table shows which metric leads at each stage and the typical 2026 ranges.
+
+StageLead metricWhyTypical 2026 range
+
+Pre-revenue or seedRevenue multiple or comparablesNo earnings to measure10x–25x projected revenue
+Series A–B, pre-profitRevenue multipleRevenue exists, earnings negative by design5x–15x ARR
+Growth, near breakevenRevenue multiple plus EBITDA checkBuyers start modelling earnings3x–8x revenue
+Profitable, £5M+ EBITDAPE ra
+
+---

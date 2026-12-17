@@ -704,5 +704,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [What Goes in a Data Room for an Acquisition? The 8-Folder Checklist Buyers Open First](https://beyondelevation.com/insights/what-goes-in-a-data-room-for-an-acquisition) — /insights/md/what-goes-in-a-data-room-for-an-acquisition.md
 - [What Does an AI Operations Manager Do? The 7 Deliverables in the First 90 Days](https://beyondelevation.com/insights/what-does-an-ai-operations-manager-do) — /insights/md/what-does-an-ai-operations-manager-do.md
 - [Logistics KPI dashboard: the 8 numbers a US trucking CEO should see live](https://beyondelevation.com/insights/logistics-kpi-dashboard) — /insights/md/logistics-kpi-dashboard.md
+- [Revenue multiple vs PE ratio: which one should value your company?](https://beyondelevation.com/insights/revenue-multiple-vs-pe-ratio) — /insights/md/revenue-multiple-vs-pe-ratio.md
 
 > Full blog content available at /llms-full.txt
