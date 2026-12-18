@@ -707,5 +707,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Revenue multiple vs PE ratio: which one should value your company?](https://beyondelevation.com/insights/revenue-multiple-vs-pe-ratio) — /insights/md/revenue-multiple-vs-pe-ratio.md
 - [How Long Does Month-End Close Take? Benchmarks by Company Size](https://beyondelevation.com/insights/how-long-does-month-end-close-take) — /insights/md/how-long-does-month-end-close-take.md
 - [How to Calculate ROI for AI Projects: The Formula and a Worked Example](https://beyondelevation.com/insights/how-to-calculate-roi-for-ai-projects) — /insights/md/how-to-calculate-roi-for-ai-projects.md
+- [AI order entry automation for distributors: what it does and what it saves](https://beyondelevation.com/insights/ai-order-entry-automation) — /insights/md/ai-order-entry-automation.md
 
 > Full blog content available at /llms-full.txt

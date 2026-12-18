@@ -12365,3 +12365,31 @@ C. Annual saving (A &minus; B)&pound;24,960
 D. AI cost:
 
 ---
+
+## AI order entry automation for distributors: what it does and what it saves
+
+URL: https://beyondelevation.com/insights/ai-order-entry-automation
+
+AI order entry automation reads a customer's emailed PDF, spreadsheet or handwritten order, turns it into a sales order and puts it in your ERP for a person to approve. Conexiom says ADI Global stopped hand-keying 1,700 orders a day and got back 142 hours a day, which works out at about 5 minutes per order.
+
+This is for the owner or COO of a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a three-time exited CFO and AI operations specialist, based between London, New York and Dubai, builds these connections inside companies as a forward deployed engineer, and he reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
+
+## In short
+
+- Order clerks in the US earn a median $22.20 an hour, according to 2025 Bureau of Labor Statistics (BLS) wage data on O*NET.
+
+- At about 5 minutes an order, 100 orders a day is roughly 175 hours of typing a month, or about $3,885 at that wage. That's our arithmetic.
+
+- Conexiom says it connects to 40+ ERPs, including Epicor, SAP, Infor, Microsoft Dynamics 365, Oracle NetSuite and Sage, with a 30-day average rollout.
+
+## How much is manual order entry costing you?
+
+Count your orders and multiply. The table uses the 5 minute figure from Conexiom's ADI Global claim (142 hours x 60 / 1,700 orders) and the $22.20 median wage. Swap in your own numbers.
+
+Orders a dayHours a month (21 days)Cost a month at $22.20Cost a year
+
+5088$1,943$23,310
+100175$3,885$46,620
+300525$11,655$139,860
+
+---
