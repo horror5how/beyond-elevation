@@ -1,23 +1,11 @@
-Most founders find out what a fractional COO costs at the worst possible moment.
+A head of AI takes 9-15 months to ship anything.
 
-When ops are already broken.
+A consultant ships a working use case in 30-90 days.
 
-A fractional COO runs £4k–£12k/month.
+£180K-£320K in year one, before the first automation runs.
 
-A full-time COO runs £180k–£220k/year total cost.
+Hire in this order: consultant, fractional AI operator, then the full-time head once you run 3+ use cases.
 
-Here is what most founders miss.
+Anything less and you hired a head of something that doesn't exist yet.
 
-A fractional COO has run operations at 6–12 companies before yours.
-
-They recognise your bottlenecks in week one.
-
-They fix the system, hand over the playbook, and step back.
-
-No equity. No redundancy. No management overhead.
-
-73% of UK scale-ups between £3m and £10m revenue have no COO-level ops leadership.
-
-That gap is why growth stalls at £5m.
-
-#FractionalCOO #OperationsLeadership #ScaleUp
+#AIOperations #FractionalExecutives #AIStrategy
