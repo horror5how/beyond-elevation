@@ -12393,3 +12393,32 @@ Orders a dayHours a month (21 days)Cost a month at $22.20Cost a year
 300525$11,655$139,860
 
 ---
+
+## AI consultant vs head of AI: which hire actually ships?
+
+URL: https://beyondelevation.com/insights/ai-consultant-vs-head-of-ai
+
+An AI consultant delivers a working pilot in 30 to 90 days at £1,500 to £3,500 a day. A head of AI takes 4 to 6 months to recruit, according to [LinkedIn Global Talent Trends 2026](https://business.linkedin.com/talent-solutions/global-talent-trends), then another 3 to 6 months to deliver anything visible. Hayat Amin argues the sequence matters more than the title: prove the use case first, then write the job spec from what actually worked.
+
+## In short
+
+- An AI consultant delivers a working use case in 30 to 90 days. A head of AI takes 9 to 15 months from job listing to first shipped output.
+
+- A consultant costs £1,500 to £3,500 per day, billed only when working. A head of AI costs £150,000 to £250,000 a year in salary before a single project ships.
+
+- Start with the consultant, map what works, then write the permanent role around what you learned.
+
+## What does an AI consultant deliver that a head of AI does not?
+
+An AI consultant delivers a scoped, working use case inside a fixed timeline. They arrive with cross-company pattern recognition: they have seen which automations succeed and which stall in companies like yours. A head of AI builds a roadmap, hires a team, and thinks in years.
+
+The difference shows in the first 90 days.
+
+AI ConsultantHead of AI
+
+Time to first output30–90 days9–15 months (recruit + ramp)
+Year-one cost£72K–£168K (2–3 days per week)£180K–£320K (salary + benefits + equity)
+You stop paying whenThe engagement endsThey resign or you restructure
+Risk if i
+
+---
