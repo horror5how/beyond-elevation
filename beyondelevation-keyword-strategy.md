@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-17 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-18 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -46,7 +46,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 *company that wants an AI operations expert*
 
 - why do ai pilots fail to reach production (number to carry: failure rate and causes; typed into Google)
-- how to calculate roi for ai projects (number to carry: roi formula worked sum; typed into Google)
 
 **B. Posts read before a booking (last 120 days)**
 
@@ -63,26 +62,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1363 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1367 impressions, position 4.7)
 - alternative to plative (103 impressions, position 24.2)
-- patent search software (92 impressions, position 5.9)
-- derwent innovation pricing (89 impressions, position 7.2)
-- derwent patent analytics (88 impressions, position 5.6)
-- ai startup valuation (78 impressions, position 5.9)
-- google patents alternatives (73 impressions, position 4.5)
-- derwent patent analytics software (68 impressions, position 5.6)
-- ai software valuation (65 impressions, position 16.0)
-- discovery patsnap alternatives (65 impressions, position 6.6)
-- derwent data feeds (57 impressions, position 6.7)
-- ai company valuation (53 impressions, position 8.7)
-- ai startup valuations 2026 (41 impressions, position 5.8)
-- best novelty search tools (40 impressions, position 17.6)
+- derwent innovation pricing (87 impressions, position 7.3)
+- patent search software (85 impressions, position 6.0)
+- derwent patent analytics (85 impressions, position 5.6)
+- ai startup valuation (78 impressions, position 5.5)
+- ai software valuation (73 impressions, position 15.4)
+- derwent patent analytics software (65 impressions, position 5.6)
+- derwent data feeds (63 impressions, position 6.9)
+- ai company valuation (51 impressions, position 6.1)
+- best exit strategy for startups (44 impressions, position 13.5)
+- discovery patsnap alternatives (43 impressions, position 6.4)
+- best novelty search tools (41 impressions, position 19.8)
+- ai startup valuations 2026 (39 impressions, position 6)
+- ai impact on startup valuations (38 impressions, position 6.9)
 - compare chemical patent search tools for substance extraction and speed (38 impressions, position 7.6)
-- billion dollar build terms conditions ip ownership participants (34 impressions, position 8.7)
-- ai valuation multiples (29 impressions, position 28.4)
-- companies like clarivate (27 impressions, position 5.5)
-- derwent data analyzer (27 impressions, position 17.6)
-- entreprise patent tool (27 impressions, position 17.3)
+- google patents alternatives (37 impressions, position 4.8)
+- best firms that purchase patent licensing royalties? (35 impressions, position 4.5)
+- billion dollar build terms conditions ip ownership participants (33 impressions, position 8.5)
+- ai consultant vs head of ai (27 impressions, position 26.0)
 
 **D. Questions typed into Google**
 
@@ -100,7 +99,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how does a fractional coo work
 - how much does a company valuation cost
 - how much does a business valuation cost uk
-- revenue multiple vs pe ratio
 - earnings multiple vs pe ratio
 - what does an ai operations specialist do
 - what does an ai operations analyst do
@@ -112,22 +110,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- claude ai (GB, 100+ searches)
-- trump (GB, 100+ searches)
-- lakers (GB, 500+ searches)
-- grizzlies vs heat (GB, 100+ searches)
-- timberwolves vs lakers (GB, 1000+ searches)
-- pelicans vs knicks (GB, 200+ searches)
-- patrick stewart (GB, 200+ searches)
-- julia roberts (GB, 200+ searches)
-- jason momoa (US, 1000+ searches)
+- nz vs aus (GB, 100+ searches)
+- weather birmingham (GB, 500+ searches)
+- betfair (GB, 100+ searches)
+- marvel avengers doomsday (GB, 1000+ searches)
+- nuggets vs hawks (GB, 200+ searches)
+- chris hemsworth (GB, 100+ searches)
+- florence pugh (GB, 100+ searches)
+- anthropic (GB, 200+ searches)
+- loki (US, 500+ searches)
+- next marvel movie after doomsday (US, 200+ searches)
 - vanessa kirby (US, 500+ searches)
-- walker kessler (US, 500+ searches)
-- politico (US, 200+ searches)
-- cale makar (US, 200+ searches)
-- major richard star act (US, 200+ searches)
-- subway (US, 2000+ searches)
-- letitia wright (US, 200+ searches)
+- green card social media requirement (US, 200+ searches)
+- rich eisen (US, 200+ searches)
+- viola davis (US, 2000+ searches)
+- anya taylor-joy (US, 2000+ searches)
+- simu liu (US, 1000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
