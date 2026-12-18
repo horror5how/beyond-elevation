@@ -12442,3 +12442,23 @@ Software licensing generates recurring income when you separate the right to use
 A recurring software licence model charges the customer periodically for the right to use your software, rather than selling a one-time perpetual licence. The table below shows the four common models r
 
 ---
+
+## What Percentage of Patents Actually Make Money?
+
+URL: https://beyondelevation.com/insights/what-percentage-of-patents-make-money
+
+About 5% of all patents ever make money through licensing, and fewer still earn enough to cover their filing costs. According to research from the University of Pennsylvania (2005), the remaining 95% expire without generating a return. Hayat Amin, who restructured Position Imaging's 66-patent portfolio into eight figures of recurring royalties, argues the real number is worse once you strip out pharma portfolios. For founders spending $15,000 per filing, that means 19 out of 20 patents are pure cost.
+
+## In short
+
+- Only about 5% of patents are ever licensed (University of Pennsylvania research, 2005)
+- Holding one US patent for 20 years costs $20,000 to $28,000 in filing fees, attorney costs and maintenance
+- Revenue-generating patents were filed for licensing from day one, not just for protection
+
+## What does it cost to hold a patent that earns nothing?
+
+A single US utility patent costs $20,000 to $28,000 over its 20-year life once you add filing fees, attorney prosecution costs and three rounds of USPTO maintenance. Here is the breakdown from the 2025–2026 USPTO fee schedule plus industry attorney-fee estimates.
+
+StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney drafting and prosecution$5,000–$12,0003.5-year maintenance fee$2,1507.5-year maintenance fee$4,04011.5-year maintenance fee$8,280**Total over 20 years****$20,200–$28,470**Multiply that by every patent in your portfolio. Four patents generating no licensing revenue means $80,000 to $114,000 in 
+
+---

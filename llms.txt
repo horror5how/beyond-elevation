@@ -710,5 +710,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AI order entry automation for distributors: what it does and what it saves](https://beyondelevation.com/insights/ai-order-entry-automation) — /insights/md/ai-order-entry-automation.md
 - [AI consultant vs head of AI: which hire actually ships?](https://beyondelevation.com/insights/ai-consultant-vs-head-of-ai) — /insights/md/ai-consultant-vs-head-of-ai.md
 - [How to turn software licensing into recurring income in 2026](https://beyondelevation.com/insights/software-licensing-recurring-income-2026) — /insights/md/software-licensing-recurring-income-2026.md
+- [What Percentage of Patents Actually Make Money?](https://beyondelevation.com/insights/what-percentage-of-patents-make-money) — /insights/md/what-percentage-of-patents-make-money.md
 
 > Full blog content available at /llms-full.txt
