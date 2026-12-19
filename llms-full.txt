@@ -12495,3 +12495,29 @@ SaaS Capital, bootstrapped $3M to $20M ARR, median91%103%
 At 84% gross retention you lose $480,000 of ARR a year. At 91% you lose $270
 
 ---
+
+## AI software valuation: what separates a 7x exit from a 25x exit
+
+URL: https://beyondelevation.com/insights/ai-software-valuation-2026
+
+AI software valuation sits at a median 15x revenue in 2026, roughly three times the 4.5x median for traditional SaaS. The gap comes down to three things: proprietary data, defensible model performance, and switching costs that compound with every user. According to Windsor Drake’s Q3 2026 AI valuation report, the interquartile range spans 9.3x to 23.8x across 36 public AI companies. Hayat Amin argues that the gap is not about the technology: “It is about whether you own the asset underneath the model, or you are renting someone else’s.”
+
+## In short
+
+- Public AI software trades at a median 15x revenue vs 4.5x for traditional SaaS (Windsor Drake, SaaS Capital Index, 2026)
+
+- In M&A, AI companies sell at 7.4x revenue vs 3.4x for all software — a 2.2x premium (Aventis Advisors, 22 deals)
+
+- The premium comes from defensible data, proprietary model performance, and switching costs that compound with usage
+
+## What does AI software valuation look like in 2026?
+
+AI software valuation in 2026 ranges from 3.1x to 27x revenue, depending on what the company actually owns underneath the model. The label “AI” adds nothing by itself. What matters is whether you hold proprietary data, defensible model performance, and usage-based switching costs. The table below shows where real transactions and public markets sit.
+
+CategoryMedian EV / RevenueSource
+
+AI-native (proprietary model + data)15x–27xWindsor Drake (public 15x, private 27.1x)
+AI application software11.1xWindsor Drake Q3 2026
+AI M&A
+
+---

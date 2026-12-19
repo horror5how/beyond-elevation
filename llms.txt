@@ -712,5 +712,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to turn software licensing into recurring income in 2026](https://beyondelevation.com/insights/software-licensing-recurring-income-2026) — /insights/md/software-licensing-recurring-income-2026.md
 - [What Percentage of Patents Actually Make Money?](https://beyondelevation.com/insights/what-percentage-of-patents-make-money) — /insights/md/what-percentage-of-patents-make-money.md
 - [SaaS metrics dashboard: the 8 numbers a SaaS CEO should see live](https://beyondelevation.com/insights/saas-metrics-dashboard) — /insights/md/saas-metrics-dashboard.md
+- [AI software valuation: what separates a 7x exit from a 25x exit](https://beyondelevation.com/insights/ai-software-valuation-2026) — /insights/md/ai-software-valuation-2026.md
 
 > Full blog content available at /llms-full.txt
