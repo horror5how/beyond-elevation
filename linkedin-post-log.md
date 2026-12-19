@@ -229,3 +229,4 @@
 2026-12-18 07:54 | QUEUED | ai-consultant-vs-head-of-ai-2027 | linkedin-post.yml did not trigger on push (workflow disabled since 2026-07-29), api.linkedin.com blocked, LI_TOKEN expired 2026-06-17 — queue files pushed, NOT published
 2026-12-18 12:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml disabled_manually since 2026-07-29, LI_TOKEN expired 2026-06-17, api.linkedin.com blocked — skipped queuing (no post would publish)
 2026-12-18 17:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually, LI_TOKEN expired 2026-06-17, api.linkedin.com blocked — skipped queuing
+2026-12-19 07:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually, LI_TOKEN expired 2026-06-17, api.linkedin.com blocked (proxy 403) — skipped queuing
