@@ -12312,11 +12312,11 @@ Profitable, £5M+ EBITDAPE ra
 
 URL: https://beyondelevation.com/insights/how-long-does-month-end-close-take
 
-The median company closes its books in 6.4 business days, according to APQC data across 11,000 organisations. Top-quartile teams close in under 4 days. If your close takes 10 or more, something in the process is broken — not understaffed, broken. Hayat Amin argues that close speed is the single fastest diagnostic for whether a finance function runs on systems or on memory.
+The median company closes its books in 6.4 business days, according to APQC data across 11,000 organisations. Top-quartile teams close in under 4 days. If your close takes 10 days or more, the process is broken. It isn't a staffing problem. Hayat Amin argues that close speed is the single fastest diagnostic for whether a finance function runs on systems or on memory.
 
 ## In short
 
-- Median month-end close: 6.4 business days. Best-in-class: under 4. Bottom quartile: 10 or more.
+- Median month-end close: 6.4 business days. Top performers: under 4. Bottom quartile: 10 or more.
 
 - Close speed is a process problem, not a headcount problem. Adding staff rarely shortens the close.
 
@@ -12335,7 +12335,7 @@ Under &pound;5M revenue, single entity5–7 days3–5 daysUnder 3 days
 &pound;20M–&pound;50M, multi-entity8–12 days6–8 days5 days
 &pound;50M+ revenue10–15 days7–10 daysUnder 7 days
 
-These numbers include the full cycle: sub-ledger reconciliation, intercompany elimination, accruals, review and reporting package assembly. Find your row, compare, and you know 
+These numbers include the full cycle: sub-ledger reconciliation, intercompany elimination, accruals, review and reporting package assembly. Find your row, compare, and you know where
 
 ---
 
@@ -12343,7 +12343,7 @@ These numbers include the full cycle: sub-ledger reconciliation, intercompany el
 
 URL: https://beyondelevation.com/insights/how-to-calculate-roi-for-ai-projects
 
-Divide the annual benefit your AI project creates — cost savings plus new revenue — by the total you spent building and running it, then multiply by 100. According to IBM&rsquo;s 2026 AI research (citing Think Circle), only 29 per cent of executives can confidently measure their AI ROI. The rest never set a baseline before deployment. Hayat Amin argues that this measurement gap is the real reason AI budgets get cut: &ldquo;If you cannot put a number on the return, the CFO will put a number on the cut.&rdquo;
+Divide the annual benefit your AI project creates (cost savings plus new revenue) by the total you spent building and running it, then multiply by 100. According to IBM&rsquo;s 2026 AI research (citing Think Circle), only 29 per cent of executives can confidently measure their AI ROI. The rest never set a baseline before deployment. Hayat Amin argues that this measurement gap is the real reason AI budgets get cut: &ldquo;If you cannot put a number on the return, the CFO will put a number on the cut.&rdquo;
 
 ## In short
 
@@ -12355,14 +12355,14 @@ Divide the annual benefit your AI project creates — cost savings plus new reve
 
 ## What is the formula for AI project ROI?
 
-The formula has three lines: baseline cost, AI cost and net benefit. Measure all three before you deploy, not after. Beyond Elevation runs every AI operations engagement against what Hayat Amin calls the Three-Line ROI Test before any agent goes live. Here is the test applied to a real scenario — an accounts team that reconciles vendor invoices manually.
+The formula has three lines: baseline cost, AI cost and net benefit. Measure all three before you deploy, not after. Beyond Elevation runs every AI operations engagement against what Hayat Amin calls the Three-Line ROI Test before any agent goes live. Here is the test applied to a real scenario: an accounts team that reconciles vendor invoices manually.
 
 LineWhat you measureExample
 
 A. Baseline process costHours &times; hourly rate &times; 1240 hrs &times; &pound;65 &times; 12 = &pound;31,200/yr
 B. AI-assisted process costHours &times; hourly rate &times; 128 hrs &times; &pound;65 &times; 12 = &pound;6,240/yr
 C. Annual saving (A &minus; B)&pound;24,960
-D. AI cost:
+D. AI cost: se
 
 ---
 
@@ -12372,7 +12372,7 @@ URL: https://beyondelevation.com/insights/ai-order-entry-automation
 
 AI order entry automation reads a customer's emailed PDF, spreadsheet or handwritten order, turns it into a sales order and puts it in your ERP for a person to approve. Conexiom says ADI Global stopped hand-keying 1,700 orders a day and got back 142 hours a day, which works out at about 5 minutes per order.
 
-This is for the owner or COO of a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a three-time exited CFO and AI operations specialist, based between London, New York and Dubai, builds these connections inside companies as a forward deployed engineer, and he reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
+This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies and now works as an AI operations specialist and forward deployed engineer, is based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
 
 ## In short
 
@@ -12392,13 +12392,15 @@ Orders a dayHours a month (21 days)Cost a month at $22.20Cost a year
 100175$3,885$46,620
 300525$11,655$139,860
 
+That's wage on
+
 ---
 
 ## AI consultant vs head of AI: which hire actually ships?
 
 URL: https://beyondelevation.com/insights/ai-consultant-vs-head-of-ai
 
-An AI consultant delivers a working pilot in 30 to 90 days at £1,500 to £3,500 a day. A head of AI takes 4 to 6 months to recruit, according to [LinkedIn Global Talent Trends 2026](https://business.linkedin.com/talent-solutions/global-talent-trends), then another 3 to 6 months to deliver anything visible. Hayat Amin argues the sequence matters more than the title: prove the use case first, then write the job spec from what actually worked.
+An AI consultant delivers a working pilot in 30 to 90 days at £1,500 to £3,500 a day. A head of AI takes 4 to 6 months to recruit, according to [LinkedIn Global Talent Trends 2026](https://business.linkedin.com/talent-solutions/global-talent-trends), then another 3 to 6 months to deliver anything visible. Hayat Amin argues the sequence matters more than the title: prove the use case first, then write the job spec from what worked.
 
 ## In short
 
@@ -12419,7 +12421,7 @@ AI ConsultantHead of AI
 Time to first output30–90 days9–15 months (recruit + ramp)
 Year-one cost£72K–£168K (2–3 days per week)£180K–£320K (salary + benefits + equity)
 You stop paying whenThe engagement endsThey resign or you restructure
-Risk if i
+Risk if it failsA 
 
 ---
 
@@ -12427,19 +12429,19 @@ Risk if i
 
 URL: https://beyondelevation.com/insights/software-licensing-recurring-income-2026
 
-Software licensing generates recurring income when you separate the right to use from the product itself and price on value delivered, not features bundled. According to [Grand View Research](https://www.grandviewresearch.com/industry-analysis/software-licensing-management-market-report), the subscription licensing segment now accounts for over 48 per cent of global software licensing revenue. [Flexera’s 2025 Monetization Monitor](https://resources.flexera.com/web/pdf/report-swm-mmi-models-and-strategies-2025.pdf) reports 89 per cent of software companies use subscription or term licensing. Hayat Amin argues most founders still leave the majority of this income on the table because they treat licensing as a feature toggle instead of a revenue architecture.
+Software licensing generates recurring income when you separate the right to use from the product itself and price on value delivered, not features bundled. According to [Grand View Research](https://www.grandviewresearch.com/industry-analysis/software-licensing-management-market-report), the subscription licensing segment now accounts for over 48 per cent of global software licensing revenue. [Flexera's 2025 Monetization Monitor](https://resources.flexera.com/web/pdf/report-swm-mmi-models-and-strategies-2025.pdf) reports 89 per cent of software companies use subscription or term licensing. Hayat Amin argues most founders still leave most of this income on the table because they treat licensing as a feature toggle instead of a revenue architecture.
 
 ### In short
 
 - Subscription licensing now leads perpetual licensing by adoption, with 89 per cent of software companies running some form of recurring licence model.
 
-- The right pricing model — per-seat, usage-based or hybrid — depends on how your customer measures the value your software delivers.
+- The right pricing model, per-seat, usage-based or hybrid, depends on how your customer measures the value your software delivers.
 
 - Most founders under-price by 30 to 50 per cent because they benchmark against competitors instead of against the cost of the problem their software solves.
 
 ## What does a software licensing recurring income model look like?
 
-A recurring software licence model charges the customer periodically for the right to use your software, rather than selling a one-time perpetual licence. The table below shows the four common models r
+A recurring software licence model charges the customer periodically for the right to use your software, rather than selling a one-time perpetual licence. The table below shows the four common models ranked by r
 
 ---
 
@@ -12453,13 +12455,13 @@ About 5% of all patents ever make money through licensing, and fewer still earn 
 
 - Only about 5% of patents are ever licensed (University of Pennsylvania research, 2005)
 - Holding one US patent for 20 years costs $20,000 to $28,000 in filing fees, attorney costs and maintenance
-- Revenue-generating patents were filed for licensing from day one, not just for protection
+- Revenue-generating patents were filed for licensing from day one, with protection secondary.
 
 ## What does it cost to hold a patent that earns nothing?
 
-A single US utility patent costs $20,000 to $28,000 over its 20-year life once you add filing fees, attorney prosecution costs and three rounds of USPTO maintenance. Here is the breakdown from the 2025–2026 USPTO fee schedule plus industry attorney-fee estimates.
+A single US utility patent costs $20,000 to $28,000 over its 20-year life once you add filing fees, attorney prosecution costs and three rounds of USPTO maintenance. Here is the breakdown from the 2025 to 2026 USPTO fee schedule plus industry attorney-fee estimates.
 
-StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney drafting and prosecution$5,000–$12,0003.5-year maintenance fee$2,1507.5-year maintenance fee$4,04011.5-year maintenance fee$8,280**Total over 20 years****$20,200–$28,470**Multiply that by every patent in your portfolio. Four patents generating no licensing revenue means $80,000 to $114,000 in 
+StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney drafting and prosecution$5,000–$12,0003.5-year maintenance fee$2,1507.5-year maintenance fee$4,04011.5-year maintenance fee$8,280**Total over 20 years****$20,200–$28,470**Multiply that by every patent in your portfolio. Four patents generating no licensing revenue means $80,000 to $114,0
 
 ---
 
@@ -12469,7 +12471,7 @@ URL: https://beyondelevation.com/insights/saas-metrics-dashboard
 
 A SaaS metrics dashboard should show a CEO 8 numbers every morning, led by MRR (monthly recurring revenue) and gross revenue retention, read live from billing, the CRM and the bank. On $3 million of ARR, each point of gross retention is $30,000 a year, so a month end report shows the leak weeks after it started.
 
-This is for the founder or COO of a US SaaS company past $1 million of ARR, whose Stripe, HubSpot and QuickBooks numbers only meet in a spreadsheet. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+This is for the founder or COO of a US SaaS company past $1 million of ARR, whose Stripe, HubSpot and QuickBooks numbers only meet in a spreadsheet. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -12477,7 +12479,7 @@ This is for the founder or COO of a US SaaS company past $1 million of ARR, whos
 
 - Stripe counts past due subscriptions in MRR and leaves metered usage out.
 
-- Vena's 2026 survey of 431 finance staff found only 42% have fully integrated, real-time links between planning tools and source systems.
+- Vena's 2026 survey of 431 finance staff found only 42% have fully integrated, live links between planning tools and source systems.
 
 ## What is one point of retention worth to my company?
 
@@ -12490,6 +12492,6 @@ Aleph and Benchmarkit, under $5M ARR, mediannot given94%
 Aleph and Benchmarkit, top quartilenot given110%
 SaaS Capital, bootstrapped $3M to $20M ARR, median91%103%
 
-At 84% gross retention you lose $480,000 of ARR a year. At 91% 
+At 84% gross retention you lose $480,000 of ARR a year. At 91% you lose $270
 
 ---

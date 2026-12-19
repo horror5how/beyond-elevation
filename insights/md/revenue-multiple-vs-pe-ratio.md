@@ -35,7 +35,7 @@ Mature or public SaaSBoth side by sideMarket uses revenue multiple, PE as cross-
 
 ## What is a revenue multiple and when do you use it?
 
-A revenue multiple is enterprise value divided by annual revenue. It measures what buyers pay per pound of topline. Hayat Amin argues that for any company still reinvesting every pound into growth, revenue is the only honest denominator. Earnings do not exist yet, so an earnings-based metric returns a number that means nothing.
+A revenue multiple is enterprise value divided by annual revenue. It measures what buyers pay per pound of topline. Hayat Amin argues that for any company still reinvesting every pound into growth, revenue is the only honest denominator. Earnings don't exist yet, so a metric built on earnings returns a number that means nothing.
 
 The median public SaaS company traded at 3.2x ARR in mid-2026, per the SaaS Capital Index. High-growth AI companies command 15x to 30x or more. The range is wide because growth rate, retention and margin profile all move the number.
 
@@ -45,9 +45,9 @@ Use a revenue multiple when your company is pre-profit, growing fast, or in a se
 
 A PE ratio is share price divided by earnings per share. It tells you what buyers pay for each pound of profit. The S&P 500 forward PE sits near 22x in late 2026. Tech companies trade at a premium of roughly 1.6 times the index PE, per [BNY Investments](https://www.bny.com/investments/us/en/intermediary/articles/equities/are-us-equity-valuations-too-rich.html), putting average profitable tech PE in the mid-30s.
 
-PE only works when earnings are positive. A loss-making SaaS company has no PE to calculate. That is why the metric is rare in venture capital and growth equity. Hayat Amin's rule is blunt: if your EBITDA line is negative, do not let anyone value you on earnings.
+PE only works when earnings are positive. A loss-making SaaS company has no PE to calculate. That's why the metric is rare in venture capital and growth equity. Hayat Amin's rule is blunt: if your EBITDA line is negative, do not let anyone value you on earnings.
 
-PE becomes the lead metric once a company is profitable, cash-generative and stable. Acquirers of mature businesses — private equity firms, strategic buyers at scale — use PE or EBITDA multiples as their primary filter.
+PE becomes the lead metric once a company is profitable, cash-generative and stable. Acquirers of mature businesses, private equity firms, strategic buyers at scale, use PE or EBITDA multiples as their primary filter.
 
 ## When does the buyer switch your metric?
 
@@ -55,7 +55,7 @@ The switch happens at exit, and most founders miss it. The buyer's model uses th
 
 The practical risk: a company trading at 6x revenue might also sit at 40x earnings because margins are thin. The buyer sees 40x PE and walks. Hayat Amin reminds founders to know both numbers before entering the room.
 
-Beyond Elevation runs a dual-metric stress test on every client valuation — the company’s worth on a revenue multiple and on a PE basis — so founders see the gap before the buyer does. See also: [Revenue multiple vs EBITDA multiple](/insights/revenue-multiple-vs-ebitda-multiple/).
+Beyond Elevation runs a dual-metric stress test on every client valuation, the company's worth on a revenue multiple and on a PE basis, so founders see the gap before the buyer does. See also: [Revenue multiple vs EBITDA multiple](/insights/revenue-multiple-vs-ebitda-multiple/).
 
 ## Can you use both metrics at the same time?
 
@@ -67,7 +67,7 @@ Hayat Amin's Dual-Metric Valuation Stress Test asks three questions:
 
 - What is it worth on an earnings or EBITDA basis?
 
-- What explains the gap — and can I close it before the exit window?
+- What explains the gap, and can I close it before the exit window?
 
 The gap tells you exactly where value leaks: margin, growth, or both. Beyond Elevation uses this framework with every client preparing for an exit or [fundraise](/insights/ai-startup-revenue-multiples-by-stage-2026/).
 

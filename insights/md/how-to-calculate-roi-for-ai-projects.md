@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How to Calculate ROI for AI Projects: The Formula and a Worked Example
 
-Divide the annual benefit your AI project creates — cost savings plus new revenue — by the total you spent building and running it, then multiply by 100. According to IBM&rsquo;s 2026 AI research (citing Think Circle), only 29 per cent of executives can confidently measure their AI ROI. The rest never set a baseline before deployment. Hayat Amin argues that this measurement gap is the real reason AI budgets get cut: &ldquo;If you cannot put a number on the return, the CFO will put a number on the cut.&rdquo;
+Divide the annual benefit your AI project creates (cost savings plus new revenue) by the total you spent building and running it, then multiply by 100. According to IBM&rsquo;s 2026 AI research (citing Think Circle), only 29 per cent of executives can confidently measure their AI ROI. The rest never set a baseline before deployment. Hayat Amin argues that this measurement gap is the real reason AI budgets get cut: &ldquo;If you cannot put a number on the return, the CFO will put a number on the cut.&rdquo;
 
 ## In short
 
@@ -21,7 +21,7 @@ Divide the annual benefit your AI project creates — cost savings plus new reve
 
 ## What is the formula for AI project ROI?
 
-The formula has three lines: baseline cost, AI cost and net benefit. Measure all three before you deploy, not after. Beyond Elevation runs every AI operations engagement against what Hayat Amin calls the Three-Line ROI Test before any agent goes live. Here is the test applied to a real scenario — an accounts team that reconciles vendor invoices manually.
+The formula has three lines: baseline cost, AI cost and net benefit. Measure all three before you deploy, not after. Beyond Elevation runs every AI operations engagement against what Hayat Amin calls the Three-Line ROI Test before any agent goes live. Here is the test applied to a real scenario: an accounts team that reconciles vendor invoices manually.
 
 LineWhat you measureExample
 
@@ -51,13 +51,13 @@ Every cost you would not have without the AI project belongs on the cost side of
 
 Benefits split into two categories: hard savings and revenue gains. Hard savings are hours freed, errors avoided and processes eliminated. Revenue gains are deals closed faster, higher throughput or better supplier terms. Only count a benefit you can prove changed after deployment.
 
-In the worked example above, the hard saving is 32 hours a month at &pound;65 an hour. If those freed hours let the finance team run a 13-week rolling cash flow forecast that secures better supplier terms worth &pound;15,000 a year, that is a revenue gain — and it belongs on line C alongside the labour saving.
+In the worked example above, the hard saving is 32 hours a month at &pound;65 an hour. If those freed hours let the finance team run a 13-week rolling cash flow forecast that secures better supplier terms worth &pound;15,000 a year, that is a revenue gain, and it belongs on line C alongside the labour saving.
 
-## When should you measure — 90 days or 12 months?
+## When should you measure, at 90 days or at 12 months?
 
-Both. The 90-day check catches projects that will never pay back. Hayat Amin&rsquo;s rule is direct: if an AI project shows zero measurable improvement at 90 days, kill it or rescope it — do not give it more runway. The 12-month number is the one you report to the board, once adoption has settled and the novelty effect has faded.
+Both. The 90-day check catches projects that will never pay back. Hayat Amin&rsquo;s rule is direct: if an AI project shows zero measurable improvement at 90 days, kill it or rescope it. Don&rsquo;t give it more runway. The 12-month number is the one you report to the board, once adoption has settled and the novelty effect has faded.
 
-The mistake most teams make is measuring once at six months — too late to kill, too early for a stable number. Run the Three-Line ROI Test at day 90 with real data. If the ROI is negative and the trend is flat, stop spending.
+The mistake most teams make is measuring once at six months: too late to kill, too early for a stable number. Run the Three-Line ROI Test at day 90 with real data. If the ROI is negative and the trend is flat, stop spending.
 
 
 
@@ -79,7 +79,7 @@ Well-scoped AI projects typically pay back in 9 to 14 months. Projects without a
 
 ### Can you calculate ROI for generative AI specifically?
 
-Yes. The formula is identical. Generative AI benefits are often measured in content throughput or time-to-first-draft rather than pure process hours. Quantify the time saving, not the output quality.
+Yes, the formula is the same. People measure generative AI by content output or how fast the first draft appears, not by hours saved. Quantify the time you save, not the quality of the output.
 
 ### What ROI should an AI project hit to justify the spend?
 

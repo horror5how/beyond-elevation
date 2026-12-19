@@ -9,13 +9,13 @@ site: Beyond Elevation
 
 # How to turn software licensing into recurring income in 2026
 
-Software licensing generates recurring income when you separate the right to use from the product itself and price on value delivered, not features bundled. According to [Grand View Research](https://www.grandviewresearch.com/industry-analysis/software-licensing-management-market-report), the subscription licensing segment now accounts for over 48 per cent of global software licensing revenue. [Flexera’s 2025 Monetization Monitor](https://resources.flexera.com/web/pdf/report-swm-mmi-models-and-strategies-2025.pdf) reports 89 per cent of software companies use subscription or term licensing. Hayat Amin argues most founders still leave the majority of this income on the table because they treat licensing as a feature toggle instead of a revenue architecture.
+Software licensing generates recurring income when you separate the right to use from the product itself and price on value delivered, not features bundled. According to [Grand View Research](https://www.grandviewresearch.com/industry-analysis/software-licensing-management-market-report), the subscription licensing segment now accounts for over 48 per cent of global software licensing revenue. [Flexera's 2025 Monetization Monitor](https://resources.flexera.com/web/pdf/report-swm-mmi-models-and-strategies-2025.pdf) reports 89 per cent of software companies use subscription or term licensing. Hayat Amin argues most founders still leave most of this income on the table because they treat licensing as a feature toggle instead of a revenue architecture.
 
 ### In short
 
 - Subscription licensing now leads perpetual licensing by adoption, with 89 per cent of software companies running some form of recurring licence model.
 
-- The right pricing model — per-seat, usage-based or hybrid — depends on how your customer measures the value your software delivers.
+- The right pricing model, per-seat, usage-based or hybrid, depends on how your customer measures the value your software delivers.
 
 - Most founders under-price by 30 to 50 per cent because they benchmark against competitors instead of against the cost of the problem their software solves.
 
@@ -28,9 +28,9 @@ ModelHow it worksTypical gross marginRevenue predictability
 Per-seat subscriptionFixed fee per user per month75–90%High
 Usage-basedMetered by API calls, transactions or data volume60–80%Medium
 Hybrid (seat + usage)Base subscription plus overage charges70–85%Medium-high
-Perpetual + maintenanceOne-time fee plus annual support at 15–22% of list price80–92%Low (lumpy)
+Perpetual + maintenanceOne-time fee plus annual support at 15 to 22% of list price80–92%Low (lumpy)
 
-Hayat Amin’s Licensing Revenue Architecture starts with the customer’s value metric — the unit of output your software creates that the customer already measures internally. If a finance team counts invoices processed, you price per invoice. If a legal team counts contracts reviewed, you price per contract. This is how Hayat Amin structures licensing deals at Beyond Elevation: price the licence on the customer’s own definition of value, not yours.
+Hayat Amin's Licensing Revenue Architecture starts with the customer's value metric, the unit of output your software creates that the customer already measures internally. If a finance team counts invoices processed, you price per invoice. If a legal team counts contracts reviewed, you price per contract. This is how Hayat Amin structures licensing deals at Beyond Elevation: price the licence on the customer's own definition of value, not yours.
 
 ## How do you price a software licence for recurring revenue?
 
@@ -38,19 +38,19 @@ Price against the cost of the problem, not the cost of the product. A software l
 
 Three steps to set the right price:
 
-- **Measure the buyer’s pain in pounds or hours.** Ask what this problem costs per month in labour, errors or delay.
+- **Measure the buyer's pain in pounds or hours.** Ask what this problem costs per month in labour, errors or delay.
 
 - **Price at 10 to 30 per cent of the savings.** This gives the buyer a 3x to 10x return and gives you room to grow pricing as usage scales.
 
 - **Structure annual contracts with quarterly true-ups.** Annual contracts reduce churn. Quarterly true-ups capture growth without renegotiation.
 
-Hayat Amin reminds founders that the most common pricing mistake is anchoring to a competitor’s price list instead of to the customer’s alternative cost. The alternative cost is what the buyer spends today to solve the problem without your software — usually a team, a manual process or a workaround. That number is your pricing ceiling. Ten to 30 per cent of it is your floor.
+Hayat Amin reminds founders that the most common pricing mistake is anchoring to a competitor's price list instead of to the customer's alternative cost. The alternative cost is what the buyer spends today to solve the problem without your software, usually a team, a manual process or a workaround. That number is your pricing ceiling. Ten to 30 per cent of it is your floor.
 
 ## What is the 2026 market opportunity for software licensing?
 
-The global software licensing market is projected at $387.6 billion in 2026, according to [Markwide Research](https://markwideresearch.com/software-licensing-market), growing toward $821 billion by 2035. Subscription models are growing fastest: [Revenera’s 2025 survey](https://www.revenera.com/blog/software-monetization/software-monetization-models-strategies) found 65 per cent of software companies expect subscription revenue to grow as a share of total revenue by 2028.
+The global software licensing market is projected at $387.6 billion in 2026, according to [Markwide Research](https://markwideresearch.com/software-licensing-market), growing toward $821 billion by 2035. Subscription models are growing fastest: [Revenera's 2025 survey](https://www.revenera.com/blog/software-monetization/software-monetization-models-strategies) found 65 per cent of software companies expect subscription revenue to grow as a share of total revenue by 2028.
 
-The shift matters because recurring licensing revenue earns a higher valuation multiple than one-time sales. SaaS businesses with more than 90 per cent recurring revenue trade at 6x to 12x annual recurring revenue. Businesses with lumpy perpetual licence income trade at 1x to 3x. If you are building toward an exit, switching your licensing model from perpetual to recurring can double your multiple before you add a single customer.
+The shift matters because recurring licensing revenue earns a higher valuation multiple than one-time sales. SaaS businesses with more than 90 per cent recurring revenue trade at 6x to 12x annual recurring revenue. Businesses with lumpy perpetual licence income trade at 1x to 3x. If you're building toward an exit, switching your licensing model from perpetual to recurring can double your multiple before you add a single customer.
 
 ## What mistakes kill software licensing revenue?
 

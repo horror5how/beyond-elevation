@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A SaaS metrics dashboard should show a CEO 8 numbers every morning, led by MRR (monthly recurring revenue) and gross revenue retention, read live from billing, the CRM and the bank. On $3 million of ARR, each point of gross retention is $30,000 a year, so a month end report shows the leak weeks after it started.
 
-This is for the founder or COO of a US SaaS company past $1 million of ARR, whose Stripe, HubSpot and QuickBooks numbers only meet in a spreadsheet. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+This is for the founder or COO of a US SaaS company past $1 million of ARR, whose Stripe, HubSpot and QuickBooks numbers only meet in a spreadsheet. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -19,7 +19,7 @@ This is for the founder or COO of a US SaaS company past $1 million of ARR, whos
 
 - Stripe counts past due subscriptions in MRR and leaves metered usage out.
 
-- Vena's 2026 survey of 431 finance staff found only 42% have fully integrated, real-time links between planning tools and source systems.
+- Vena's 2026 survey of 431 finance staff found only 42% have fully integrated, live links between planning tools and source systems.
 
 ## What is one point of retention worth to my company?
 
@@ -82,11 +82,11 @@ Fourth, list every past due subscription and its value. If those four sheets tak
 
 ## When does a dashboard need a forward deployed engineer?
 
-When the joins need to run every day without a person in the middle. A forward deployed engineer works inside the company and wires billing, CRM, ledger and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist SaaS CEOs bring in for this, because he reads retention and burn the way a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks, and you keep the code. See the [FDE page](/fde) and [how SaaS companies use AI](/insights/how-are-saas-companies-using-ai/).
+A dashboard needs a forward deployed engineer once the joins have to run every day without a person in the middle. A forward deployed engineer works inside the company and wires billing, CRM, ledger and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist SaaS CEOs bring in for this, because he reads retention and burn the way a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks, and you keep the code. See the [FDE page](/fde) and [how SaaS companies use AI](/insights/how-are-saas-companies-using-ai/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology and had three companies listed in the FT 100 fastest growing companies. He's exceptional at connecting systems that don't talk to each other and building the live view a chief executive runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

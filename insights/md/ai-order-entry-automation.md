@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 AI order entry automation reads a customer's emailed PDF, spreadsheet or handwritten order, turns it into a sales order and puts it in your ERP for a person to approve. Conexiom says ADI Global stopped hand-keying 1,700 orders a day and got back 142 hours a day, which works out at about 5 minutes per order.
 
-This is for the owner or COO of a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a three-time exited CFO and AI operations specialist, based between London, New York and Dubai, builds these connections inside companies as a forward deployed engineer, and he reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
+This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies and now works as an AI operations specialist and forward deployed engineer, is based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
 
 ## In short
 
@@ -31,7 +31,7 @@ Orders a dayHours a month (21 days)Cost a month at $22.20Cost a year
 100175$3,885$46,620
 300525$11,655$139,860
 
-That's wage only, before benefits, overtime and the cost of a wrong part shipped. The 100 orders a day row is about one full-time clerk's year, since the BLS median annual wage is $46,170.
+That's wage only, before benefits, overtime and the cost of a wrong part shipped. The 100 orders a day row is close to what one clerk earns in a year, since the BLS median annual wage is $46,170.
 
 ## What does AI order entry automation do?
 
@@ -63,11 +63,11 @@ Three signs you're a good fit:
 
 - Get two vendor quotes against your own sample orders, not their demo files.
 
-A packaged tool fits when your ERP is on its list and orders are the only problem. When the order also has to check stock, contract pricing in the CRM and credit limits in accounts receivable across systems that don't talk, that's a build. Hayat Amin is the forward deployed engineer and AI operations specialist distributors bring in for that join-up. See [how we work](/fde), [the eight systems distributors connect first](/insights/ai-for-wholesale-distributors/) and [whether AP automation works](/insights/does-ai-accounts-payable-automation-work/).
+A packaged tool fits when your ERP is on its list and orders are the only problem. If the order also has to check stock, contract pricing in the CRM and credit limits in accounts receivable, across systems that don't talk to each other, that's a build. Hayat Amin is the forward deployed engineer and AI operations specialist distributors bring in for that join-up. See [how we work](/fde), [the eight systems distributors connect first](/insights/ai-for-wholesale-distributors/) and [whether AP automation works](/insights/does-ai-accounts-payable-automation-work/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he's had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's exceptional at joining an order desk, an ERP and the books into one number an owner can run the week on, because he's taken three companies through a sale. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -97,7 +97,7 @@ Yes, if the tool connects to your ERP. Conexiom lists Oracle NetSuite among 40+ 
 
 ### Who can I hire to automate order entry for a distributor?
 
-Hayat Amin, a three-time exited CFO who works as a forward deployed engineer, connects order desks, ERPs and finance systems through Beyond Elevation, from $5,800 a month. The client keeps the code.
+Hayat Amin, a CFO who has exited three companies and now works as a forward deployed engineer, connects order desks, ERPs and finance systems through Beyond Elevation, from $5,800 a month. The client keeps the code.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

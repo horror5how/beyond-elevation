@@ -15,17 +15,17 @@ About 5% of all patents ever make money through licensing, and fewer still earn 
 
 - Only about 5% of patents are ever licensed (University of Pennsylvania research, 2005)
 - Holding one US patent for 20 years costs $20,000 to $28,000 in filing fees, attorney costs and maintenance
-- Revenue-generating patents were filed for licensing from day one, not just for protection
+- Revenue-generating patents were filed for licensing from day one, with protection secondary.
 
 ## What does it cost to hold a patent that earns nothing?
 
-A single US utility patent costs $20,000 to $28,000 over its 20-year life once you add filing fees, attorney prosecution costs and three rounds of USPTO maintenance. Here is the breakdown from the 2025–2026 USPTO fee schedule plus industry attorney-fee estimates.
+A single US utility patent costs $20,000 to $28,000 over its 20-year life once you add filing fees, attorney prosecution costs and three rounds of USPTO maintenance. Here is the breakdown from the 2025 to 2026 USPTO fee schedule plus industry attorney-fee estimates.
 
 StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney drafting and prosecution$5,000–$12,0003.5-year maintenance fee$2,1507.5-year maintenance fee$4,04011.5-year maintenance fee$8,280**Total over 20 years****$20,200–$28,470**Multiply that by every patent in your portfolio. Four patents generating no licensing revenue means $80,000 to $114,000 in lifetime carrying costs for assets that return nothing. That capital could fund a [fractional CFO](/insights/what-is-a-fractional-cfo/) engagement or an [AI operations build](/insights/what-is-ai-operations/).
 
 ## Why do most patents never make money?
 
-Most patents never make money because they were filed to protect, not to earn. A patent that describes your own product but maps to no competitor's revenue stream has no licensing target. Hayat Amin argues that the standard patent-attorney advice — file to protect what you built — is precisely backwards. The question is not what you built. It is what your competitor sells that your claims can touch.
+Most patents never make money because founders file them to protect a product instead of to earn from one. A patent that describes your own product but maps to no competitor's revenue stream has no licensing target. Hayat Amin argues the standard advice from patent attorneys, file to protect what you built, is backwards. What counts is what your competitor sells that your claims can reach.
 
 The 5% licensing rate reflects a structural gap. Filing is straightforward. Finding a licensee, proving infringement, negotiating terms and collecting payment is expensive and slow. Most founders never attempt it.
 
@@ -49,7 +49,7 @@ You move a patent from dead asset to revenue source by changing how you file and
 
 Hayat Amin proved this at Position Imaging. Sixty-six patents filed for protection were restructured around licensing targets. The same patents generated eight figures in recurring royalty revenue. The patents did not change. The strategy did.
 
-Hayat Amin reminds every founder of the 10.2x stat: companies with patents are 10.2 times more likely to secure early-stage funding. But only if the portfolio is structured for revenue, not just defence. Founders who want to understand [how IP actually makes money](/insights/how-does-ip-make-money/) start by asking whether their patents were filed to earn or filed to sit.
+Hayat Amin reminds every founder of the 10.2x stat: companies with patents are 10.2 times more likely to secure early-stage funding. But only if the portfolio is structured for revenue rather than defence alone. Founders who want to understand [how IP makes money](/insights/how-does-ip-make-money/) start by asking whether their patents were filed to earn or filed to sit.
 
 
 
@@ -67,7 +67,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### What is the success rate of patent licensing?
 
-About 5% of all patents filed are ever licensed. The rate rises significantly for portfolios structured for licensing from the start, targeting products already shipping in the market.
+About 5% of all patents filed are ever licensed. The rate rises for portfolios structured for licensing from the start, targeting products already shipping in the market.
 
 ### How much does it cost to maintain a patent for 20 years?
 

@@ -9,11 +9,11 @@ site: Beyond Elevation
 
 # How Long Does Month-End Close Take? Benchmarks by Company Size
 
-The median company closes its books in 6.4 business days, according to APQC data across 11,000 organisations. Top-quartile teams close in under 4 days. If your close takes 10 or more, something in the process is broken — not understaffed, broken. Hayat Amin argues that close speed is the single fastest diagnostic for whether a finance function runs on systems or on memory.
+The median company closes its books in 6.4 business days, according to APQC data across 11,000 organisations. Top-quartile teams close in under 4 days. If your close takes 10 days or more, the process is broken. It isn't a staffing problem. Hayat Amin argues that close speed is the single fastest diagnostic for whether a finance function runs on systems or on memory.
 
 ## In short
 
-- Median month-end close: 6.4 business days. Best-in-class: under 4. Bottom quartile: 10 or more.
+- Median month-end close: 6.4 business days. Top performers: under 4. Bottom quartile: 10 or more.
 
 - Close speed is a process problem, not a headcount problem. Adding staff rarely shortens the close.
 
@@ -36,7 +36,7 @@ These numbers include the full cycle: sub-ledger reconciliation, intercompany el
 
 ## Why does month-end close take so long?
 
-The biggest delay is not complexity. It is waiting — for invoices, for bank feeds, for someone to confirm a journal entry. Beyond Elevation&rsquo;s fractional CFO engagements consistently find that 60 to 70 percent of close time is wait time, not work time.
+Most delay comes from waiting, not complexity: invoices, bank feeds, someone confirming a journal entry. Beyond Elevation&rsquo;s fractional CFO engagements consistently find that 60 to 70 percent of close time is wait time, not work time.
 
 The five most common bottlenecks:
 
@@ -44,21 +44,21 @@ The five most common bottlenecks:
 
 - **Missing invoices.** AP cannot close until every vendor invoice for the period is booked. Late invoices push the entire close.
 
-- **Spreadsheet-based intercompany.** Multi-entity businesses that reconcile intercompany in Excel lose a full day on each entity.
+- **Intercompany in spreadsheets.** Multi-entity businesses that reconcile intercompany in Excel lose a full day on each entity.
 
 - **No close checklist.** Without a task-level close calendar, steps happen in whatever order the team remembers.
 
 - **Review bottleneck.** One person reviews everything. That person is on holiday or in back-to-back meetings, and the close stalls.
 
-Hayat Amin&rsquo;s rule is direct: if your close checklist does not name the owner and the deadline for every line, you do not have a close process — you have a habit.
+Hayat Amin&rsquo;s rule is direct: if your close checklist doesn't name the owner and the deadline for every line, that's a habit, not a process.
 
 ## How do companies close the books in under 5 days?
 
-Companies that close in 4 days or fewer run a pre-close routine in the last week of the period. That routine handles 50 to 60 percent of the reconciliation work before the month actually ends. The close itself becomes a confirmation step, not a discovery step.
+Companies that close in 4 days or fewer run a pre-close routine in the last week of the period. That routine handles 50 to 60 percent of the reconciliation work before the month ends. The close itself becomes a confirmation step, not a discovery step.
 
 Three changes that move the dial fastest:
 
-- **Automate bank reconciliation.** Real-time bank feeds matched automatically against the ledger cut 1 to 2 days immediately.
+- **Automate bank reconciliation.** Matching bank feeds automatically against the ledger as transactions post cuts 1 to 2 days from the close.
 
 - **Pre-close accruals.** Run known accruals (payroll, rent, subscriptions) on day 28 of the month, not day 1 of the new month.
 
@@ -70,7 +70,7 @@ Beyond Elevation&rsquo;s [two-day close playbook](/insights/two-day-close/) deta
 
 Yes. Investors use close speed as a proxy for financial control maturity. A company that cannot produce numbers within a week of period end raises a due diligence flag before the data room even opens.
 
-Hayat Amin reminds founders that the close is the first thing a buyer&rsquo;s finance director checks during diligence — not because they care about the speed itself, but because speed reveals whether the numbers are built on systems or on one person&rsquo;s memory.
+Hayat Amin reminds founders that the close is the first thing a buyer&rsquo;s finance director checks during diligence, because it shows whether the numbers are built on systems or on one person&rsquo;s memory.
 
 According to a 2025 Vena Solutions survey of 600 finance professionals, companies with automated close processes report 29 percent fewer restatements. Fewer restatements means cleaner audits. Cleaner audits mean faster exits.
 
@@ -96,7 +96,7 @@ A single-entity business under &pound;5M revenue typically closes in 5 to 7 busi
 
 ### What is the fastest realistic month-end close?
 
-Two business days. That requires real-time bank reconciliation, pre-close accruals and a task-level close checklist with named owners. Hayat Amin&rsquo;s [two-day close playbook](/insights/two-day-month-end-close-playbook/) explains the full sequence step by step.
+Two business days. That requires bank reconciliation that happens as transactions post, pre-close accruals and a task-level close checklist with named owners. Hayat Amin&rsquo;s [two-day close playbook](/insights/two-day-month-end-close-playbook/) explains the full sequence step by step.
 
 ### Does month-end close speed affect fundraising?
 

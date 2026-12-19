@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # AI consultant vs head of AI: which hire actually ships?
 
-An AI consultant delivers a working pilot in 30 to 90 days at £1,500 to £3,500 a day. A head of AI takes 4 to 6 months to recruit, according to [LinkedIn Global Talent Trends 2026](https://business.linkedin.com/talent-solutions/global-talent-trends), then another 3 to 6 months to deliver anything visible. Hayat Amin argues the sequence matters more than the title: prove the use case first, then write the job spec from what actually worked.
+An AI consultant delivers a working pilot in 30 to 90 days at £1,500 to £3,500 a day. A head of AI takes 4 to 6 months to recruit, according to [LinkedIn Global Talent Trends 2026](https://business.linkedin.com/talent-solutions/global-talent-trends), then another 3 to 6 months to deliver anything visible. Hayat Amin argues the sequence matters more than the title: prove the use case first, then write the job spec from what worked.
 
 ## In short
 
@@ -35,7 +35,7 @@ Best forFirst 1–2 use casesScaling 3+ use cases across teams
 
 *Day rates from [Hays UK Technology Salary Guide 2026](https://www.hays.co.uk/salary-guide). Head of AI salaries from [Glassdoor UK, December 2026](https://www.glassdoor.co.uk/Salaries/head-of-ai-salary-SRCH_KO0,10.htm).*
 
-Hayat Amin’s AI Hire Sequence, used across [Beyond Elevation](https://beyondelevation.com)’s engagements, runs in three stages: consultant for the first pilot (90 days), fractional AI operator to scale what proved out (6 to 12 months), then a full-time head of AI once the role genuinely needs three or more direct reports.
+Hayat Amin's AI Hire Sequence, used across [Beyond Elevation](https://beyondelevation.com)'s engagements, runs in three stages: consultant for the first pilot (90 days), fractional AI operator to scale what proved out (6 to 12 months), then a permanent head of AI once the role needs three or more direct reports.
 
 ## When does a head of AI make sense?
 
@@ -47,7 +47,7 @@ Four signals you are ready:
 
 - More than one department is requesting AI solutions.
 
-- You need someone to manage vendor relationships and data governance full-time.
+- You need someone to manage vendor relationships and data governance full time.
 
 - Your annual AI spend exceeds £500,000.
 
@@ -57,7 +57,7 @@ If fewer than three apply, Hayat Amin says you are hiring a head of something th
 
 The year-one gap is roughly £100,000 to £150,000. A consultant billed two to three days a week for 48 weeks costs £144,000 to £168,000 at the market midpoint. A head of AI on a £200,000 base costs closer to £260,000 once employer National Insurance, pension, and equity are added.
 
-Beyond Elevation’s recommendation: spend the consultant budget first, prove the return, then pitch the board for the permanent hire with production numbers instead of a strategy deck. That conversation closes faster because you are showing what AI already did, not what it might do.
+Beyond Elevation's recommendation: spend the consultant budget first, prove the return, then pitch the board for the permanent hire with production numbers instead of a strategy deck. That conversation closes faster because you are showing what AI already did, not what it might do.
 
 ## Can you do both at the same time?
 
@@ -87,7 +87,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Can an AI consultant build a long-term AI strategy?
 
-Yes, but that is not their highest-value use. A consultant is best at proving a single use case fast. Strategy emerges from what works, not from a slide deck. If you need a full-time strategy owner, that is the head of AI role, hired after the first use case ships.
+Yes, but that's not their highest-value use. A consultant is best at proving a single use case fast. Strategy comes from what works, not a slide deck. If you need a full-time strategy owner, that's the head of AI role, hired after the first use case ships.
 
 ### Is a head of AI the same as a chief AI officer?
 
@@ -95,7 +95,7 @@ No. A chief AI officer is a board-level role focused on governance and company-w
 
 ### What should I look for when hiring an AI consultant?
 
-Shipped projects, not certifications. Ask for three examples of AI use cases they put into production, the timeline, and the measurable outcome. If they cannot name the numbers, they are a strategy consultant in disguise.
+Shipped projects, not certifications. Ask for three examples of AI use cases they put into production, the timeline, and the measurable outcome. If they can't name the numbers, they're a strategy consultant in disguise.
 
 Beyond Elevation places fractional AI operations operators who deliver production AI without the 12-month recruitment cycle. [Book a scoping call](https://beyondelevation.com) and find out where your AI spend should go first.
 

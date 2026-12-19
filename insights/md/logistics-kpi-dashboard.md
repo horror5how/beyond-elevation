@@ -51,7 +51,7 @@ Your own figure, set against ATRI's $2.336. ATRI found costs without fuel rose 4
 
 ### 3. Empty miles, by truck
 
-Telematics already knows this. Samsara, for one, says its GPS collects location data every second. The number just never meets the load's revenue.
+Telematics already knows this. Samsara, for one, says its GPS collects location data every second. The number never meets the load's revenue.
 
 ### 4. Detention: logged, billed, collected
 
