@@ -711,5 +711,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AI consultant vs head of AI: which hire actually ships?](https://beyondelevation.com/insights/ai-consultant-vs-head-of-ai) — /insights/md/ai-consultant-vs-head-of-ai.md
 - [How to turn software licensing into recurring income in 2026](https://beyondelevation.com/insights/software-licensing-recurring-income-2026) — /insights/md/software-licensing-recurring-income-2026.md
 - [What Percentage of Patents Actually Make Money?](https://beyondelevation.com/insights/what-percentage-of-patents-make-money) — /insights/md/what-percentage-of-patents-make-money.md
+- [SaaS metrics dashboard: the 8 numbers a SaaS CEO should see live](https://beyondelevation.com/insights/saas-metrics-dashboard) — /insights/md/saas-metrics-dashboard.md
 
 > Full blog content available at /llms-full.txt

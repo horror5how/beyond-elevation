@@ -12462,3 +12462,34 @@ A single US utility patent costs $20,000 to $28,000 over its 20-year life once y
 StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney drafting and prosecution$5,000–$12,0003.5-year maintenance fee$2,1507.5-year maintenance fee$4,04011.5-year maintenance fee$8,280**Total over 20 years****$20,200–$28,470**Multiply that by every patent in your portfolio. Four patents generating no licensing revenue means $80,000 to $114,000 in 
 
 ---
+
+## SaaS metrics dashboard: the 8 numbers a SaaS CEO should see live
+
+URL: https://beyondelevation.com/insights/saas-metrics-dashboard
+
+A SaaS metrics dashboard should show a CEO 8 numbers every morning, led by MRR (monthly recurring revenue) and gross revenue retention, read live from billing, the CRM and the bank. On $3 million of ARR, each point of gross retention is $30,000 a year, so a month end report shows the leak weeks after it started.
+
+This is for the founder or COO of a US SaaS company past $1 million of ARR, whose Stripe, HubSpot and QuickBooks numbers only meet in a spreadsheet. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+
+## In short
+
+- The Aleph and Benchmarkit 2026 report puts median gross revenue retention at 84% and median net revenue retention at 102%, across 342 SaaS companies.
+
+- Stripe counts past due subscriptions in MRR and leaves metered usage out.
+
+- Vena's 2026 survey of 431 finance staff found only 42% have fully integrated, real-time links between planning tools and source systems.
+
+## What is one point of retention worth to my company?
+
+On $3 million of ARR, $30,000 a year. Aleph and Benchmarkit published on 1 June 2026, on 2025 data. SaaS Capital published on 24 April 2026.
+
+BenchmarkGross retentionNet retention
+
+Aleph and Benchmarkit, all companies, median84%102%
+Aleph and Benchmarkit, under $5M ARR, mediannot given94%
+Aleph and Benchmarkit, top quartilenot given110%
+SaaS Capital, bootstrapped $3M to $20M ARR, median91%103%
+
+At 84% gross retention you lose $480,000 of ARR a year. At 91% 
+
+---
