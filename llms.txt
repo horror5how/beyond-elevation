@@ -714,5 +714,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [SaaS metrics dashboard: the 8 numbers a SaaS CEO should see live](https://beyondelevation.com/insights/saas-metrics-dashboard) — /insights/md/saas-metrics-dashboard.md
 - [AI software valuation: what separates a 7x exit from a 25x exit](https://beyondelevation.com/insights/ai-software-valuation-2026) — /insights/md/ai-software-valuation-2026.md
 - [How does a fractional COO work? The 2-day engagement model explained](https://beyondelevation.com/insights/how-does-a-fractional-coo-work) — /insights/md/how-does-a-fractional-coo-work.md
+- [Fractional CFO hourly rate: £150 to £500 an hour in 2026, and when hourly is the wrong deal](https://beyondelevation.com/insights/fractional-cfo-hourly-rate) — /insights/md/fractional-cfo-hourly-rate.md
 
 > Full blog content available at /llms-full.txt
