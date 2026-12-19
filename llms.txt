@@ -713,5 +713,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [What Percentage of Patents Actually Make Money?](https://beyondelevation.com/insights/what-percentage-of-patents-make-money) — /insights/md/what-percentage-of-patents-make-money.md
 - [SaaS metrics dashboard: the 8 numbers a SaaS CEO should see live](https://beyondelevation.com/insights/saas-metrics-dashboard) — /insights/md/saas-metrics-dashboard.md
 - [AI software valuation: what separates a 7x exit from a 25x exit](https://beyondelevation.com/insights/ai-software-valuation-2026) — /insights/md/ai-software-valuation-2026.md
+- [How does a fractional COO work? The 2-day engagement model explained](https://beyondelevation.com/insights/how-does-a-fractional-coo-work) — /insights/md/how-does-a-fractional-coo-work.md
 
 > Full blog content available at /llms-full.txt
