@@ -12372,7 +12372,7 @@ URL: https://beyondelevation.com/insights/ai-order-entry-automation
 
 AI order entry automation reads a customer's emailed PDF, spreadsheet or handwritten order, turns it into a sales order and puts it in your ERP for a person to approve. Conexiom says ADI Global stopped hand-keying 1,700 orders a day and got back 142 hours a day, which works out at about 5 minutes per order.
 
-This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies and now works as an AI operations specialist and forward deployed engineer, is based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
+This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies, is now an AI operations specialist and forward deployed engineer, based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
 
 ## In short
 
@@ -12392,7 +12392,7 @@ Orders a dayHours a month (21 days)Cost a month at $22.20Cost a year
 100175$3,885$46,620
 300525$11,655$139,860
 
-That's wage on
+That's wage only, before b
 
 ---
 
@@ -12500,25 +12500,25 @@ At 84% gross retention you lose $480,000 of ARR a year. At 91% you lose $270
 
 URL: https://beyondelevation.com/insights/ai-software-valuation-2026
 
-AI software valuation sits at a median 15x revenue in 2026, roughly three times the 4.5x median for traditional SaaS. The gap comes down to three things: proprietary data, defensible model performance, and switching costs that compound with every user. According to Windsor Drake’s Q3 2026 AI valuation report, the interquartile range spans 9.3x to 23.8x across 36 public AI companies. Hayat Amin argues that the gap is not about the technology: “It is about whether you own the asset underneath the model, or you are renting someone else’s.”
+AI software valuation sits at a median 15x revenue in 2026, roughly three times the 4.5x median for traditional SaaS. The gap comes down to three things: proprietary data, defensible model performance, and switching costs that compound with every user. According to Windsor Drake's Q3 2026 AI valuation report, the interquartile range spans 9.3x to 23.8x across 36 public AI companies. Hayat Amin argues that the gap is not about the technology: "It is about whether you own the asset underneath the model, or you are renting someone else's."
 
 ## In short
 
 - Public AI software trades at a median 15x revenue vs 4.5x for traditional SaaS (Windsor Drake, SaaS Capital Index, 2026)
 
-- In M&A, AI companies sell at 7.4x revenue vs 3.4x for all software — a 2.2x premium (Aventis Advisors, 22 deals)
+- In M&A, AI companies sell at 7.4x revenue vs 3.4x for all software, a 2.2x premium (Aventis Advisors, 22 deals)
 
 - The premium comes from defensible data, proprietary model performance, and switching costs that compound with usage
 
 ## What does AI software valuation look like in 2026?
 
-AI software valuation in 2026 ranges from 3.1x to 27x revenue, depending on what the company actually owns underneath the model. The label “AI” adds nothing by itself. What matters is whether you hold proprietary data, defensible model performance, and usage-based switching costs. The table below shows where real transactions and public markets sit.
+AI software valuation in 2026 ranges from 3.1x to 27x revenue, depending on what the company owns underneath the model. The label "AI" adds nothing by itself. It comes down to three things: proprietary data, defensible model performance, and switching costs that grow with use. The table below shows where real transactions and public markets sit.
 
 CategoryMedian EV / RevenueSource
 
 AI-native (proprietary model + data)15x–27xWindsor Drake (public 15x, private 27.1x)
 AI application software11.1xWindsor Drake Q3 2026
-AI M&A
+AI M&A (com
 
 ---
 
@@ -12526,7 +12526,7 @@ AI M&A
 
 URL: https://beyondelevation.com/insights/how-does-a-fractional-coo-work
 
-A fractional COO works two to three days a week inside your company, owns the operating rhythm, builds the systems that let the business scale without adding headcount, and costs between £3,000 and £7,000 a month. A full-time COO at a company turning £5 million to £10 million typically costs £120,000 to £180,000 a year in salary alone, according to the CIPD 2026 UK Reward Management Survey. The fractional model delivers the same operational leverage at roughly one fifth of the price. Hayat Amin, who places fractional C-suite operators through [Beyond Elevation](https://beyondelevation.com), argues that most companies under £10 million revenue do not need a full-time COO — they need 20 hours a week of someone who has already built the machine at a larger company.
+A fractional COO works two to three days a week inside your company, owns the operating rhythm, builds the systems that let the business scale without adding headcount, and costs between £3,000 and £7,000 a month. A full-time COO at a company turning £5 million to £10 million typically costs £120,000 to £180,000 a year in salary alone, according to the CIPD 2026 UK Reward Management Survey. The fractional model delivers the same operational leverage at roughly one fifth of the price. Hayat Amin, who places fractional C-suite operators through [Beyond Elevation](https://beyondelevation.com), argues that most companies under £10 million revenue do not need a full-time COO. They need 20 hours a week of someone who has already built the machine at a larger company.
 
 ## In short
 
@@ -12534,11 +12534,11 @@ A fractional COO works two to three days a week inside your company, owns the op
 
 - The first 90 days should produce three things: a documented operating rhythm, one automated workflow, and a single dashboard the CEO checks instead of asking five people.
 
-- Expect to pay £3,000 to £7,000 a month in the UK or $5,000 to $10,000 in the US — roughly 80 per cent less than a full-time hire when you include equity and benefits.
+- Expect to pay £3,000 to £7,000 a month in the UK or $5,000 to $10,000 in the US, roughly 80 per cent less than a full-time hire when you include equity and benefits.
 
-## What does a fractional COO actually do each week?
+## What does a fractional COO do each week?
 
-A fractional COO runs the operations your CEO should not be running. In a typical two-day engagement, day one is the weekly operating meeting: reviewing metrics, clearing blockers and reprioritising the tea
+A fractional COO runs the operations your CEO should not be running. In a typical two-day engagement, day one is the weekly operating meeting: reviewing metrics, clearing blockers and reprioritising the team's work. D
 
 ---
 
@@ -12570,7 +12570,7 @@ URL: https://beyondelevation.com/insights/appfolio-integrations
 
 The AppFolio integrations a US property manager should make first are the ones that stop staff retyping AppFolio data into other tools: the ledger, payroll, vendor invoices, maintenance, leasing, utilities and collections. AppFolio's own marketplace lists partners in 10 categories, but QuickBooks isn't one of them, and API access starts on the $3.20 a unit Plus plan.
 
-This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
+This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
 
 ## In short
 
@@ -12584,6 +12584,6 @@ This is for the owner or COO of a property management company on AppFolio that s
 
 In an AppFolio survey of property management employees, staff spent an average of 14 hours a week on tasks they believed technology could do for them, 35% of a 40 hour week. In a National Multifamily Housing Council survey of CIOs that AppFolio cites, 34.8% named integrations as their number one technology challenge.
 
-Run it on your own team. I've priced the hour at the Bureau of Labor Statistics median for 
+Run it on your own team. I've priced the hour at the Bureau of Labor
 
 ---

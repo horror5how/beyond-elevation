@@ -25,13 +25,13 @@ Fractional CFO hourly rates in 2026 sit between £150 and £500 per hour in the 
 
 **Tier one: £150 to £250 per hour ($175 to $300).** This covers bookkeeping clean-up, month-end close support and basic management accounts. Suitable for pre-revenue companies or businesses under £1 million in revenue with straightforward finances.
 
-**Tier two: £250 to £375 per hour ($300 to $450).** Financial reporting, cash flow forecasting, board packs and fundraising preparation. Most Series A companies land here. At this tier the CFO builds your reporting stack, not just runs it.
+**Tier two: £250 to £375 per hour ($300 to $450).** Financial reporting, cash flow forecasting, board packs and fundraising preparation. Most Series A companies land here. At this tier the CFO builds your reporting stack rather than just running it.
 
 **Tier three: £375 to £500+ per hour ($450 to $600+).** Strategic work: M&A due diligence, exit preparation, investor negotiations and finance function design. These operators have closed deals and sat on boards. The premium buys judgment, not hours.
 
 ## Is a fractional CFO hourly rate cheaper than a monthly retainer?
 
-No. A monthly retainer almost always costs less than hourly billing for the same scope of work. A retainer of £4,000 a month buys roughly eight full days of operator time. At the mid-tier hourly rate of £300 per hour, eight days billed hourly would cost £19,200 — nearly five times the retainer price.
+No. A monthly retainer almost always costs less than hourly billing for the same scope of work. A retainer of £4,000 a month buys roughly eight full days of operator time. At the mid-tier hourly rate of £300 per hour, eight days billed hourly would cost £19,200, nearly five times the retainer price.
 
 The real cost difference is subtler than the maths. Hourly billing penalises the CFO for being efficient. If they fix your cash flow model in two hours instead of six, they earn less. A retainer aligns incentives: the CFO is paid to solve the problem, not stretch the clock.
 
@@ -41,9 +41,9 @@ Hayat Amin tells founders to ask one question before signing an hourly deal: doe
 
 A full-time CFO at a company turning £5 million to £10 million earns £120,000 to £200,000 a year before equity and benefits, according to the CIPD 2026 UK Reward Management Survey. Divide by 1,800 working hours and the effective hourly rate is £67 to £111.
 
-That looks cheaper than a fractional CFO at £300 an hour. But a company at this stage rarely needs 1,800 hours of CFO time a year. Most need 30 to 50 hours a month. At 40 hours on a £5,000 monthly retainer, the effective rate drops to £125 per hour — and you skip the £30,000 to £50,000 in National Insurance, pension, benefits and equity dilution that a full-time hire carries.
+That looks cheaper than a fractional CFO at £300 an hour. But a company at this stage rarely needs 1,800 hours of CFO time a year. Most need 30 to 50 hours a month. At 40 hours on a £5,000 monthly retainer, the effective rate drops to £125 per hour, and you skip the £30,000 to £50,000 in National Insurance, pension, benefits and equity dilution that a full-time hire carries.
 
-The break-even point sits at roughly three days a week. Below that threshold, fractional wins on cost. Above it, the conversation changes — and [what a fractional CFO delivers in the first 100 days](/insights/first-100-days-fractional-cfo/) often proves whether you need a full-time seat at all.
+The break-even point sits at roughly three days a week. Fractional wins on cost below that. Above it, the conversation changes, and [what a fractional CFO delivers in the first 100 days](/insights/first-100-days-fractional-cfo/) often settles whether you need a full-time seat.
 
 ## When should you stop paying a fractional CFO by the hour?
 
@@ -79,7 +79,7 @@ A monthly retainer at the tier that matches your company's stage. Tier one retai
 
 ### Do fractional CFOs charge for travel?
 
-Most fractional CFOs work remotely and do not charge travel. For on-site days, some add a day rate or expense reimbursement. Clarify this before signing — it should be in the engagement letter.
+Most fractional CFOs work remotely and do not charge travel. For on-site days, some add a day rate or expense reimbursement. Clarify this before signing, it should be in the engagement letter.
 
 ### Can I hire a fractional CFO for a one-off project?
 

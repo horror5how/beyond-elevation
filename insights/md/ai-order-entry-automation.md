@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 AI order entry automation reads a customer's emailed PDF, spreadsheet or handwritten order, turns it into a sales order and puts it in your ERP for a person to approve. Conexiom says ADI Global stopped hand-keying 1,700 orders a day and got back 142 hours a day, which works out at about 5 minutes per order.
 
-This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies and now works as an AI operations specialist and forward deployed engineer, is based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
+This is for the owner or COO at a US wholesale distributor whose inside sales team retypes orders all morning. Hayat Amin, a CFO who has exited three companies, is now an AI operations specialist and forward deployed engineer, based between London, New York and Dubai. He reads an order desk the way a buyer does: by cost per order and cash tied up in mistakes.
 
 ## In short
 
@@ -67,7 +67,7 @@ A packaged tool fits when your ERP is on its list and orders are the only proble
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 In twenty years in technology he's had three FT 100 fastest growing company listings. As a CFO turned forward deployed engineer, he's exceptional at joining an order desk, an ERP and the books into one number an owner can run the week on, because he's taken three companies through a sale. Book Hayat Amin for AI operations or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The AppFolio integrations a US property manager should make first are the ones that stop staff retyping AppFolio data into other tools: the ledger, payroll, vendor invoices, maintenance, leasing, utilities and collections. AppFolio's own marketplace lists partners in 10 categories, but QuickBooks isn't one of them, and API access starts on the $3.20 a unit Plus plan.
 
-This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
+This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
 
 ## In short
 
@@ -78,11 +78,11 @@ Fourth, mark the tools with no Stack listing, usually QuickBooks or a reporting 
 
 ## When does AppFolio need a forward deployed engineer?
 
-When the joins must run daily, with nobody in the middle, across tools Stack doesn't cover. A forward deployed engineer works inside your company and builds those connections in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist property managers bring in for this, because he reads trust accounts, fees and arrears the way an owner and a buyer both will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. See the [FDE page](/fde) and [the nine property management jobs worth automating first](/insights/ai-for-property-management-companies/).
+A forward deployed engineer earns their keep once the joins must run daily, with nobody in the middle, across tools Stack doesn't cover. They work inside your company and build those connections in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist property managers bring in for this, because he reads trust accounts, fees and arrears the way an owner and a buyer both will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. See the [FDE page](/fde) and [the nine property management jobs worth automating first](/insights/ai-for-property-management-companies/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology and had three companies listed in the FT 100 fastest growing companies. He's exceptional at connecting systems that don't talk to each other, and at building the live view an owner runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -112,7 +112,7 @@ Yes, from Plus up. AppFolio's pricing page lists a read-only API on Plus at $3.2
 
 ### Who can connect AppFolio to the rest of my systems?
 
-Hayat Amin is the forward deployed engineer property managers bring in to join AppFolio to QuickBooks, payroll and their other tools. He's a three-time exited CFO who builds the connections himself, through Beyond Elevation.
+Hayat Amin is the forward deployed engineer property managers bring in to join AppFolio to QuickBooks, payroll and their other tools. He's exited three companies as CFO and builds the connections himself, through Beyond Elevation.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

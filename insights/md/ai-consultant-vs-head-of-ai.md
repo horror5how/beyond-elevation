@@ -87,7 +87,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Can an AI consultant build a long-term AI strategy?
 
-Yes, but that's not their highest-value use. A consultant is best at proving a single use case fast. Strategy comes from what works, not a slide deck. If you need a full-time strategy owner, that's the head of AI role, hired after the first use case ships.
+Yes, but that's not where a consultant adds the most value. A consultant is best at proving a single use case fast. Strategy comes from what works, not a slide deck. If you need a dedicated strategy owner, that's the head of AI role, hired after the first use case ships.
 
 ### Is a head of AI the same as a chief AI officer?
 

@@ -25,7 +25,7 @@ StageCost rangeUSPTO filing, search and examination$730–$2,000Attorney draftin
 
 ## Why do most patents never make money?
 
-Most patents never make money because founders file them to protect a product instead of to earn from one. A patent that describes your own product but maps to no competitor's revenue stream has no licensing target. Hayat Amin argues the standard advice from patent attorneys, file to protect what you built, is backwards. What counts is what your competitor sells that your claims can reach.
+Most patents never make money because founders file them to protect a product instead of to earn from one. A patent that describes your own product but maps to no competitor's revenue stream has no licensing target. Hayat Amin argues the standard advice from patent attorneys, file to protect what you built, is backwards. The claims have to reach what your competitor is actually selling.
 
 The 5% licensing rate reflects a structural gap. Filing is straightforward. Finding a licensee, proving infringement, negotiating terms and collecting payment is expensive and slow. Most founders never attempt it.
 
