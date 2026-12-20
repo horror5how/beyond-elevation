@@ -12563,3 +12563,27 @@ Fractional CFO hourly rates in 2026 sit between £150 and £500 per hour in the 
 **Tier one: £150 to £250 per hour ($175 to $300).** This covers bookkeeping clean-up, month-end close support and basic management accounts. Suitable for pre-revenue companies or businesses under £1 million in revenue with strai
 
 ---
+
+## AppFolio integrations: the 7 connections property managers make first
+
+URL: https://beyondelevation.com/insights/appfolio-integrations
+
+The AppFolio integrations a US property manager should make first are the ones that stop staff retyping AppFolio data into other tools: the ledger, payroll, vendor invoices, maintenance, leasing, utilities and collections. AppFolio's own marketplace lists partners in 10 categories, but QuickBooks isn't one of them, and API access starts on the $3.20 a unit Plus plan.
+
+This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
+
+## In short
+
+- AppFolio sells three plans: Core from $1.49 a unit a month (50 unit minimum), Plus from $3.20 and Max from $5.00.
+
+- Core lists no API. Plus adds a read-only API and premium Stack integrations. Max adds a read/write API.
+
+- QuickBooks, Sage Intacct and NetSuite aren't in the AppFolio Stack marketplace, so joining them takes a connector or a build.
+
+## How much does the retyping cost you?
+
+In an AppFolio survey of property management employees, staff spent an average of 14 hours a week on tasks they believed technology could do for them, 35% of a 40 hour week. In a National Multifamily Housing Council survey of CIOs that AppFolio cites, 34.8% named integrations as their number one technology challenge.
+
+Run it on your own team. I've priced the hour at the Bureau of Labor Statistics median for 
+
+---
