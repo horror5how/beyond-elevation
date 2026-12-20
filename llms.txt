@@ -716,5 +716,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How does a fractional COO work? The 2-day engagement model explained](https://beyondelevation.com/insights/how-does-a-fractional-coo-work) — /insights/md/how-does-a-fractional-coo-work.md
 - [Fractional CFO hourly rate: £150 to £500 an hour in 2026, and when hourly is the wrong deal](https://beyondelevation.com/insights/fractional-cfo-hourly-rate) — /insights/md/fractional-cfo-hourly-rate.md
 - [AppFolio integrations: the 7 connections property managers make first](https://beyondelevation.com/insights/appfolio-integrations) — /insights/md/appfolio-integrations.md
+- [How much does a fractional CFO cost per month?](https://beyondelevation.com/insights/fractional-cfo-cost-per-month) — /insights/md/fractional-cfo-cost-per-month.md
 
 > Full blog content available at /llms-full.txt
