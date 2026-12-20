@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-19 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-20 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -62,33 +62,32 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1376 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1364 impressions, position 4.7)
 - alternative to plative (103 impressions, position 24.2)
-- derwent patent analytics (86 impressions, position 5.7)
-- derwent innovation pricing (85 impressions, position 7.3)
+- derwent patent analytics (85 impressions, position 5.8)
+- derwent innovation pricing (84 impressions, position 7.3)
+- ai startup valuation (80 impressions, position 5.9)
 - derwent data feeds (80 impressions, position 7.1)
-- ai startup valuation (76 impressions, position 5.5)
-- ai software valuation (74 impressions, position 15.2)
 - derwent patent analytics software (67 impressions, position 5.5)
-- ai company valuation (52 impressions, position 6.2)
+- ai company valuation (49 impressions, position 6.5)
 - best exit strategy for startups (49 impressions, position 13.6)
-- hayat amin (44 impressions, position 6.5)
+- hayat amin (43 impressions, position 6.6)
 - best novelty search tools (41 impressions, position 19.8)
-- ai startup valuations 2026 (40 impressions, position 5.9)
+- ai startup valuations 2026 (40 impressions, position 6.0)
 - ai impact on startup valuations (39 impressions, position 6.9)
-- compare chemical patent search tools for substance extraction and speed (38 impressions, position 7.6)
-- billion dollar build terms conditions ip ownership participants (30 impressions, position 8)
+- compare chemical patent search tools for substance extraction and speed (39 impressions, position 7.7)
+- enterprise patent software (30 impressions, position 27.3)
+- billion dollar build terms conditions ip ownership participants (28 impressions, position 7.6)
+- entreprise patent tool (28 impressions, position 16.1)
 - companies like clarivate (27 impressions, position 5.1)
-- derwent data analyzer (27 impressions, position 18.0)
-- entreprise patent tool (27 impressions, position 16.6)
-- ai valuation multiples (26 impressions, position 28.5)
+- consumer data assets (27 impressions, position 14.3)
+- derwent data analyzer (27 impressions, position 18.1)
 
 **D. Questions typed into Google**
 
 - how much does a fractional cfo charge
 - how much does a fractional cfo cost per month
 - what is a fractional chief financial officer
-- fractional cfo hourly rate
 - how much does a part time cfo cost
 - what is a part time cfo called
 - what is a part time cfo
@@ -96,7 +95,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how much do fractional executives get paid
 - what is a fractional unit
 - how much does a fractional coo charge
-- how does a fractional coo work
 - how much does a company valuation cost
 - how much does a business valuation cost uk
 - earnings multiple vs pe ratio
@@ -110,22 +108,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- google ai (GB, 500+ searches)
-- heat vs clippers (GB, 100+ searches)
-- college football (GB, 100+ searches)
-- monkey (GB, 100+ searches)
-- travis head (GB, 200+ searches)
-- mls (GB, 200+ searches)
-- state pension (GB, 1000+ searches)
-- timberwolves vs lakers (GB, 1000+ searches)
-- simu liu (US, 500+ searches)
-- who won? (US, 1000+ searches)
+- cooper flagg (GB, 500+ searches)
+- stock market today (GB, 200+ searches)
+- free spins no deposit (GB, 100+ searches)
+- government migrant crime data (GB, 1000+ searches)
+- james marsden (GB, 100+ searches)
+- nuggets vs lakers (GB, 1000+ searches)
+- car (GB, 200+ searches)
+- aew worlds end 2026 (GB, 200+ searches)
+- howard lutnick (US, 2000+ searches)
+- san jose sharks (US, 1000+ searches)
+- dinghy (US, 500+ searches)
 - 내일 날씨 (US, 500+ searches)
-- marvel secret wars release date (US, 500+ searches)
-- matt weiner (US, 200+ searches)
-- kagurabachi (US, 200+ searches)
-- ryan gauld (US, 200+ searches)
-- the middle (US, 200+ searches)
+- deadpool (US, 500+ searches)
+- miami coach (US, 200+ searches)
+- miami head coach (US, 500+ searches)
+- dampier (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
