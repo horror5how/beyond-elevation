@@ -12640,3 +12640,32 @@ Most patent owners fail because they treat licensing as sales rather than positi
 Hayat Amin argues the sequence matters more than the pitch: position the patent commercially first, then approach. When a target company sees a published licensing program — with rates, claim char
 
 ---
+
+## Is Your IP Worth Licensing? The 5-Question Test That Answers in 20 Minutes
+
+URL: https://beyondelevation.com/insights/is-your-ip-worth-licensing
+
+Most patents are not worth licensing. Industry benchmarks consistently show that fewer than 5% of patents generate meaningful licensing revenue. The difference between that 5% and the other 95% is not legal strength—it is commercial demand. Hayat Amin argues that a 20-minute diagnostic, not a six-month legal review, is the fastest way to find out if yours qualifies.
+
+## In short
+
+- Fewer than 5% of patents generate licensing revenue. The difference is commercial demand, not legal strength.
+
+- Hayat Amin’s IP Licensing Readiness Test scores your portfolio on 5 axes in under 20 minutes.
+
+- A score of 4 or 5 means licensing is worth pursuing. Below 3, fix the gaps first or redirect the budget.
+
+## What makes IP worth licensing?
+
+IP is worth licensing when a rational business would rather pay you a recurring fee than design around your claims. That means your patent, trade secret or dataset solves a problem that enough buyers face, and the workaround costs more than the licence.
+
+Hayat Amin built a 5-question diagnostic—the **IP Licensing Readiness Test**—that Beyond Elevation runs on every new client portfolio. Score each question 0 or 1.
+
+#QuestionScore 1 if
+
+1Does the IP cover a function buyers already pay for?At least 3 companies sell products that use the same function
+2Is the workaround expensive?Redesigning around costs more than 18 months of a reasonable royalty
+3Are the claims or data specific enough to enforce?A claim chart maps to a commercial product in under 2 hours
+
+
+---

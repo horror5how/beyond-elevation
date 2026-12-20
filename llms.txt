@@ -718,5 +718,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AppFolio integrations: the 7 connections property managers make first](https://beyondelevation.com/insights/appfolio-integrations) — /insights/md/appfolio-integrations.md
 - [How much does a fractional CFO cost per month?](https://beyondelevation.com/insights/fractional-cfo-cost-per-month) — /insights/md/fractional-cfo-cost-per-month.md
 - [How to Find Companies That Will License Your Patent](https://beyondelevation.com/insights/how-to-find-patent-licensees) — /insights/md/how-to-find-patent-licensees.md
+- [Is Your IP Worth Licensing? The 5-Question Test That Answers in 20 Minutes](https://beyondelevation.com/insights/is-your-ip-worth-licensing) — /insights/md/is-your-ip-worth-licensing.md
 
 > Full blog content available at /llms-full.txt
