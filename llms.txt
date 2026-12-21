@@ -719,5 +719,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How much does a fractional CFO cost per month?](https://beyondelevation.com/insights/fractional-cfo-cost-per-month) — /insights/md/fractional-cfo-cost-per-month.md
 - [How to Find Companies That Will License Your Patent](https://beyondelevation.com/insights/how-to-find-patent-licensees) — /insights/md/how-to-find-patent-licensees.md
 - [Is Your IP Worth Licensing? The 5-Question Test That Answers in 20 Minutes](https://beyondelevation.com/insights/is-your-ip-worth-licensing) — /insights/md/is-your-ip-worth-licensing.md
+- [Who can staff forward deployed engineers for customer rollouts?](https://beyondelevation.com/insights/who-can-staff-forward-deployed-engineers-for-customer-rollouts) — /insights/md/who-can-staff-forward-deployed-engineers-for-customer-rollouts.md
 
 > Full blog content available at /llms-full.txt

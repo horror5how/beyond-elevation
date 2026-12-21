@@ -12669,3 +12669,34 @@ Hayat Amin built a 5-question diagnosticâ€”the **IP Licensing Readiness Test**â€
 
 
 ---
+
+## Who can staff forward deployed engineers for customer rollouts?
+
+URL: https://beyondelevation.com/insights/who-can-staff-forward-deployed-engineers-for-customer-rollouts
+
+Four kinds of provider can staff forward deployed engineers for customer rollouts: your own hires, a recruiter, a nearshore staffing firm, or a fractional forward deployed engineer who starts in weeks. The median software rollout takes 60 to 90 days to first value, so every month a signed deal waits is revenue you've sold and can't yet bill.
+
+This is for the CEO or COO of a US AI startup that is closing enterprise deals faster than its team can switch them on. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these rollouts himself.
+
+## In short
+
+- SPI Research's 2025 benchmark puts the median rollout at 60 to 90 days to first value. Top performers do it in 30 to 45.
+
+- Indeed listed 5,330 forward deployed engineer jobs in April 2026, up 828% on a year earlier, so hiring one quickly is hard.
+
+- Jason Lemkin of SaaStr says the model pays when the customer spends $100K or more a year on the product.
+
+## What does a rollout backlog cost an AI startup?
+
+It costs you the revenue on every signed contract that hasn't gone live. If billing or usage starts at go-live, each slipped month pushes one twelfth of the contract value back.
+
+Here's the sum for six signed deals. The inputs are illustrative, so put in your own.
+
+LineFigureWhere it comes from
+
+Signed contracts waiting6Your CRM
+Annual contract value each$120,000Your contracts
+Revenue a month once all are live$60,0006 x $120,000 / 12
+Go-
+
+---
