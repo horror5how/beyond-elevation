@@ -721,5 +721,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Is Your IP Worth Licensing? The 5-Question Test That Answers in 20 Minutes](https://beyondelevation.com/insights/is-your-ip-worth-licensing) — /insights/md/is-your-ip-worth-licensing.md
 - [Who can staff forward deployed engineers for customer rollouts?](https://beyondelevation.com/insights/who-can-staff-forward-deployed-engineers-for-customer-rollouts) — /insights/md/who-can-staff-forward-deployed-engineers-for-customer-rollouts.md
 - [Earnings vs multiple expansion: which one doubles your exit price faster?](https://beyondelevation.com/insights/earnings-vs-multiple-expansion) — /insights/md/earnings-vs-multiple-expansion.md
+- [Lump sum vs running royalty: which patent licensing deal pays more?](https://beyondelevation.com/insights/lump-sum-vs-running-royalty-patent-licensing) — /insights/md/lump-sum-vs-running-royalty-patent-licensing.md
 
 > Full blog content available at /llms-full.txt

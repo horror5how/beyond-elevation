@@ -12724,3 +12724,27 @@ ScenarioEBITDAMultipleExit valueToday£2M6x£12MEarnings growth only (+50%)£3M6
 Growing EBITDA by 50 percent adds £6 million. Expanding the multiple by 4 points adds £8 million. Stack them and the exit jumps from £12 million to £30 million — a 150 p
 
 ---
+
+## Lump sum vs running royalty: which patent licensing deal pays more?
+
+URL: https://beyondelevation.com/insights/lump-sum-vs-running-royalty-patent-licensing
+
+A running royalty pays more than a lump sum in most patent licensing deals that last three years or longer. On a patent generating £500,000 a year in royalties, a typical lump-sum discount of 40 to 60 percent means the licensor leaves £750,000 to £1.5 million on the table over five years, according to the ktMINE 2025 Royalty Rate and Licensing Transactions Database.
+
+Hayat Amin, who structured the Position Imaging 66-patent licensing programme into eight figures of recurring royalty revenue, argues the choice between lump sum and running royalty is the single highest-leverage decision in any patent licensing deal. Get it wrong and no royalty rate, however generous, compensates.
+
+## In short
+
+- A running royalty ties your income to the licensee's sales. A lump sum pays once, upfront, at a steep discount.
+
+- Running royalties win on total payout when the deal lasts three-plus years and the licensee grows.
+
+- A lump sum wins when the licensee is small, the market is uncertain or you need cash now to fund filing or litigation.
+
+## How do the two structures compare on a real patent?
+
+The table below is the comparison Hayat Amin's Royalty Stack Framework runs on every Beyond Elevation client deal. It shows the five-year payout on a patent licensed to a company doing £10 million in revenue, at a 5 percent royalty rate, with 10 percent annual licensee revenue growth. The lump sum uses a 50 percent net-present-value discount, the midpoint of the standard 40 to 60 percent range.
+
+Struc
+
+---
