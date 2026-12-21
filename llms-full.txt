@@ -12698,3 +12698,29 @@ Annual contract value each$120,000Your contracts
 Revenue a month once all are live$60,0006 
 
 ---
+
+## Earnings vs multiple expansion: which one doubles your exit price faster?
+
+URL: https://beyondelevation.com/insights/earnings-vs-multiple-expansion
+
+Earnings growth adds to your exit price linearly. Multiple expansion multiplies it. A company doing £2 million in EBITDA at a 6x multiple is worth £12 million. Push that multiple to 10x and the same company exits at £20 million — a 67 percent jump with zero extra profit. Most founders spend years on one lever and ignore the other.
+
+**Hayat Amin** reminds founders that acquirers price two things: how much the business earns and how hard it is to replace. Earnings growth is the first. The multiple is the second. The founders who understand both levers build companies that sell for more than their revenue alone would suggest.
+
+## In short
+
+- Earnings growth means selling more or spending less. Multiple expansion means buyers paying more per pound of profit.
+
+- A 1-point increase in your multiple on £2 million EBITDA adds £2 million to your exit price.
+
+- Defensible IP, recurring revenue and clean financials are the three fastest routes to a higher multiple.
+
+## How does the maths actually work?
+
+Your exit price is a simple equation: earnings times a multiple. The table below shows what happens when you move each lever on a company doing £2 million in EBITDA.
+
+ScenarioEBITDAMultipleExit valueToday£2M6x£12MEarnings growth only (+50%)£3M6x£18MMultiple expansion only (+4 pts)£2M10x£20MBoth levers together£3M10x£30M
+
+Growing EBITDA by 50 percent adds £6 million. Expanding the multiple by 4 points adds £8 million. Stack them and the exit jumps from £12 million to £30 million — a 150 p
+
+---
