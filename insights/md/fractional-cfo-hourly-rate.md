@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Fractional CFO hourly rate: £150 to £500 an hour in 2026, and when hourly is the wrong deal
 
-A fractional CFO charges between £150 and £500 an hour in 2026, or $175 to $600 in the US. The range depends on seniority, scope and geography. But here is the number most founders miss: experienced fractional CFOs rarely bill hourly. Hayat Amin, who places fractional C-suite operators through [Beyond Elevation](https://beyondelevation.com), argues that hourly billing is the first sign a CFO is selling time instead of outcomes.
+A fractional CFO charges between £150 and £500 an hour in 2026, or $175 to $600 in the US. The range depends on seniority, scope and geography. But here's the catch most founders miss: experienced fractional CFOs rarely bill hourly. Hayat Amin, who places fractional C-suite operators through [Beyond Elevation](https://beyondelevation.com), argues that hourly billing is the first sign a CFO is selling time instead of outcomes.
 
 ## In short
 
@@ -37,13 +37,13 @@ The real cost difference is subtler than the maths. Hourly billing penalises the
 
 Hayat Amin tells founders to ask one question before signing an hourly deal: does this person get paid more when the work takes longer? If yes, the pricing structure is broken.
 
-## How does the fractional CFO hourly rate compare to a full-time CFO salary?
+## How does the fractional CFO hourly rate compare to a permanent CFO salary?
 
-A full-time CFO at a company turning £5 million to £10 million earns £120,000 to £200,000 a year before equity and benefits, according to the CIPD 2026 UK Reward Management Survey. Divide by 1,800 working hours and the effective hourly rate is £67 to £111.
+A permanent CFO at a company turning £5 million to £10 million earns £120,000 to £200,000 a year before equity and benefits, according to the CIPD 2026 UK Reward Management Survey. Divide by 1,800 working hours and the effective hourly rate is £67 to £111.
 
-That looks cheaper than a fractional CFO at £300 an hour. But a company at this stage rarely needs 1,800 hours of CFO time a year. Most need 30 to 50 hours a month. At 40 hours on a £5,000 monthly retainer, the effective rate drops to £125 per hour, and you skip the £30,000 to £50,000 in National Insurance, pension, benefits and equity dilution that a full-time hire carries.
+That looks cheaper than a fractional CFO at £300 an hour. But a company at this stage rarely needs 1,800 hours of CFO time a year. Most need 30 to 50 hours a month. At 40 hours on a £5,000 monthly retainer, the effective rate drops to £125 per hour, and you skip the £30,000 to £50,000 in National Insurance, pension, benefits and equity dilution that a permanent hire carries.
 
-The break-even point sits at roughly three days a week. Fractional wins on cost below that. Above it, the conversation changes, and [what a fractional CFO delivers in the first 100 days](/insights/first-100-days-fractional-cfo/) often settles whether you need a full-time seat.
+The break-even point sits at roughly three days a week. Fractional wins on cost below that. Above it, the conversation changes, and [what a fractional CFO delivers in the first 100 days](/insights/first-100-days-fractional-cfo/) often settles whether you need a permanent seat.
 
 ## When should you stop paying a fractional CFO by the hour?
 

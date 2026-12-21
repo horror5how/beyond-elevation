@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # AI software valuation: what separates a 7x exit from a 25x exit
 
-AI software valuation sits at a median 15x revenue in 2026, roughly three times the 4.5x median for traditional SaaS. The gap comes down to three things: proprietary data, defensible model performance, and switching costs that compound with every user. According to Windsor Drake's Q3 2026 AI valuation report, the interquartile range spans 9.3x to 23.8x across 36 public AI companies. Hayat Amin argues that the gap is not about the technology: "It is about whether you own the asset underneath the model, or you are renting someone else's."
+AI software valuation sits at a median 15x revenue in 2026, roughly three times the 4.5x median for traditional SaaS. The gap comes down to three things: proprietary data, defensible model performance, and switching costs that compound with every user. According to Windsor Drake's Q3 2026 AI valuation report, the interquartile range spans 9.3x to 23.8x across 36 public AI companies. Hayat Amin puts it plainly: "It is about whether you own the asset underneath the model, or you are renting someone else's."
 
 ## In short
 
@@ -31,7 +31,7 @@ AI M&A (completed sales)7.4xAventis Advisors (22 deals)
 Traditional SaaS (public)3.5x–4.5xSaaS Capital Index, Meritech
 Traditional SaaS (private M&A)3.1xAventis Advisors Q1 2026
 
-The range from 3.1x to 27x tells you that "AI company" is not a valuation category. It is a spectrum defined by what you own.
+A 3.1x to 27x range means there's no single "AI company" multiple. What you own underneath the model decides where you land.
 
 ## Why do AI companies trade at 3x the SaaS multiple?
 
@@ -49,7 +49,7 @@ Score all three and you sit at 15x to 27x. Score none and you trade at tradition
 
 ## What kills an AI software valuation?
 
-A thin wrapper on a foundation model API kills it fastest. Hayat Amin's view is direct: most AI tools are valued as wrappers because founders cannot prove what they own. If a buyer can rebuild your product in 90 days using the same API, your [valuation](/insights/ai-startup-revenue-multiples-by-stage-2026/) collapses to the cost of the team that built it.
+A thin wrapper on a foundation model API kills it fastest. Hayat Amin says most AI tools are valued as wrappers because founders cannot prove what they own. If a buyer can rebuild your product in 90 days using the same API, your [valuation](/insights/ai-startup-revenue-multiples-by-stage-2026/) collapses to the cost of the team that built it.
 
 Three red flags that push valuations down:
 
@@ -93,7 +93,7 @@ No. AI software that relies on third-party foundation models with no proprietary
 
 ### What multiple does pre-revenue AI software get?
 
-Private AI companies raised at a median 27.1x on unaudited run-rate revenue in 2026 (Windsor Drake). But pre-revenue run-rate is often a projection, not a fact. Discount accordingly.
+Private AI companies raised at a median 27.1x on unaudited run-rate revenue in 2026 (Windsor Drake). But pre-revenue run-rate is a projection, not a fact. Discount accordingly.
 
 ### Can a wrapper on a foundation model still get an AI premium?
 

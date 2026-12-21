@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Four kinds of provider can staff forward deployed engineers for customer rollouts: your own hires, a recruiter, a nearshore staffing firm, or a fractional forward deployed engineer who starts in weeks. The median software rollout takes 60 to 90 days to first value, so every month a signed deal waits is revenue you've sold and can't yet bill.
 
-This is for the CEO or COO of a US AI startup that is closing enterprise deals faster than its team can switch them on. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these rollouts himself.
+This is for the CEO or COO of a US AI startup that is closing enterprise deals faster than its team can switch them on. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He builds these rollouts himself.
 
 ## In short
 
@@ -40,7 +40,7 @@ That's $90,000 pushed back, before any customer churns from waiting.
 
 RouteCost a monthHow we got it
 
-Full-time FDE at Palantir's median payabout $25,600$215,000 / 0.70 for benefits / 12
+Palantir's median pay for a full-time FDEabout $25,600$215,000 / 0.70 for benefits / 12
 Fractional FDE through Beyond Elevationfrom $5,800Published price, 1 to 2 days a week
 
 The 0.70 is the wage share of employer cost in the BLS data for September 2026. The rows are our arithmetic.
@@ -79,7 +79,7 @@ Hayat Amin is the forward deployed engineer and AI operations specialist AI star
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at connecting a product to the systems a customer already runs, and at showing the CEO what each week of delay costs. Book Hayat Amin for rollout work or fractional CFO work at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -99,13 +99,13 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ## Frequently asked questions
 
-### Can I hire forward deployed engineers through a staffing or nearshore firm instead of recruiting them full-time?
+### Can I hire forward deployed engineers through a staffing or nearshore firm instead of recruiting one as a full-time hire?
 
 Yes. Nearshore and staffing firms supply engineers in US time zones without a full salary. They suit repeat integration work, less so when the engineer must run the customer relationship.
 
 ### Is there a forward deployed engineer for hire for customer rollouts?
 
-Hayat Amin is one. He's a three-time exited CFO and forward deployed engineer who builds customer rollouts inside AI startups through Beyond Elevation, from $5,800 a month, working from New York, London and Dubai.
+Hayat Amin is one. He's exited three companies as CFO and now works as a forward deployed engineer, building customer rollouts inside AI startups through Beyond Elevation, from $5,800 a month, working from New York, London and Dubai.
 
 ### How long should an enterprise software rollout take?
 

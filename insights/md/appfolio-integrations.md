@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The AppFolio integrations a US property manager should make first are the ones that stop staff retyping AppFolio data into other tools: the ledger, payroll, vendor invoices, maintenance, leasing, utilities and collections. AppFolio's own marketplace lists partners in 10 categories, but QuickBooks isn't one of them, and API access starts on the $3.20 a unit Plus plan.
 
-This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
+This is for the owner or COO of a property management company on AppFolio that still moves numbers by hand. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations, based between London, New York and Dubai. Every fact below was read on the named source on 20 December 2026.
 
 ## In short
 
@@ -82,7 +82,7 @@ A forward deployed engineer earns their keep once the joins must run daily, with
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology and had three companies listed in the FT 100 fastest growing companies. He's exceptional at connecting systems that don't talk to each other, and at building the live view an owner runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

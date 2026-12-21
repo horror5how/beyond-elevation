@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How much does a fractional CFO cost per month?
 
-A fractional CFO costs between £2,000 and £8,000 per month in 2026. According to FD Capital's 2026 UK rate survey, day rates run £600 to £1,200, so the monthly figure depends on days committed. For a tech company at £5 million to £10 million in revenue — the stage where this question comes up most — the working range is £4,000 to £6,000 a month for two to three days a week. Hayat Amin, who places fractional CFOs through [Beyond Elevation](https://beyondelevation.com), argues that founders fixate on the monthly number when the real question is what the CFO ships in the first 90 days.
+A fractional CFO costs between £2,000 and £8,000 per month in 2026. According to FD Capital's 2026 UK rate survey, day rates run £600 to £1,200, so the monthly figure depends on days committed. For a tech company at £5 million to £10 million in revenue, the stage where this question comes up most, the working range is £4,000 to £6,000 a month for two to three days a week. Hayat Amin, who places fractional CFOs through [Beyond Elevation](https://beyondelevation.com), argues that founders fixate on the monthly number when the real question is what the CFO ships in the first 90 days.
 
 ## In short
 
@@ -38,7 +38,7 @@ In the US, convert to roughly $3,000 to $10,000 per month. London runs 15 to 25 
 
 A retainer almost always works out cheaper per hour than ad-hoc day rates, because the CFO commits a fixed number of days and prices the certainty into the deal. Hayat Amin says the retainer also forces a better outcome: a CFO on a day rate tends to show up, answer questions, and leave. A CFO on a monthly retainer owns the function.
 
-The difference matters most between £5 million and £10 million. At that stage the CFO is not just closing the books. They are rebuilding the reporting, running the board pack, and preparing the numbers for a raise or an exit. That work does not fit into a day rate. For a full breakdown of hourly pricing, see [fractional CFO hourly rates in 2026](/insights/fractional-cfo-hourly-rate/).
+The difference matters most between £5 million and £10 million. At that stage the CFO closes the books, but also rebuilds the reporting, runs the board pack, and prepares the numbers for a raise or an exit. That work does not fit into a day rate. For a full breakdown of hourly pricing, see [fractional CFO hourly rates in 2026](/insights/fractional-cfo-hourly-rate/).
 
 ## When does the monthly spend pay for itself?
 
@@ -54,9 +54,9 @@ At the £5 million to £10 million mark, typical wins include:
 
 If the CFO costs £5,000 a month and finds a single unclaimed credit worth more than the quarterly retainer, the hire paid for itself before the first board meeting.
 
-## How does the cost compare to a full-time CFO?
+## How does the cost compare to a CFO on the payroll?
 
-A full-time CFO at this stage costs three to four times more once you add salary, pension, bonus, employer National Insurance, and equity. Hayat Amin reminds founders that a company at £5 million to £10 million needs a CFO's judgement three days a week, not their presence five days a week. The fractional model delivers the same strategic output at a fraction of the total cost. For a side-by-side breakdown, see [fractional CFO vs full-time CFO](/insights/fractional-cfo-vs-full-time-cfo-2026/).
+A CFO on the payroll at this stage costs three to four times more once you add salary, pension, bonus, employer National Insurance, and equity. Hayat Amin reminds founders that a company at £5 million to £10 million needs a CFO's judgement three days a week, not their presence five days a week. The fractional model delivers the same strategic output at a fraction of the total cost. For a side-by-side breakdown, see [fractional CFO vs full-time CFO](/insights/fractional-cfo-vs-full-time-cfo-2026/).
 
 
 
@@ -74,7 +74,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Can I hire a fractional CFO for less than £2,000 a month?
 
-Yes, but below £2,000 you are usually getting a part-time bookkeeper or controller with a CFO title. A fractional CFO with exit experience, investor fluency, and board-level reporting starts at £2,000 minimum for one day a week.
+Yes, but below £2,000 you are usually getting a bookkeeper or controller working a few hours a week with a CFO title attached. A fractional CFO with exit experience, investor fluency, and board-level reporting starts at £2,000 minimum for one day a week.
 
 ### Do fractional CFOs charge VAT on top of the monthly retainer?
 
@@ -82,9 +82,9 @@ Most UK fractional CFOs are VAT-registered, so expect 20 per cent on top of the 
 
 ### How long does a typical fractional CFO engagement last?
 
-Between 12 and 24 months. Some companies scale up to a full-time hire past £10 million. Others keep the fractional model permanently because the cost-to-output ratio never stops making sense.
+Between 12 and 24 months. Some companies scale up to a permanent hire past £10 million. Others keep the fractional model for good because the cost-to-output ratio never stops making sense.
 
-Hayat Amin places fractional CFOs, Chief IP Officers, and AI Operations leads through [Beyond Elevation](https://beyondelevation.com). If your company is between £5 million and £10 million and the finance function still runs on a part-time accountant, [book a call](https://beyondelevation.com).
+Hayat Amin places fractional CFOs, Chief IP Officers, and AI Operations leads through [Beyond Elevation](https://beyondelevation.com). If your company is between £5 million and £10 million and the finance function still runs on an accountant brought in for a few hours a week, [book a call](https://beyondelevation.com).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

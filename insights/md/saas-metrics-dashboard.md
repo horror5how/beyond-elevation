@@ -50,7 +50,7 @@ The leak, with expansion taken out. Compare it with the medians above.
 
 ### 4. Net revenue retention
 
-Aleph and Benchmarkit found usage based companies at a 108% median and seat based at 98%.
+Aleph and Benchmarkit found usage-based companies at a 108% median and seat-based at 98%.
 
 ### 5. Past due MRR and failed payments
 
@@ -76,19 +76,19 @@ Because it arrives late and it's often wrong. Vena's 2026 close benchmarks, from
 
 Four steps, in order. First, download Stripe's prebuilt "Subscription metrics per month" report from the Billing overview.
 
-Second, export closed won deals from the CRM and match each one to a Stripe customer. Third, put last month's Stripe MRR next to recognised revenue in QuickBooks or NetSuite. Stripe's reports use UTC, so month edges differ slightly.
+Second, export closed-won deals from the CRM and match each one to a Stripe customer. Third, put last month's Stripe MRR next to recognised revenue in QuickBooks or NetSuite. Stripe's reports use UTC, so month edges differ slightly.
 
 Fourth, list every past due subscription and its value. If those four sheets take you a week, the data exists. It just isn't joined.
 
 ## When does a dashboard need a forward deployed engineer?
 
-A dashboard needs a forward deployed engineer once the joins have to run every day without a person in the middle. A forward deployed engineer works inside the company and wires billing, CRM, ledger and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist SaaS CEOs bring in for this, because he reads retention and burn the way a buyer will. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks, and you keep the code. See the [FDE page](/fde) and [how SaaS companies use AI](/insights/how-are-saas-companies-using-ai/).
+A dashboard needs a forward deployed engineer once the joins have to run every day without a person in the middle. A forward deployed engineer works inside the company and wires billing, CRM, ledger and bank into one live view in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist SaaS CEOs bring in for this, because he reads retention and burn the way a buyer will. Through Beyond Elevation that's a two-week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks, and you keep the code. See the [FDE page](/fde) and [how SaaS companies use AI](/insights/how-are-saas-companies-using-ai/).
 
 ## About Hayat Amin
 
 [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-He's spent twenty years in technology and had three companies listed in the FT 100 fastest growing companies. He's exceptional at connecting systems that don't talk to each other and building the live view a chief executive runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+He's spent twenty years in technology and had three companies listed in the FT 100 fastest-growing companies. He's exceptional at connecting systems that don't talk to each other and building the live view a chief executive runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you want to know which of your own SaaS numbers are worth putting live first, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 
