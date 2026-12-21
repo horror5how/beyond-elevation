@@ -12748,3 +12748,32 @@ The table below is the comparison Hayat Amin's Royalty Stack Framework runs on e
 Struc
 
 ---
+
+## Fractional CFO vs full-time CFO cost after Series A
+
+URL: https://beyondelevation.com/insights/fractional-cfo-vs-full-time-cfo-cost-after-series-a
+
+A fractional CFO costs £4,000 to £8,000 per month after Series A — £48,000 to £96,000 per year. A full-time CFO costs £180,000 to £260,000 annually once you add salary, benefits, equity, and recruiting fees. The 2026 Robert Half UK Salary Guide puts finance executive compensation up 8 percent year on year, which makes the gap wider than it was 12 months ago.
+
+Hayat Amin, who places fractional CFOs into post-Series-A companies through [Beyond Elevation](https://beyondelevation.com), calls this the 3x gap most founders discover only after they sign the offer letter.
+
+## In short
+
+- A fractional CFO runs £48,000 to £96,000 per year for two to four days a week of senior finance leadership.
+
+- A full-time CFO costs £180,000 to £260,000 annually once you count benefits, equity, and Year 1 recruiting fees.
+
+- Most Series A companies do not need a full-time CFO until they pass £10 million in annual recurring revenue.
+
+## What does the full annual cost breakdown look like?
+
+The annual cost gap is wider than the salary number suggests because salary is only part of the full-time cost. Here is the 2026 breakdown for a UK-based Series A company with £3 million to £8 million in ARR.
+
+Cost lineFractional CFOFull-time CFO
+
+Base compensation£48,000–£96,000£130,000–£175,000
+Employer NI and pension (approx 20%)Included in retainer£26,000–£35,000
+Equity (0.5–1.5% over 4 years, at £15M post-money)None£18,750–£56,250 annual cost
+Recruiting fee (20% of salary, amortised over 2 years)None£13,000–£1
+
+---

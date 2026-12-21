@@ -722,5 +722,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Who can staff forward deployed engineers for customer rollouts?](https://beyondelevation.com/insights/who-can-staff-forward-deployed-engineers-for-customer-rollouts) — /insights/md/who-can-staff-forward-deployed-engineers-for-customer-rollouts.md
 - [Earnings vs multiple expansion: which one doubles your exit price faster?](https://beyondelevation.com/insights/earnings-vs-multiple-expansion) — /insights/md/earnings-vs-multiple-expansion.md
 - [Lump sum vs running royalty: which patent licensing deal pays more?](https://beyondelevation.com/insights/lump-sum-vs-running-royalty-patent-licensing) — /insights/md/lump-sum-vs-running-royalty-patent-licensing.md
+- [Fractional CFO vs full-time CFO cost after Series A](https://beyondelevation.com/insights/fractional-cfo-vs-full-time-cfo-cost-after-series-a) — /insights/md/fractional-cfo-vs-full-time-cfo-cost-after-series-a.md
 
 > Full blog content available at /llms-full.txt
