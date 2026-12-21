@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-20 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-21 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,16 +36,12 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- what revenue multiple do ai startups get at series b (number to carry: multiples table by stage; predicted from buyer signals)
-- fractional cfo vs full time cfo cost after series a (number to carry: monthly cost comparison; predicted from buyer signals)
-
-*tech company at £5m to £10m revenue*
-
-- how much does a fractional cfo cost per month (number to carry: monthly cost range; typed into Google)
+- what revenue multiple do ai startups get at series b (number to carry: multiples table by stage and sector; predicted from buyer signals)
+- fractional cfo vs full time cfo cost after series a (number to carry: annual cost comparison sum; predicted from buyer signals)
 
 *company that wants an AI operations expert*
 
-- why do ai pilots fail to reach production (number to carry: failure rate and causes; typed into Google)
+- why do ai pilots fail to reach production (number to carry: failure rate and causes table; typed into Google)
 
 **B. Posts read before a booking (last 120 days)**
 
@@ -62,44 +58,43 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1364 impressions, position 4.7)
-- alternative to plative (103 impressions, position 24.2)
+- 2026 dataset template software licensing recurring income market opportunity (1355 impressions, position 4.7)
+- alternative to plative (102 impressions, position 24.2)
 - derwent patent analytics (85 impressions, position 5.8)
-- derwent innovation pricing (84 impressions, position 7.3)
-- ai startup valuation (80 impressions, position 5.9)
-- derwent data feeds (80 impressions, position 7.1)
-- derwent patent analytics software (67 impressions, position 5.5)
-- ai company valuation (49 impressions, position 6.5)
+- ai training for small business (84 impressions, position 29.8)
+- derwent innovation pricing (83 impressions, position 7.4)
+- ai startup valuation (82 impressions, position 6.1)
+- derwent data feeds (80 impressions, position 7.2)
+- derwent patent analytics software (67 impressions, position 5.6)
+- ai company valuation (53 impressions, position 6.1)
 - best exit strategy for startups (49 impressions, position 13.6)
-- hayat amin (43 impressions, position 6.6)
+- compare chemical patent search tools for substance extraction and speed (42 impressions, position 7.7)
+- ai startup valuations 2026 (41 impressions, position 6.2)
 - best novelty search tools (41 impressions, position 19.8)
-- ai startup valuations 2026 (40 impressions, position 6.0)
+- hayat amin (40 impressions, position 6.8)
 - ai impact on startup valuations (39 impressions, position 6.9)
-- compare chemical patent search tools for substance extraction and speed (39 impressions, position 7.7)
-- enterprise patent software (30 impressions, position 27.3)
-- billion dollar build terms conditions ip ownership participants (28 impressions, position 7.6)
-- entreprise patent tool (28 impressions, position 16.1)
+- enterprise patent software (39 impressions, position 27.8)
+- ai valuation multiples (29 impressions, position 28.0)
+- billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
 - companies like clarivate (27 impressions, position 5.1)
-- consumer data assets (27 impressions, position 14.3)
-- derwent data analyzer (27 impressions, position 18.1)
+- derwent data analyzer (27 impressions, position 18.3)
 
 **D. Questions typed into Google**
 
 - how much does a fractional cfo charge
-- how much does a fractional cfo cost per month
 - what is a fractional chief financial officer
-- how much does a part time cfo cost
 - what is a part time cfo called
 - what is a part time cfo
+- how many hours does a cfo work
 - what does a part time cfo do
 - how much do fractional executives get paid
 - what is a fractional unit
 - how much does a fractional coo charge
 - how much does a company valuation cost
 - how much does a business valuation cost uk
-- earnings multiple vs pe ratio
+- earnings vs multiple expansion
 - what does an ai operations specialist do
-- what does an ai operations analyst do
+- what does an ai operations strategist do
 - ai agents for finance and accounting
 - ai agents for d365 finance and operations
 - how can ai be used in finance
@@ -108,22 +103,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- cooper flagg (GB, 500+ searches)
-- stock market today (GB, 200+ searches)
-- free spins no deposit (GB, 100+ searches)
-- government migrant crime data (GB, 1000+ searches)
-- james marsden (GB, 100+ searches)
-- nuggets vs lakers (GB, 1000+ searches)
-- car (GB, 200+ searches)
-- aew worlds end 2026 (GB, 200+ searches)
-- howard lutnick (US, 2000+ searches)
-- san jose sharks (US, 1000+ searches)
-- dinghy (US, 500+ searches)
+- andrew scott (GB, 1000+ searches)
+- nepal vs kuwait (GB, 200+ searches)
+- frankie valli (GB, 2000+ searches)
+- google ai (GB, 100+ searches)
+- dementia jab (GB, 100+ searches)
+- lance henriksen (GB, 2000+ searches)
+- bing (GB, 200+ searches)
+- celtics vs pistons (GB, 200+ searches)
+- pike (US, 200+ searches)
+- pge power outage (US, 200+ searches)
+- brad bird (US, 2000+ searches)
+- jazzy davidson (US, 500+ searches)
+- hospital (US, 500+ searches)
 - 내일 날씨 (US, 500+ searches)
-- deadpool (US, 500+ searches)
-- miami coach (US, 200+ searches)
-- miami head coach (US, 500+ searches)
-- dampier (US, 200+ searches)
+- reno weather (US, 200+ searches)
+- vikings nfl standings (US, 200000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
