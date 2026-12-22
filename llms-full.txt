@@ -12777,3 +12777,35 @@ Equity (0.5–1.5% over 4 years, at £15M post-money)None£18,750–£56,250 ann
 Recruiting fee (20% of salary, amortised over 2 years)None£13,000–£1
 
 ---
+
+## How to hire a forward deployed engineer: 7 steps, the first year cost and when not to
+
+URL: https://beyondelevation.com/insights/how-to-hire-a-forward-deployed-engineer
+
+To hire a forward deployed engineer, write down the one customer or internal problem they'll fix, pick a route (full time, recruiter or fractional), then run a five stage interview built around a real integration task. A full search takes 8 to 12 weeks, according to Paraform, and a recruiter's fee is about 25% of first year base.
+
+This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
+
+## In short
+
+- Indeed listed 5,330 forward deployed engineer jobs in April 2026, up 828% on a year earlier.
+
+- Paraform puts base pay at $150,000 to $217,000, and Levels.fyi puts median total pay at $220,000.
+
+- A full search runs 8 to 12 weeks. If the problem can't wait a quarter, fractional work skips the search.
+
+## What does it cost to hire one in the first year?
+
+About $225,000 in cash for a full time hire through a recruiter, before benefits and equity. The sum uses Paraform's figures, so swap in your own base.
+
+LineFull time through a recruiterFractional through Beyond Elevation
+
+Base pay or fee, year one$180,000from $69,600 ($5,800 x 12)
+Recruiter fee$45,000 (25% of $180,000)$0
+Cash before benefits$225,000from $69,600
+Time before work starts8 to 12 weeksno search
+Time on your problem5 days a week1 to 2 days a week
+
+The columns 
+
+---
