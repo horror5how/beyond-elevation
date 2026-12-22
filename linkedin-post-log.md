@@ -240,3 +240,4 @@
 2026-12-21 17:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually (verified via API), LI_TOKEN expired 2026-06-17, api.linkedin.com blocked — skipped queuing
 2026-12-22 07:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually (verified via API), LI_TOKEN expired 2026-06-17, api.linkedin.com blocked (proxy 403) — skipped queuing
 2026-12-22 12:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually (verified via API), LI_TOKEN expired 2026-06-17, api.linkedin.com blocked — skipped queuing
+2026-12-22 17:52 | FAIL | no-topic-picked | PENDING-REAUTH: linkedin-post.yml still disabled_manually (verified via API), LI_TOKEN expired 2026-06-17, api.linkedin.com blocked — skipped queuing
