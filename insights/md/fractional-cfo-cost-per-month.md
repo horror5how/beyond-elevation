@@ -56,7 +56,7 @@ If the CFO costs £5,000 a month and finds a single unclaimed credit worth more 
 
 ## How does the cost compare to a CFO on the payroll?
 
-A CFO on the payroll at this stage costs three to four times more once you add salary, pension, bonus, employer National Insurance, and equity. Hayat Amin reminds founders that a company at £5 million to £10 million needs a CFO's judgement three days a week, not their presence five days a week. The fractional model delivers the same strategic output at a fraction of the total cost. For a side-by-side breakdown, see [fractional CFO vs full-time CFO](/insights/fractional-cfo-vs-full-time-cfo-2026/).
+A full-time CFO at this stage costs three to four times more once you add salary, pension, bonus, employer National Insurance, and equity. Hayat Amin reminds founders that a company at £5 million to £10 million needs a CFO's judgement three days a week, not their presence five days a week. The fractional model delivers the same strategic output for a fraction of the cost. For a side-by-side breakdown, see [fractional CFO vs full-time CFO](/insights/fractional-cfo-vs-full-time-cfo-2026/).
 
 
 
@@ -82,7 +82,7 @@ Most UK fractional CFOs are VAT-registered, so expect 20 per cent on top of the 
 
 ### How long does a typical fractional CFO engagement last?
 
-Between 12 and 24 months. Some companies scale up to a permanent hire past £10 million. Others keep the fractional model for good because the cost-to-output ratio never stops making sense.
+Between 12 and 24 months. Some companies scale up to a permanent hire past £10 million. Others keep the fractional model for good because the cost-to-output ratio keeps making sense.
 
 Hayat Amin places fractional CFOs, Chief IP Officers, and AI Operations leads through [Beyond Elevation](https://beyondelevation.com). If your company is between £5 million and £10 million and the finance function still runs on an accountant brought in for a few hours a week, [book a call](https://beyondelevation.com).
 

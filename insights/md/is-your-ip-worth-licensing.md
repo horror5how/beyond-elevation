@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Is Your IP Worth Licensing? The 5-Question Test That Answers in 20 Minutes
 
-Most patents are not worth licensing. Industry benchmarks consistently show that fewer than 5% of patents generate meaningful licensing revenue. The difference between that 5% and the other 95% comes down to commercial demand, not legal strength. Hayat Amin argues that a 20-minute diagnostic, not a six-month legal review, is the fastest way to find out if yours qualifies.
+Most patents are not worth licensing. Industry benchmarks put the share of patents that generate meaningful licensing revenue below 5%. The difference between that 5% and the other 95% comes down to commercial demand, not legal strength. Hayat Amin argues that a 20-minute diagnostic, not a six-month legal review, is the fastest way to find out if yours qualifies.
 
 ## In short
 
@@ -57,7 +57,7 @@ Licensable IP typically generates between 2% and 7% of the licensee's product re
 
 Beyond Elevation client portfolios that passed this diagnostic have generated seven-figure annual licensing revenue. [See the case studies](https://beyondelevation.com/case-studies) for detail on how those deals were structured.
 
-Hayat Amin reminds founders that the 10.2x stat compounds here: companies with patents are 10.2x more likely to secure early-stage funding. A licensable patent does double duty, it earns revenue and lifts the valuation multiple at the same time.
+Hayat Amin reminds founders that the 10.2x stat matters here too: companies with patents are 10.2x more likely to secure early-stage funding. A licensable patent does double duty, it earns revenue and lifts the valuation multiple at the same time.
 
 ## What should you do if your IP passes the test?
 

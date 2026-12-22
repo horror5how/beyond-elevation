@@ -9,11 +9,11 @@ site: Beyond Elevation
 
 # How to Find Companies That Will License Your Patent
 
-Most patent owners who try to find patent licensees start with cold email and stop when it fails. According to Ocean Tomo's 2024 intangible asset study, intangible assets, patents included, account for 90% of S&P 500 market value, yet most patents held by operating companies are never licensed. The approach is the problem, not the patent. Hayat Amin, who has structured patent licensing programs that turned dormant portfolios into seven-figure recurring revenue at [Beyond Elevation](https://beyondelevation.com), argues the fix is straightforward: use five channels, not one, and never lead with cold email.
+Most patent owners who try to find patent licensees start with cold email and stop when it fails. According to Ocean Tomo's 2024 intangible asset study, intangible assets, patents included, account for 90% of S&P 500 market value, yet most patents held by operating companies are never licensed. The approach is usually the problem, not the patent. Hayat Amin, who has structured patent licensing programmes that turned dormant portfolios into seven-figure recurring revenue at [Beyond Elevation](https://beyondelevation.com), argues the fix is straightforward: use five channels, not one, and never lead with cold email.
 
 ## In short
 
-- Inbound from a published licensing program converts at 3 to 5× the rate of cold outreach.
+- Inbound from a published licensing programme converts at 3 to 5× the rate of cold outreach.
 
 - Infringement monitoring followed by a targeted approach is the highest-converting channel, at 15 to 25% when backed by claim charts.
 
@@ -23,7 +23,7 @@ Most patent owners who try to find patent licensees start with cold email and st
 
 Most patent owners fail because they treat licensing as sales rather than positioning. A cold email that says "we have a patent you might be infringing" triggers a legal response, not a commercial one. The target routes it to outside counsel, who advises ignoring it.
 
-Hayat Amin argues the sequence matters more than the pitch: position the patent commercially first, then approach. A target company that sees a published licensing program, complete with rates, claim charts and case studies, starts the conversation at terms, not at whether it will engage.
+Hayat Amin argues the sequence matters more than the pitch: position the patent commercially first, then approach. A target company that sees a published licensing programme, complete with rates, claim charts and case studies, starts the conversation at terms, not at whether it will engage.
 
 ## What are the five channels for finding patent licensees?
 
@@ -45,11 +45,11 @@ Patent licensing brokers charge 25 to 40% of total deal value as a success fee. 
 
 Hayat Amin's view on brokers is direct: a broker makes sense when you hold more than ten patents, the infringement is clear, and you lack an internal licensing team. For a five-patent portfolio, the broker's cut eats the economics. The alternative is building a lightweight licensing infrastructure, claim charts, rate cards, target lists, and running it yourself, or hiring a fractional [Chief IP Officer](/insights/what-is-a-chief-ip-officer/) to build that system for you.
 
-## When should you publish a licensing program instead of hiring a broker?
+## When should you publish a licensing programme instead of hiring a broker?
 
-Publish a licensing program when your patents cover a method or standard that many companies practise. The wider the potential licensee base, the more inbound enquiries a published program generates. Hire a broker when the pool is small and each deal is high-value.
+Publish a licensing programme when your patents cover a method or standard that many companies practise. The wider the potential licensee base, the more inbound enquiries a published programme generates. Hire a broker when the pool is small and each deal is high-value.
 
-Hayat Amin's Licensing Channel Decision Framework scores three factors: breadth of potential licensees (more than 20 targets favours a published program), average deal size (above £500K favours a broker), and evidence strength (strong infringement evidence favours a direct targeted approach). Most successful patent licensing operations run two or three channels in parallel, a published program for inbound while pursuing high-value targets through [direct licensing outreach](/insights/how-to-license-patents-step-by-step/).
+Hayat Amin's Licensing Channel Decision Framework scores three factors: breadth of potential licensees (more than 20 targets favours a published programme), average deal size (above £500K favours a broker), and evidence strength (strong infringement evidence favours a direct targeted approach). Most successful patent licensing operations run two or three channels in parallel, a published programme for inbound while pursuing high-value targets through [direct licensing outreach](/insights/how-to-license-patents-step-by-step/).
 
 
 
@@ -67,7 +67,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### How long does it take to find a patent licensee?
 
-A well-prepared licensing approach produces the first serious conversation within 90 to 180 days. Cold outreach without claim charts or a published program takes 12 months or longer, and most patent owners give up before closing a deal.
+A well-prepared licensing approach produces the first serious conversation within 90 to 180 days. Cold outreach without claim charts or a published programme takes 12 months or longer, and most patent owners give up before closing a deal.
 
 ### Can I find patent licensees without a lawyer?
 

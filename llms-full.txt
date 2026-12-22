@@ -12623,11 +12623,11 @@ In the US, convert to roughly $3,000 to $10,000 per month. London runs 15 to 25 
 
 URL: https://beyondelevation.com/insights/how-to-find-patent-licensees
 
-Most patent owners who try to find patent licensees start with cold email and stop when it fails. According to Ocean Tomo's 2024 intangible asset study, intangible assets, patents included, account for 90% of S&P 500 market value, yet most patents held by operating companies are never licensed. The approach is the problem, not the patent. Hayat Amin, who has structured patent licensing programs that turned dormant portfolios into seven-figure recurring revenue at [Beyond Elevation](https://beyondelevation.com), argues the fix is straightforward: use five channels, not one, and never lead with cold email.
+Most patent owners who try to find patent licensees start with cold email and stop when it fails. According to Ocean Tomo's 2024 intangible asset study, intangible assets, patents included, account for 90% of S&P 500 market value, yet most patents held by operating companies are never licensed. The approach is usually the problem, not the patent. Hayat Amin, who has structured patent licensing programmes that turned dormant portfolios into seven-figure recurring revenue at [Beyond Elevation](https://beyondelevation.com), argues the fix is straightforward: use five channels, not one, and never lead with cold email.
 
 ## In short
 
-- Inbound from a published licensing program converts at 3 to 5× the rate of cold outreach.
+- Inbound from a published licensing programme converts at 3 to 5× the rate of cold outreach.
 
 - Infringement monitoring followed by a targeted approach is the highest-converting channel, at 15 to 25% when backed by claim charts.
 
@@ -12637,7 +12637,7 @@ Most patent owners who try to find patent licensees start with cold email and st
 
 Most patent owners fail because they treat licensing as sales rather than positioning. A cold email that says "we have a patent you might be infringing" triggers a legal response, not a commercial one. The target routes it to outside counsel, who advises ignoring it.
 
-Hayat Amin argues the sequence matters more than the pitch: position the patent commercially first, then approach. A target company that sees a published licensing program, complete with rates, claim charts and c
+Hayat Amin argues the sequence matters more than the pitch: position the patent commercially first, then approach. A target company that sees a published licensing programme, complete with rates, clai
 
 ---
 
@@ -12645,7 +12645,7 @@ Hayat Amin argues the sequence matters more than the pitch: position the patent 
 
 URL: https://beyondelevation.com/insights/is-your-ip-worth-licensing
 
-Most patents are not worth licensing. Industry benchmarks consistently show that fewer than 5% of patents generate meaningful licensing revenue. The difference between that 5% and the other 95% comes down to commercial demand, not legal strength. Hayat Amin argues that a 20-minute diagnostic, not a six-month legal review, is the fastest way to find out if yours qualifies.
+Most patents are not worth licensing. Industry benchmarks put the share of patents that generate meaningful licensing revenue below 5%. The difference between that 5% and the other 95% comes down to commercial demand, not legal strength. Hayat Amin argues that a 20-minute diagnostic, not a six-month legal review, is the fastest way to find out if yours qualifies.
 
 ## In short
 
@@ -12665,7 +12665,8 @@ Hayat Amin built a 5-question diagnostic, the **IP Licensing Readiness Test**, t
 
 1Does the IP cover a function buyers already pay for?At least 3 companies sell products that use the same function
 2Is the workaround expensive?Redesigning around costs more than 18 months of a reasonable royalty
-3Are the claims or data specific enough to enforce?A claim chart maps to a commercial product in under 
+3Are the claims or data specific enough to enforce?A claim chart maps to a commercial product in under 2 hours
+4
 
 ---
 
@@ -12675,7 +12676,7 @@ URL: https://beyondelevation.com/insights/who-can-staff-forward-deployed-enginee
 
 Four kinds of provider can staff forward deployed engineers for customer rollouts: your own hires, a recruiter, a nearshore staffing firm, or a fractional forward deployed engineer who starts in weeks. The median software rollout takes 60 to 90 days to first value, so every month a signed deal waits is revenue you've sold and can't yet bill.
 
-This is for the CEO or COO of a US AI startup that is closing enterprise deals faster than its team can switch them on. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He builds these rollouts himself.
+This is for the CEO or COO of a US AI startup closing enterprise deals faster than its team can switch them on. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations, splitting his time between London, New York and Dubai. He builds these rollouts himself.
 
 ## In short
 
@@ -12689,13 +12690,13 @@ This is for the CEO or COO of a US AI startup that is closing enterprise deals f
 
 It costs you the revenue on every signed contract that hasn't gone live. If billing or usage starts at go-live, each slipped month pushes one twelfth of the contract value back.
 
-Here's the sum for six signed deals. The inputs are illustrative, so put in your own.
+The table below sums six signed deals. The inputs are illustrative, so swap in your own.
 
 LineFigureWhere it comes from
 
 Signed contracts waiting6Your CRM
 Annual contract value each$120,000Your contracts
-Revenue a month once all are live$60,0006 
+Revenue a month once all are live$60,0
 
 ---
 
@@ -12703,7 +12704,7 @@ Revenue a month once all are live$60,0006
 
 URL: https://beyondelevation.com/insights/earnings-vs-multiple-expansion
 
-Earnings growth adds to your exit price linearly. Multiple expansion multiplies it. A company doing £2 million in EBITDA at a 6x multiple is worth £12 million. Push that multiple to 10x and the same company exits at £20 million — a 67 percent jump with zero extra profit. Most founders spend years on one lever and ignore the other.
+Earnings growth adds to your exit price linearly. Multiple expansion multiplies it. A company doing £2 million in EBITDA at a 6x multiple is worth £12 million. Push that multiple to 10x and the same company exits at £20 million, a 67 percent jump with zero extra profit. Most founders spend years on one lever and ignore the other.
 
 **Hayat Amin** reminds founders that acquirers price two things: how much the business earns and how hard it is to replace. Earnings growth is the first. The multiple is the second. The founders who understand both levers build companies that sell for more than their revenue alone would suggest.
 
@@ -12715,13 +12716,13 @@ Earnings growth adds to your exit price linearly. Multiple expansion multiplies 
 
 - Defensible IP, recurring revenue and clean financials are the three fastest routes to a higher multiple.
 
-## How does the maths actually work?
+## How does the maths work?
 
 Your exit price is a simple equation: earnings times a multiple. The table below shows what happens when you move each lever on a company doing £2 million in EBITDA.
 
 ScenarioEBITDAMultipleExit valueToday£2M6x£12MEarnings growth only (+50%)£3M6x£18MMultiple expansion only (+4 pts)£2M10x£20MBoth levers together£3M10x£30M
 
-Growing EBITDA by 50 percent adds £6 million. Expanding the multiple by 4 points adds £8 million. Stack them and the exit jumps from £12 million to £30 million — a 150 p
+Growing EBITDA by 50 percent adds £6 million. Expanding the multiple by 4 points adds £8 million. Stack them and the exit jumps from £12 million to £30 million, a 150 percent incr
 
 ---
 
@@ -12731,7 +12732,7 @@ URL: https://beyondelevation.com/insights/lump-sum-vs-running-royalty-patent-lic
 
 A running royalty pays more than a lump sum in most patent licensing deals that last three years or longer. On a patent generating £500,000 a year in royalties, a typical lump-sum discount of 40 to 60 percent means the licensor leaves £750,000 to £1.5 million on the table over five years, according to the ktMINE 2025 Royalty Rate and Licensing Transactions Database.
 
-Hayat Amin, who structured the Position Imaging 66-patent licensing programme into eight figures of recurring royalty revenue, argues the choice between lump sum and running royalty is the single highest-leverage decision in any patent licensing deal. Get it wrong and no royalty rate, however generous, compensates.
+Hayat Amin, who structured the Position Imaging 66-patent licensing programme into eight figures of recurring royalty revenue, argues the choice between lump sum and running royalty matters more than any other decision in a patent licensing deal. Get it wrong and no royalty rate, however generous, makes up for it.
 
 ## In short
 
@@ -12745,7 +12746,7 @@ Hayat Amin, who structured the Position Imaging 66-patent licensing programme in
 
 The table below is the comparison Hayat Amin's Royalty Stack Framework runs on every Beyond Elevation client deal. It shows the five-year payout on a patent licensed to a company doing £10 million in revenue, at a 5 percent royalty rate, with 10 percent annual licensee revenue growth. The lump sum uses a 50 percent net-present-value discount, the midpoint of the standard 40 to 60 percent range.
 
-Struc
+Struct
 
 ---
 
@@ -12753,7 +12754,7 @@ Struc
 
 URL: https://beyondelevation.com/insights/fractional-cfo-vs-full-time-cfo-cost-after-series-a
 
-A fractional CFO costs £4,000 to £8,000 per month after Series A — £48,000 to £96,000 per year. A full-time CFO costs £180,000 to £260,000 annually once you add salary, benefits, equity, and recruiting fees. The 2026 Robert Half UK Salary Guide puts finance executive compensation up 8 percent year on year, which makes the gap wider than it was 12 months ago.
+A fractional CFO costs £4,000 to £8,000 per month after Series A, £48,000 to £96,000 per year. A full time CFO costs £180,000 to £260,000 annually once you add salary, benefits, equity, and recruiting fees. The 2026 Robert Half UK Salary Guide puts finance executive compensation up 8 percent year on year, which makes the gap wider than it was 12 months ago.
 
 Hayat Amin, who places fractional CFOs into post-Series-A companies through [Beyond Elevation](https://beyondelevation.com), calls this the 3x gap most founders discover only after they sign the offer letter.
 
@@ -12761,20 +12762,20 @@ Hayat Amin, who places fractional CFOs into post-Series-A companies through [Bey
 
 - A fractional CFO runs £48,000 to £96,000 per year for two to four days a week of senior finance leadership.
 
-- A full-time CFO costs £180,000 to £260,000 annually once you count benefits, equity, and Year 1 recruiting fees.
+- A full time CFO costs £180,000 to £260,000 annually once you count benefits, equity, and Year 1 recruiting fees.
 
-- Most Series A companies do not need a full-time CFO until they pass £10 million in annual recurring revenue.
+- Most Series A companies do not need a full time CFO until they pass £10 million in annual recurring revenue.
 
 ## What does the full annual cost breakdown look like?
 
-The annual cost gap is wider than the salary number suggests because salary is only part of the full-time cost. Here is the 2026 breakdown for a UK-based Series A company with £3 million to £8 million in ARR.
+The annual cost gap is wider than the salary number suggests because salary is only part of the full time cost. Here is the 2026 breakdown for a UK based Series A company with £3 million to £8 million in ARR.
 
 Cost lineFractional CFOFull-time CFO
 
 Base compensation£48,000–£96,000£130,000–£175,000
 Employer NI and pension (approx 20%)Included in retainer£26,000–£35,000
 Equity (0.5–1.5% over 4 years, at £15M post-money)None£18,750–£56,250 annual cost
-Recruiting fee (20% of salary, amortised over 2 years)None£13,000–£1
+Recruiting fee (20% of salary, amortised over 2 years)None£13,000–£17
 
 ---
 
@@ -12784,7 +12785,7 @@ URL: https://beyondelevation.com/insights/how-to-hire-a-forward-deployed-enginee
 
 To hire a forward deployed engineer, write down the one customer or internal problem they'll fix, pick a route (full time, recruiter or fractional), then run a five stage interview built around a real integration task. A full search takes 8 to 12 weeks, according to Paraform, and a recruiter's fee is about 25% of first year base.
 
-This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
+This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
 
 ## In short
 
@@ -12804,8 +12805,6 @@ Base pay or fee, year one$180,000from $69,600 ($5,800 x 12)
 Recruiter fee$45,000 (25% of $180,000)$0
 Cash before benefits$225,000from $69,600
 Time before work starts8 to 12 weeksno search
-Time on your problem5 days a week1 to 2 days a week
-
-The columns 
+Time on your problem5 days a week1 to 2 da
 
 ---

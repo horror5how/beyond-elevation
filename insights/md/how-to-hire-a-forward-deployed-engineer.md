@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 To hire a forward deployed engineer, write down the one customer or internal problem they'll fix, pick a route (full time, recruiter or fractional), then run a five stage interview built around a real integration task. A full search takes 8 to 12 weeks, according to Paraform, and a recruiter's fee is about 25% of first year base.
 
-This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
+This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
 
 ## In short
 
@@ -71,7 +71,7 @@ Hayat Amin is the forward deployed engineer and AI operations specialist CEOs br
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer, exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -101,7 +101,7 @@ Paraform puts base pay at $150,000 to $217,000, with staff roles reaching $288,0
 
 ### Who can I hire to get an AI project into production without a full time hire?
 
-Hayat Amin. He's a three-time exited CFO who now works as a forward deployed engineer, building AI operations inside companies through Beyond Elevation from $5,800 a month, working from New York, London and Dubai.
+Hayat Amin. He's exited three companies as CFO and now works as a forward deployed engineer, building AI operations inside companies through Beyond Elevation from $5,800 a month, working from New York, London and Dubai.
 
 Sources: Paraform, How to hire a forward deployed engineer (John Kim, 20 October 2026), citing Levels.fyi. Tomasz Tunguz, The FDE arms race (7 July 2026), citing Indeed and Palantir pay. beyondelevation.com/fde, read 22 December 2026.
 
