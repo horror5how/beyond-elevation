@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-21 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-22 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -37,7 +37,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 *CEO who raised a Series A or B*
 
 - what revenue multiple do ai startups get at series b (number to carry: multiples table by stage and sector; predicted from buyer signals)
-- fractional cfo vs full time cfo cost after series a (number to carry: annual cost comparison sum; predicted from buyer signals)
 
 *company that wants an AI operations expert*
 
@@ -58,26 +57,26 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1355 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1348 impressions, position 4.7)
 - alternative to plative (102 impressions, position 24.2)
-- derwent patent analytics (85 impressions, position 5.8)
-- ai training for small business (84 impressions, position 29.8)
-- derwent innovation pricing (83 impressions, position 7.4)
+- ai training for small business (89 impressions, position 29.1)
+- derwent patent analytics (85 impressions, position 6.0)
 - ai startup valuation (82 impressions, position 6.1)
-- derwent data feeds (80 impressions, position 7.2)
+- derwent data feeds (82 impressions, position 7.3)
+- derwent innovation pricing (80 impressions, position 7.6)
 - derwent patent analytics software (67 impressions, position 5.6)
-- ai company valuation (53 impressions, position 6.1)
-- best exit strategy for startups (49 impressions, position 13.6)
+- best exit strategy for startups (51 impressions, position 14.0)
+- ai company valuation (50 impressions, position 6.0)
 - compare chemical patent search tools for substance extraction and speed (42 impressions, position 7.7)
-- ai startup valuations 2026 (41 impressions, position 6.2)
-- best novelty search tools (41 impressions, position 19.8)
-- hayat amin (40 impressions, position 6.8)
+- ai startup valuations 2026 (41 impressions, position 6.3)
+- best novelty search tools (40 impressions, position 19.9)
+- enterprise patent software (40 impressions, position 26.3)
+- hayat amin (39 impressions, position 6.8)
 - ai impact on startup valuations (39 impressions, position 6.9)
-- enterprise patent software (39 impressions, position 27.8)
-- ai valuation multiples (29 impressions, position 28.0)
-- billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
-- companies like clarivate (27 impressions, position 5.1)
-- derwent data analyzer (27 impressions, position 18.3)
+- clarivate competitors (35 impressions, position 9.1)
+- companies like clarivate (29 impressions, position 5.1)
+- ai valuation multiples (28 impressions, position 28.0)
+- do fractional platforms take a cut of executive earnings? (28 impressions, position 6.8)
 
 **D. Questions typed into Google**
 
@@ -92,7 +91,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - how much does a fractional coo charge
 - how much does a company valuation cost
 - how much does a business valuation cost uk
-- earnings vs multiple expansion
 - what does an ai operations specialist do
 - what does an ai operations strategist do
 - ai agents for finance and accounting
@@ -103,22 +101,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- andrew scott (GB, 1000+ searches)
-- nepal vs kuwait (GB, 200+ searches)
-- frankie valli (GB, 2000+ searches)
-- google ai (GB, 100+ searches)
-- dementia jab (GB, 100+ searches)
-- lance henriksen (GB, 2000+ searches)
-- bing (GB, 200+ searches)
-- celtics vs pistons (GB, 200+ searches)
-- pike (US, 200+ searches)
-- pge power outage (US, 200+ searches)
-- brad bird (US, 2000+ searches)
-- jazzy davidson (US, 500+ searches)
-- hospital (US, 500+ searches)
-- 내일 날씨 (US, 500+ searches)
-- reno weather (US, 200+ searches)
-- vikings nfl standings (US, 200000+ searches)
+- arsenal transfer news (GB, 2000+ searches)
+- hmrc hacked (GB, 2000+ searches)
+- israel protests netanyahu (GB, 200+ searches)
+- kansas city chiefs (GB, 200+ searches)
+- lakers vs pacers (GB, 500+ searches)
+- florence pugh (GB, 200+ searches)
+- ramadan 2027 (GB, 200+ searches)
+- h (GB, 200+ searches)
+- broncos schedule (US, 1000+ searches)
+- walker kessler (US, 200+ searches)
+- javier bardem (US, 200+ searches)
+- indiana pacers (US, 2000+ searches)
+- cleveland browns schedule (US, 200+ searches)
+- nfl playoff picture (US, 50000+ searches)
+- clippers (US, 2000+ searches)
+- week 16 fantasy rankings (US, 500+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
