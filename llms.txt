@@ -726,5 +726,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to hire a forward deployed engineer: 7 steps, the first year cost and when not to](https://beyondelevation.com/insights/how-to-hire-a-forward-deployed-engineer) — /insights/md/how-to-hire-a-forward-deployed-engineer.md
 - [Do Fractional Platforms Take a Cut of Executive Earnings?](https://beyondelevation.com/insights/do-fractional-platforms-take-a-cut) — /insights/md/do-fractional-platforms-take-a-cut.md
 - [What Is a Part-Time CFO Called? The Role, the Hours and the Real Cost](https://beyondelevation.com/insights/what-is-a-part-time-cfo-called) — /insights/md/what-is-a-part-time-cfo-called.md
+- [AI Training for Small Business: What It Costs and What Actually Works](https://beyondelevation.com/insights/ai-training-for-small-business) — /insights/md/ai-training-for-small-business.md
 
 > Full blog content available at /llms-full.txt
