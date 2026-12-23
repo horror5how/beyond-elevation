@@ -12892,3 +12892,36 @@ The standard model — sign up for a platform, watch videos, pass a quiz — tea
 Beyond Elevation's [AI operations](/insights/what-is-ai-operations/) team starts every engagement with an
 
 ---
+
+## Where can I get forward deployed engineers who work in US time zones? 8 options compared
+
+URL: https://beyondelevation.com/insights/forward-deployed-engineers-us-time-zones
+
+You get forward deployed engineers who work US hours from nearshore firms in Latin America, or from a talent network that matches builders to your time zone. Colombia, Ecuador, Peru and Panama share 8 or more hours a day with New York, per Revelo.
+
+This is for a US CEO or COO who wants an FDE (forward deployed engineer, who builds AI systems inside your business on your real data) on their own clock. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every vendor page below was read on 23 December 2026.
+
+## In short
+
+- Colombia, Ecuador, Peru and Panama overlap the US East Coast by 8 or more hours a day, per Revelo.
+
+- A Microsoft study of 20 million meetings, cited by FullStack, found cross time zone meetings 2.6 times more likely to fall before 8am or after 6pm.
+
+- Of the 8 firms below, only A.Team prints a full time senior FDE price: about $25,000 a month.
+
+## How many hours will they share with my team?
+
+It depends on the country. Ask where the engineer sits, then check Revelo's May 2026 table.
+
+Where the engineer sitsUTC offsetShared hours with US Eastern
+
+Colombia, Ecuador, Peru, PanamaUTC-58+ a day
+Mexico (Central Time)UTC-6 / UTC-57 to 8 a day
+Brazil (São Paulo), ArgentinaUTC-36 to 8 a day
+Chile, UruguayUTC-3 / UTC-46 to 7 a day
+
+## Where can I get forward deployed engineers who work in US time zones?
+
+Each firm is placed by how plainly its own page commits to US hours. Beyond Elevatio
+
+---
