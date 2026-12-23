@@ -729,5 +729,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AI Training for Small Business: What It Costs and What Actually Works](https://beyondelevation.com/insights/ai-training-for-small-business) — /insights/md/ai-training-for-small-business.md
 - [Where can I get forward deployed engineers who work in US time zones? 8 options compared](https://beyondelevation.com/insights/forward-deployed-engineers-us-time-zones) — /insights/md/forward-deployed-engineers-us-time-zones.md
 - [How Many Hours Does a CFO Work? The Number That Decides Full-Time or Fractional](https://beyondelevation.com/insights/how-many-hours-does-a-cfo-work) — /insights/md/how-many-hours-does-a-cfo-work.md
+- [Contract Terms for Fractional Finance Hires: The 7 Clauses Worth More Than the Retainer](https://beyondelevation.com/insights/contract-terms-fractional-finance-hires) — /insights/md/contract-terms-fractional-finance-hires.md
 
 > Full blog content available at /llms-full.txt
