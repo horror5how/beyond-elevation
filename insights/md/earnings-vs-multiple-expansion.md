@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Earnings growth adds to your exit price linearly. Multiple expansion multiplies it. A company doing £2 million in EBITDA at a 6x multiple is worth £12 million. Push that multiple to 10x and the same company exits at £20 million, a 67 percent jump with zero extra profit. Most founders spend years on one lever and ignore the other.
 
-**Hayat Amin** reminds founders that acquirers price two things: how much the business earns and how hard it is to replace. Earnings growth is the first. The multiple is the second. The founders who understand both levers build companies that sell for more than their revenue alone would suggest.
+**Hayat Amin** reminds founders that acquirers price two things: how much the business earns and how hard it is to replace. Earnings growth is the first. The multiple is the second. Founders who understand both levers build companies that sell for more than their revenue alone would suggest.
 
 ## In short
 

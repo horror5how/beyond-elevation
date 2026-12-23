@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 To hire a forward deployed engineer, write down the one customer or internal problem they'll fix, pick a route (full time, recruiter or fractional), then run a five stage interview built around a real integration task. A full search takes 8 to 12 weeks, according to Paraform, and a recruiter's fee is about 25% of first year base.
 
-This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
+This is for the CEO or COO of a US company whose AI project works in the demo and stalls on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations, based between London, New York and Dubai. He does this work himself, and these are the steps he'd have a client run first.
 
 ## In short
 
@@ -23,7 +23,7 @@ This is for the CEO or COO of a US company whose AI project works in the demo an
 
 ## What does it cost to hire one in the first year?
 
-About $225,000 in cash for a full time hire through a recruiter, before benefits and equity. The sum uses Paraform's figures, so swap in your own base.
+About $225,000 in cash for a full-time hire through a recruiter, before benefits and equity. The sum uses Paraform's figures, so swap in your own base.
 
 LineFull time through a recruiterFractional through Beyond Elevation
 
@@ -33,7 +33,7 @@ Cash before benefits$225,000from $69,600
 Time before work starts8 to 12 weeksno search
 Time on your problem5 days a week1 to 2 days a week
 
-The columns don't buy the same hours. Full time suits work that fills every week for years. Fractional suits one stuck project that needs moving this month.
+The columns don't buy the same hours. Full-time suits work that fills every week for years. Fractional suits one stuck project that needs moving this month.
 
 ## How do I hire a forward deployed engineer, step by step?
 
@@ -67,13 +67,13 @@ You can find out whether the problem needs an engineer at all. Some stalls are a
 
 Bring one in when the same integration has failed twice, or a project worth more than the engineer has sat still for a quarter. Then an 8 to 12 week search costs more than it saves.
 
-Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when a pilot won't reach production and a full hire is a quarter away. Through Beyond Elevation that's a two week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. You own everything built. The [FDE page](/fde) explains how it runs.
+Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in when a pilot won't reach production and a full hire is a quarter away. Through Beyond Elevation that's a two-week AI Audit at $3,000 fixed, fractional work from $5,800 a month, or a project from $30k over 8 to 14 weeks. You own everything built. The [FDE page](/fde) explains how it runs.
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and now specialises in AI operations. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
-After twenty years in technology and three FT 100 fastest growing company listings, he's a CFO turned forward deployed engineer, exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
+After twenty years in technology and three FT 100 fastest-growing company listings, he's a CFO turned forward deployed engineer, exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
 If you want to know whether your stuck project needs a hire at all, we do a free audit: one call, then a written list of what to automate first, what it saves and what it costs, at [beyondelevation.com/call/audit](https://beyondelevation.com/call/audit).
 

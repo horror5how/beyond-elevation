@@ -95,9 +95,9 @@ Most fractional CFOs work 12 to 20 hours per week for a Series A company, two to
 
 ### Can a fractional CFO handle investor relations after Series A?
 
-Yes. A fractional CFO builds board packs, manages investor updates, and runs the Series B data room. Hayat Amin says the question is not whether a fractional can handle investor relations, it is whether your investors know the difference. Most do not.
+Yes. A fractional CFO builds board packs, manages investor updates, and runs the Series B data room. Hayat Amin says the real question is whether your investors know the difference, not whether a fractional can handle investor relations. Most do not.
 
-### When should a Series A startup switch from fractional to full time CFO?
+### When should a Series A startup switch from fractional to full-time CFO?
 
 The switch point is £10 million ARR, 80 to 100 headcount, or 18 months before an IPO. Below that, a fractional CFO delivers the same function at 30 to 50 percent of the cost. See the [full comparison framework](/insights/fractional-cfo-vs-full-time-cfo-2026/) for the decision tree.
 

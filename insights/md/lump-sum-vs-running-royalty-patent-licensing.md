@@ -36,7 +36,7 @@ The running royalty pays double. That gap widens with every year the licensee gr
 
 A lump sum makes more sense in three situations: the licensee is a startup with uncertain revenue, your company needs cash now to fund operations or patent prosecution, or the patent has fewer than five years left on its term. In each case the certainty of cash today outweighs the upside of payments that may never arrive.
 
-Hayat Amin reminds founders that a lump sum is not a bad deal, it is a risk trade. You sell future upside for certainty. The question is whether the discount matches the actual risk. A 50 percent discount on a licensee growing 30 percent a year is a gift to the licensee. A 50 percent discount on a licensee in a flat market is a fair price for guaranteed cash.
+Hayat Amin reminds founders that a lump sum is a risk trade. You sell future upside for certainty. The question is whether the discount matches the actual risk. A 50 percent discount on a licensee growing 30 percent a year is a gift to the licensee. A 50 percent discount on a licensee in a flat market is a fair price for guaranteed cash.
 
 ## When does a running royalty pay more?
 

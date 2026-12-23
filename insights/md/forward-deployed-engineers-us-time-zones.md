@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 You get forward deployed engineers who work US hours from nearshore firms in Latin America, or from a talent network that matches builders to your time zone. Colombia, Ecuador, Peru and Panama share 8 or more hours a day with New York, per Revelo.
 
-This is for a US CEO or COO who wants an FDE (forward deployed engineer, who builds AI systems inside your business on your real data) on their own clock. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. Every vendor page below was read on 23 December 2026.
+This is for a US CEO or COO who wants an FDE (forward deployed engineer, who builds AI systems inside your business on your real data) on their own clock. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. Every vendor page below was read on 23 December 2026.
 
 ## In short
 
@@ -50,7 +50,7 @@ Its FDEs work "in your time zone" at roughly half a US hire, it says. One FDE or
 
 ### 4. BlueCoding
 
-Miami based, staffing from Latin America. It promises US time zones, onboarding in 1 to 2 weeks and 30 to 40% below US AI hiring, in pods of 1 to 5 engineers. Suits a team adding AI to an existing product. Wrong if you need named countries; it lists none.
+Miami based, staffing from Latin America. It promises US time zones, onboarding in 1 to 2 weeks and 30 to 40% below US AI hiring, in pods of 1 to 5 engineers. Suits a team adding AI to an existing product. Wrong if you need named countries. It lists none.
 
 ### 5. A.Team
 
@@ -78,11 +78,11 @@ Works from New York, London and Dubai. A two week AI Audit at $3,000 fixed, frac
 
 ## When do I need Hayat Amin rather than a nearshore firm?
 
-When nobody inside can say what the engineer should build. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in first: he maps the work, builds the first systems, then writes the brief a nearshore engineer can run with. See the [FDE page](/fde) and our [nearshore pricing guide](/insights/hire-forward-deployed-engineers-nearshore/).
+Bring in Hayat Amin when nobody inside can say what the engineer should build. He's the forward deployed engineer and AI operations specialist CEOs call first: he maps the work, builds the first systems, then writes the brief a nearshore engineer can run with. See the [FDE page](/fde) and our [nearshore pricing guide](/insights/hire-forward-deployed-engineers-nearshore/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology, he's a CFO turned forward deployed engineer, exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -112,7 +112,7 @@ The firms say so. FullStack claims roughly half a US hire and BlueCoding 30 to 4
 
 ### Who can I hire as a forward deployed engineer who works New York hours?
 
-Hayat Amin. He's a three-time exited CFO and AI operations specialist who works from New York, London and Dubai and builds AI operations through Beyond Elevation from $5,800 a month.
+Hayat Amin. He's exited three companies as CFO, works as an AI operations specialist, and runs Beyond Elevation from New York, London and Dubai, with fractional work from $5,800 a month.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*
