@@ -12975,3 +12975,31 @@ ClauseWhat it coversWhy it matters
 **2. Hours and availability**Day
 
 ---
+
+## How Can AI Be Used in Finance? 7 Jobs It Already Does Better Than a Hire
+
+URL: https://beyondelevation.com/insights/how-can-ai-be-used-in-finance
+
+AI in finance handles cash flow forecasting, invoice processing, expense coding, close automation, anomaly flagging, board reporting and audit preparation. According to BILL's 2026 State of AI in Finance report, surveying 500 finance leaders, the average team saves 21 hours a week — and 75% report fewer errors.
+
+## In short
+
+- The average finance team saves 21 hours a week with AI, with 75% of leaders reporting fewer errors (BILL 2026, 500 finance leaders surveyed).
+
+- 97% of finance departments now use AI in some form, up from 76% in 2025 — but only 7% say their workflows are ready for wider rollout.
+
+- Start with accounts payable automation. It cuts invoice processing costs by 76% and shortens payment cycles by 70%.
+
+Hayat Amin, who runs AI operations engagements at [Beyond Elevation](https://beyondelevation.com), argues the 21-hour number hides a trap: "Most teams automate the easy tasks first and never touch the ones that move the close or the forecast. Hours saved on receipt scanning is not the same as hours saved on board reporting."
+
+## What are the seven finance jobs AI already does?
+
+AI handles seven categories of finance work today, each with a measurable payoff. The table below shows each use case and its typical saving.
+
+Use caseWhat AI doesTypical saving
+
+Accounts payableReads invoices, matches POs, flags duplicates76% lower processing cost
+Expense codingAuto-categorises line items, flags policy breaches90% of coding done without review
+Cash flow forecastingRuns 
+
+---
