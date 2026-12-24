@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-23 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-24 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -53,36 +53,35 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - /insights/two-day-close (1 visitor)
 - /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
 - /insights/what-is-ai-operations (1 visitor)
-- /insights/beyond-elevation-vs-burkland-vs-kruze (1 visitor)
+- /insights/patent-litigation-funding-startup-guide-2026 (1 visitor)
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1343 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1336 impressions, position 4.7)
 - alternative to plative (102 impressions, position 24.2)
-- ai startup valuation (85 impressions, position 6.1)
-- derwent patent analytics (84 impressions, position 6.1)
-- derwent data feeds (82 impressions, position 7.4)
-- derwent innovation pricing (78 impressions, position 7.7)
+- ai startup valuation (86 impressions, position 6.0)
+- derwent data feeds (83 impressions, position 7.4)
+- derwent patent analytics (79 impressions, position 6.1)
 - derwent patent analytics software (72 impressions, position 5.6)
-- best exit strategy for startups (51 impressions, position 14.0)
-- ai company valuation (50 impressions, position 6.3)
-- compare chemical patent search tools for substance extraction and speed (47 impressions, position 8.0)
-- hayat amin (41 impressions, position 6.6)
-- ai startup valuations 2026 (41 impressions, position 6.4)
+- derwent innovation pricing (70 impressions, position 6.2)
+- compare chemical patent search tools for substance extraction and speed (55 impressions, position 7.9)
+- best exit strategy for startups (52 impressions, position 14.3)
+- ai company valuation (47 impressions, position 6.4)
+- ai startup valuations 2026 (41 impressions, position 6.5)
+- hayat amin (40 impressions, position 6.5)
 - ai impact on startup valuations (39 impressions, position 6.9)
 - best novelty search tools (39 impressions, position 20.1)
-- clarivate competitors (36 impressions, position 9.1)
-- ai valuation multiples (32 impressions, position 28.2)
-- companies like clarivate (29 impressions, position 5.1)
-- ai training for small businesses (28 impressions, position 27.4)
+- ai training for small businesses (29 impressions, position 27.2)
+- ai valuation multiples (29 impressions, position 28.2)
+- difference between revenue and ebitda (29 impressions, position 9.0)
+- derwent data analyzer (28 impressions, position 19.0)
 - billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
-- contract terms for fractional finance hires (27 impressions, position 5.5)
+- can ebitda be higher than revenue (27 impressions, position 8.6)
 
 **D. Questions typed into Google**
 
 - how much does a fractional cfo charge
 - what is a fractional chief financial officer
-- how many hours does a cfo work
 - how much do fractional executives get paid
 - what is a fractional unit
 - how much does a fractional coo charge
@@ -92,28 +91,27 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - what does an ai operations strategist do
 - ai agents for finance and accounting
 - ai agents for d365 finance and operations
-- how can ai be used in finance
 - how much do forward deployed engineers travel
 - what does a forward deployed engineer mean
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- darts results (GB, 2000+ searches)
-- bruce willis (GB, 100+ searches)
-- warriors vs mavericks (GB, 500+ searches)
-- news (GB, 1000+ searches)
-- chris hemsworth (GB, 100+ searches)
-- betway (GB, 200+ searches)
-- google ai (GB, 200+ searches)
-- patrick stewart (GB, 200+ searches)
-- alabama state basketball (US, 200+ searches)
-- santi aldama (US, 200+ searches)
-- warriors (US, 5000+ searches)
-- david letterman (US, 1000+ searches)
-- daniel gafford (US, 200+ searches)
-- kraken game (US, 200+ searches)
-- la salle explorers men&apos;s basketball vs byu cougars men&apos;s basketball (US, 200+ searches)
-- nwa weather (US, 200+ searches)
+- bing (GB, 200+ searches)
+- william hill (GB, 200+ searches)
+- gas prices (GB, 200+ searches)
+- stock market today (GB, 200+ searches)
+- clippers vs warriors (GB, 200+ searches)
+- betfred (GB, 200+ searches)
+- betfair (GB, 100+ searches)
+- wwe (GB, 100+ searches)
+- kings (US, 1000+ searches)
+- lakers score (US, 1000+ searches)
+- luka doncic (US, 5000+ searches)
+- bronny james (US, 500+ searches)
+- ben sasse (US, 200+ searches)
+- kings game (US, 200+ searches)
+- did clint eastwood really pass away (US, 10000+ searches)
+- general hospital (US, 200+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
