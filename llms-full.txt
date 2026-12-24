@@ -13052,3 +13052,32 @@ Revenue is every pound of sales your company collects. EBITDA takes that number,
 A worked example makes it concrete. A company with £5M in revenue, £3M in operating costs, £200K in depreciation and £50K in interest expense reports EBITDA of £2.2M. That is a 44 per cent EBITD
 
 ---
+
+## How Much Does Patent Enforcement Cost in 2026? The Stage-by-Stage Numbers
+
+URL: https://beyondelevation.com/insights/how-much-does-patent-enforcement-cost-2026
+
+Patent enforcement costs a median of $1 million through trial in the US for cases worth $1 million to $10 million, according to the AIPLA 2025 Economic Survey. In the UK, the Intellectual Property Enterprise Court handles claims up to &pound;500,000 and caps recoverable costs at &pound;90,000. Hayat Amin argues most founders misread the number because they budget for the lawyers and ignore the 18 months of management distraction that follows.
+
+## In short
+
+- US patent enforcement runs $600,000 through discovery and $1 million through trial for mid-range cases worth $1 million to $10 million at risk.
+
+- UK enforcement through the IPEC costs &pound;75,000 to &pound;150,000 in actual legal fees, with recoverable costs capped at &pound;90,000 total.
+
+- Around 95 per cent of patent disputes settle before trial. The real cost is the first 12 months before either side decides to settle.
+
+## What does each stage of US patent enforcement cost?
+
+The AIPLA 2025 Economic Survey splits patent enforcement into stages. For cases with $1 million to $10 million at risk, the median cost through discovery is $600,000. Through trial, the total reaches $1 million. Through appeal, it exceeds $1.3 million. Here is how the spend distributes.
+
+StageMedian cost ($1M–$10M at risk)
+
+Pre-suit investigation and demand$15,000–$50,000
+Through discovery$600,000
+Through trial$1,000,000
+Through appeal$1,300,000+
+
+Two numbers stand out. First, most of the cost lands before trial, in discovery. Electronic docume
+
+---
