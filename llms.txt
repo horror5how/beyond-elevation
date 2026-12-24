@@ -732,5 +732,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Contract Terms for Fractional Finance Hires: The 7 Clauses Worth More Than the Retainer](https://beyondelevation.com/insights/contract-terms-fractional-finance-hires) — /insights/md/contract-terms-fractional-finance-hires.md
 - [How Can AI Be Used in Finance? 7 Jobs It Already Does Better Than a Hire](https://beyondelevation.com/insights/how-can-ai-be-used-in-finance) — /insights/md/how-can-ai-be-used-in-finance.md
 - [Forward deployed engineer vs platform engineer: which one your company needs, and what each costs](https://beyondelevation.com/insights/forward-deployed-engineer-vs-platform-engineer) — /insights/md/forward-deployed-engineer-vs-platform-engineer.md
+- [Difference Between Revenue and EBITDA: The Number Your Board Actually Cares About](https://beyondelevation.com/insights/difference-between-revenue-and-ebitda) — /insights/md/difference-between-revenue-and-ebitda.md
 
 > Full blog content available at /llms-full.txt

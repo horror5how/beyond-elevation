@@ -13030,3 +13030,25 @@ Platform engineer, full time$133,929$191,327$15,944
 Forwar
 
 ---
+
+## Difference Between Revenue and EBITDA: The Number Your Board Actually Cares About
+
+URL: https://beyondelevation.com/insights/difference-between-revenue-and-ebitda
+
+Revenue is total sales. EBITDA is what remains after you strip out operating costs but before interest, taxes, depreciation and amortisation. According to Bessemer Venture Partners' 2026 Cloud Index, the median public SaaS company runs a 16 per cent EBITDA margin on revenue growth of 22 per cent — a combination Hayat Amin calls the fastest way to tell whether a founder actually understands the difference between revenue and EBITDA or is flying blind on the number that prices their exit.
+
+## In short
+
+- Revenue is the top line — every pound or dollar of sales before any costs come off.
+
+- EBITDA is operating profit before interest, taxes, depreciation and amortisation — the cash the business generates from operations.
+
+- Investors use revenue multiples for high-growth companies and EBITDA multiples for profitable ones. Using the wrong one misprices your exit by 30 to 50 per cent.
+
+## What is the actual difference between revenue and EBITDA?
+
+Revenue is every pound of sales your company collects. EBITDA takes that number, subtracts the cost of goods sold, salaries, rent and other operating expenses, then adds back interest, taxes, depreciation and amortisation. The result shows how much cash the core business produces before financing decisions and accounting choices enter the picture.
+
+A worked example makes it concrete. A company with £5M in revenue, £3M in operating costs, £200K in depreciation and £50K in interest expense reports EBITDA of £2.2M. That is a 44 per cent EBITD
+
+---
