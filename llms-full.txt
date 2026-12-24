@@ -13003,3 +13003,30 @@ Expense codingAuto-categorises line items, flags policy breaches90% of coding do
 Cash flow forecastingRuns 
 
 ---
+
+## Forward deployed engineer vs platform engineer: which one your company needs, and what each costs
+
+URL: https://beyondelevation.com/insights/forward-deployed-engineer-vs-platform-engineer
+
+A forward deployed engineer builds AI inside the business systems and customer data your company runs on. A platform engineer builds the internal tools your own developers ship code with. If your AI work stalls on the ERP, the CRM or messy customer files, you need the first. A full time US platform engineer costs about $191,000 a year once benefits are added, and a forward deployed engineer about $307,000, on the sums below.
+
+This is for the CEO or COO of a US company with an AI budget and a backlog that isn't moving. [Hayat Amin](https://meethayat.com) wrote it. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He does the forward deployed work himself, and the test below is the one he runs first.
+
+## In short
+
+- A platform engineer's customers are your developers. DORA says "the developers are its customers".
+
+- A forward deployed engineer's customer is one business, its systems and its data.
+
+- Salary.com puts the average US platform engineer at $133,929. Palantir's forward deployed engineer median is about $215,000, per Tomasz Tunguz.
+
+## What does each one cost a year?
+
+About $191,000 for a platform engineer and $307,000 for a forward deployed engineer, fully loaded. The Bureau of Labor Statistics says wages are 70.0% of what a US private employer spends per worker, so we divide base pay by 0.70.
+
+RouteBase or feeLoaded a yearA month
+
+Platform engineer, full time$133,929$191,327$15,944
+Forward deployed engineer,
+
+---
