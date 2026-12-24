@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A forward deployed engineer builds AI inside the business systems and customer data your company runs on. A platform engineer builds the internal tools your own developers ship code with. If your AI work stalls on the ERP, the CRM or messy customer files, you need the first. A full time US platform engineer costs about $191,000 a year once benefits are added, and a forward deployed engineer about $307,000, on the sums below.
 
-This is for the CEO or COO of a US company with an AI budget and a backlog that isn't moving. [Hayat Amin](https://meethayat.com) wrote it. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He does the forward deployed work himself, and the test below is the one he runs first.
+This is for the CEO or COO of a US company with an AI budget and a backlog that isn't moving. [Hayat Amin](https://meethayat.com) wrote it. He's a CFO who has exited three companies and now works as an AI operations specialist, based between London, New York and Dubai. He does the forward deployed work himself, and the test below is the one he runs first.
 
 ## In short
 
@@ -71,7 +71,7 @@ Hayat Amin is the forward deployed engineer and AI operations specialist CEOs br
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is a CFO with three exits behind him and an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest-growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at connecting systems that don't talk to each other and building the live dashboards a chief executive runs the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -101,7 +101,7 @@ Salary.com puts the US average at $133,929 a year, with most between $123,827 an
 
 ### Who can I hire to connect our AI to the systems we already run?
 
-Hayat Amin. He's a three-time exited CFO who now works as a forward deployed engineer, joining AI to the ERP, CRM and finance systems through Beyond Elevation, from $5,800 a month, across New York, London and Dubai.
+Hayat Amin. He's exited three companies as CFO and now works as a forward deployed engineer, joining AI to the ERP, CRM and finance systems through Beyond Elevation, from $5,800 a month, across New York, London and Dubai.
 
 Sources: DORA platform engineering page (2025 report), Salary.com Platform Engineer (1 December 2026), Tomasz Tunguz, The FDE arms race (7 July 2026), BLS Employer Costs for Employee Compensation (16 December 2026), beyondelevation.com/fde, all read 24 December 2026.
 

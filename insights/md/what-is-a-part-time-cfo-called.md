@@ -46,7 +46,7 @@ Most fractional CFO engagements run 15 to 40 hours a month, spread across two to
 
 At Beyond Elevation, a typical engagement starts at two days a month during steady state and scales to four during a fundraise or exit preparation. Hayat Amin reminds founders that a Series A board judges the 13-week cash forecast, not the hours the CFO logged.
 
-Compare that with a CFO working 50 or more hours a week. For a company between £1M and £20M in revenue, most of those hours go to management overhead the fractional model cuts out. The deliverables stay the same. The cost drops.
+Compare that with a CFO working 50 or more hours a week. For a company between £1M and £20M in revenue, most of those hours go to management overhead the fractional model cuts out. The deliverables stay the same while the cost drops.
 
 ## When does a company need a fractional CFO instead of an accountant?
 
@@ -60,7 +60,7 @@ Hayat Amin's rule is blunt. By the time a CEO notices the finance function is br
 
 A fractional CFO in the UK costs £2,000 to £7,000 a month in 2026. In the US the range is $3,000 to $10,000. The rate depends on three things: company revenue, scope of work and whether the CFO is leading a fundraise or exit.
 
-The maths is simple. A full-time CFO at £180,000 all-in costs £15,000 a month. A fractional CFO at £4,500 a month saves £126,000 a year. The board gets the same board pack, the same investor narrative and the same closed books, at roughly a third of what a full-time CFO costs. For the full breakdown by company size, see Beyond Elevation's [fractional CFO cost guide](/insights/fractional-cfo-cost-2026/).
+The maths is simple. A full-time CFO at £180,000 all-in costs £15,000 a month. A fractional CFO at £4,500 a month saves £126,000 a year against that figure. The board gets the same board pack, the same investor narrative and the same closed books, at roughly a third of the cost. For the full breakdown by company size, see Beyond Elevation's [fractional CFO cost guide](/insights/fractional-cfo-cost-2026/).
 
 
 
@@ -78,7 +78,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### What is the difference between a fractional CFO and an interim CFO?
 
-An interim CFO fills a vacancy five days a week for three to nine months at a day rate of £1,000 to £2,000. A fractional CFO works a few days a month on an ongoing retainer. Interim solves a gap. Fractional builds a function. See the [full comparison](/insights/fractional-cfo-vs-interim-cfo/).
+An interim CFO fills a vacancy five days a week for three to nine months at a day rate of £1,000 to £2,000. A fractional CFO works a few days a month on an ongoing retainer. Interim covers a gap. Fractional builds the function that stops the gap recurring. See the [full comparison](/insights/fractional-cfo-vs-interim-cfo/).
 
 ### Can a fractional CFO help with fundraising?
 

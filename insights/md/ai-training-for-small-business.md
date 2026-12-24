@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # AI Training for Small Business: What It Costs and What Actually Works
 
-AI training for a small business costs between £500 and £2,500 per person for a structured programme, according to UK SME training benchmarks. But Hayat Amin argues that the number matters less than the method, because most training teaches tools, not workflows. According to Homebase's 2026 Main Street AI Gap Report, 74% of small businesses now use AI, up from 64% a year earlier, yet 70% still say they need more training (CPA Practice Advisor, 2026).
+AI training for a small business costs between £500 and £2,500 per person for a structured programme, according to UK SME training benchmarks. But Hayat Amin argues that the number matters less than the method, because most training teaches tools instead of workflows. According to Homebase's 2026 Main Street AI Gap Report, 74% of small businesses now use AI, up from 64% a year earlier, yet 70% still say they need more training (CPA Practice Advisor, 2026).
 
 ## In short
 
@@ -21,7 +21,7 @@ AI training for a small business costs between £500 and £2,500 per person for 
 
 ## What does AI training for a small business look like?
 
-It's a 2 to 4 week engagement where an operator builds 2 to 3 live workflows alongside your team. The training happens by doing the work itself.
+It's a 2 to 4 week engagement where an operator builds 2 to 3 live workflows alongside your team. The training happens by doing the work.
 
 The standard model, sign up for a platform, watch videos, pass a quiz, teaches staff what AI can do. It does not teach them what to do with AI inside their own business. Hayat Amin's view is direct: a small business does not need everyone to understand large language models. It needs three workflows running by Friday.
 
@@ -38,13 +38,13 @@ Instructor-led workshop£500–£1,2001–3 daysHands-on demos, no live systems 
 AI consultant (project basis)£2,000–£5,000 total2–6 weeksStrategy report and recommendations
 Fractional AI operations team£2,000–£8,000 total2–4 weeks2 to 3 live workflows, team trained on them
 
-Self-paced courses are cheapest but completion rates sit below 15% in most organisations. A fractional AI operations engagement, the approach Beyond Elevation uses, costs more up front but delivers working systems the team uses from day one. The difference shows up in the numbers: businesses with operator-led training report saving twice the hours of those using self-study alone.
+Self-paced courses are cheapest but completion rates sit below 15% in most organisations. A fractional AI operations engagement, the approach Beyond Elevation uses, costs more up front but delivers working systems the team uses from day one. Businesses with operator-led training report saving twice the hours of those using self-study alone.
 
 ## What should a small business automate first?
 
 The three tasks your team repeats most often that follow a predictable pattern. For most small businesses, that means invoice processing, customer email triage, and weekly reporting.
 
-Hayat Amin's [Automate-First method](/insights/automate-first/) ranks every repeating task on two axes: hours consumed per week and decision complexity. High-hours, low-complexity tasks go first. A 10-person company running this method typically identifies 30 to 50 hours of automatable work in the first audit session.
+Hayat Amin's [Automate-First method](/insights/automate-first/) ranks every repeating task on two axes: hours consumed per week and decision complexity. Tasks with high hours and low complexity go first. A 10-person company running this method typically identifies 30 to 50 hours of automatable work in the first audit session.
 
 According to Bluevine's 2026 small-business report, 23% of AI-using small businesses save 4 to 6 hours per week, 11% save 7 to 9 hours, and 14% save 10 or more hours per week. The gap between those groups almost always comes down to whether someone built the right workflows or the team tried to figure it out alone.
 

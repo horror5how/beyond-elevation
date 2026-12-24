@@ -15,7 +15,7 @@ Yes. Most fractional executive platforms mark up 20 to 40 percent on top of what
 
 - Platform markups on fractional executives typically run 20 to 40 percent of the executive's monthly retainer.
 
-- The executive usually sees none of the markup, it is the platform's revenue for matching you.
+- The executive usually sees none of the markup. It's the platform's revenue for matching you.
 
 - Direct-hire fractional executives cost less per month but require you to source and vet them yourself.
 
@@ -33,9 +33,9 @@ Source: Beyond Elevation's analysis of published platform fee schedules and [fra
 
 ## What does the platform fee cover?
 
-The fee covers sourcing, background checks, a replacement guarantee if the executive leaves, and admin such as invoicing and contracts. Some platforms add a fractional operations layer, project management tools, reporting templates, onboarding playbooks.
+The fee covers sourcing, background checks, a replacement guarantee if the executive leaves, and admin such as invoicing and contracts. Some platforms add a fractional operations layer, project management tools, reporting templates and onboarding playbooks.
 
-Hayat Amin argues the real cost of a platform is split loyalty, not the fee itself. An operator hired through a platform reports to two masters: the client and the platform that placed them. That divided accountability shows up the first time the executive has to deliver bad news to the board.
+Hayat Amin says split loyalty costs a client more than the platform fee does. An operator hired through a platform reports to two masters: the client and the platform that placed them. That divided accountability shows up the first time the executive has to deliver bad news to the board.
 
 ## When is the platform fee worth paying?
 
@@ -47,7 +47,7 @@ Outside those three cases, the ongoing markup becomes dead weight. A 12-month fr
 
 Direct hire makes sense when the engagement runs longer than six months, the executive needs board-level trust from day one, or the role touches sensitive areas such as IP strategy, fundraising or exit preparation. Hayat Amin's Direct-Engagement Rule is blunt: if the executive will see your cap table, do not put a platform between you and them.
 
-Beyond Elevation is a direct-placement firm for fractional CFOs, Chief IP Officers and AI Operations operators. No ongoing markup, no split reporting. The operators are embedded in the client's business from week one. The [six filters for choosing a fractional firm](/insights/how-to-choose-fractional-executive-firm/) explain what to look for in any arrangement.
+Beyond Elevation is a direct-placement firm for fractional CFOs, Chief IP Officers and AI Operations operators. There's no ongoing markup and no split reporting. The operators are embedded in the client's business from week one. The [six filters for choosing a fractional firm](/insights/how-to-choose-fractional-executive-firm/) explain what to look for in any arrangement.
 
 
 
@@ -65,7 +65,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 ### Do fractional executives know what the platform charges on top?
 
-Usually not. Most platforms negotiate separately with the executive and the client. The executive sees their rate; the client sees the total. Ask the platform for a written fee breakdown before signing.
+Usually not. Most platforms negotiate separately with the executive and the client. The executive sees their rate. The client sees the total. Ask the platform for a written fee breakdown before signing.
 
 ### Can I negotiate the platform markup down?
 
