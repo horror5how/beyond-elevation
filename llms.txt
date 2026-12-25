@@ -735,5 +735,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Difference Between Revenue and EBITDA: The Number Your Board Actually Cares About](https://beyondelevation.com/insights/difference-between-revenue-and-ebitda) — /insights/md/difference-between-revenue-and-ebitda.md
 - [How Much Does Patent Enforcement Cost in 2026? The Stage-by-Stage Numbers](https://beyondelevation.com/insights/how-much-does-patent-enforcement-cost-2026) — /insights/md/how-much-does-patent-enforcement-cost-2026.md
 - [Toptal alternatives for hiring forward deployed engineers: 9 firms compared](https://beyondelevation.com/insights/toptal-alternatives-forward-deployed-engineers) — /insights/md/toptal-alternatives-forward-deployed-engineers.md
+- [Do I Need a Patent for My Startup?](https://beyondelevation.com/insights/do-i-need-a-patent-for-my-startup) — /insights/md/do-i-need-a-patent-for-my-startup.md
 
 > Full blog content available at /llms-full.txt
