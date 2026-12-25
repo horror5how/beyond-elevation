@@ -13164,3 +13164,30 @@ LeverBelow averageTop quartileMultiple impact
 Recurring revenue shareUnder 70%
 
 ---
+
+## How Long Does It Take to Close a Patent Licensing Deal?
+
+URL: https://beyondelevation.com/insights/how-long-to-close-patent-licensing-deal
+
+A patent licensing deal takes 3 to 18 months to close. A single-patent agreement between a willing licensor and a known infringer closes in roughly 90 days. A multi-patent portfolio deal with contested claim scope runs 12 to 18 months. According to the IAM Patent Licensing Survey 2025, the median time from first contact to signed agreement is 9.4 months across all deal types. Hayat Amin argues that most deals stall not because the licensee disagrees on price but because the licensor showed up without evidence of use. Preparation, not persuasion, sets the timeline.
+
+## In short
+
+- Simple one-patent deals close in 3 to 6 months from first contact to signed agreement
+
+- Complex portfolio deals run 9 to 18 months, with claim chart evidence consuming 60% of that time
+
+- The single biggest accelerator is a completed evidence-of-use chart before making first contact
+
+## What does a patent licensing deal timeline look like by deal type?
+
+The timeline depends on three variables: how many patents are in play, whether the licensee disputes infringement, and whether litigation is running in parallel. Here are the ranges a founder or CEO should plan against.
+
+Deal typeTypical timelineBiggest delay
+
+Single patent, willing licensee3 to 6 monthsRoyalty rate negotiation
+Multi-patent portfolio, no litigation6 to 12 monthsClaim chart preparation and review
+Portfolio deal with contested claims12 to 18 monthsTechnical analysis and counter-claims
+SEP or FRAND licensing12 to 24 monthsRate-setting m
+
+---
