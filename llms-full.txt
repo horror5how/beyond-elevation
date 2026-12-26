@@ -13252,3 +13252,29 @@ Private SaaS, all stages (2026 est.)1%KeyBanc 2026 AI x Software Survey
 Public enterprise SaaS (2025)19.8%PitchBook Q4
 
 ---
+
+## What Revenue Multiple Do AI Startups Get at Series B? The 2026 Numbers by Sector
+
+URL: https://beyondelevation.com/insights/what-revenue-multiple-ai-startups-series-b-2026
+
+AI startups at Series B trade at 15x to 41x trailing revenue in 2026. The median sits near 25x, according to PitchBook's Q1 2026 US VC Valuations Report and Carta's Q3 2026 State of Private Markets data. That range is wide because sub-sector, defensibility and net revenue retention matter more than ARR growth alone at this stage.
+
+Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line — it is the IP, the data moat and the switching cost underneath it.
+
+## In short
+
+- **Median Series B AI multiple: roughly 25x trailing revenue,** an 84% premium over non-AI peers at the same stage (PitchBook Q1 2026).
+
+- **AI agent and infrastructure companies sit at the top** (30x–41x). AI-enabled SaaS and vertical AI sit in the 15x–25x range.
+
+- **Net revenue retention above 130% and documented IP defensibility** are the two strongest predictors of a top-quartile multiple.
+
+## What multiple should a Series B AI startup expect?
+
+It depends on where you sit in the AI stack. Here are the 2026 ranges, drawn from PitchBook, Carta and public round data:
+
+AI Sub-SectorLowMedianTop Quartile
+
+Foundation Models & AI Infrastructure25x35x50x
+
+---
