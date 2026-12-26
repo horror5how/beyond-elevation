@@ -13224,3 +13224,31 @@ The 30 and 38 day benchmarks are APQC's, as reported by CPA Practice Advisor on 
 ## Which KPIs belong on an 
 
 ---
+
+## Can EBITDA Be Higher Than Revenue? Only When the Numbers Are Wrong
+
+URL: https://beyondelevation.com/insights/can-ebitda-be-higher-than-revenue
+
+No. In standard accounting, EBITDA cannot be higher than revenue. EBITDA starts from revenue and subtracts costs, so it always sits below the top line. According to PitchBook, the median EBITDA margin for public SaaS companies in 2025 was 19.8% of revenue — nowhere near 100%. When a financial model shows EBITDA above revenue, the add-backs are wrong.
+
+Hayat Amin, who reviews founder financial models as a fractional CFO at Beyond Elevation, puts it bluntly: "If your EBITDA is higher than your top line, someone has added back items that should never have left."
+
+## In short
+
+- EBITDA is derived from revenue minus costs, plus limited add-backs for depreciation, amortisation, interest and tax. It cannot exceed the revenue it starts from.
+
+- When EBITDA appears higher than revenue, the cause is almost always overstated add-backs, non-operating income mixed in, or a classification error.
+
+- The median EBITDA margin for private SaaS companies turned positive in 2026 at 1%, according to the KeyBanc AI x Software Survey. Even at scale, 20% to 35% is the healthy range.
+
+## What does a normal EBITDA margin look like?
+
+A normal EBITDA margin is positive and well below 50% of revenue. The table below shows 2025–2026 benchmarks from two of the most cited surveys in SaaS.
+
+SegmentMedian EBITDA marginSource
+
+Private SaaS, all stages (2025)-3%KeyBanc 2026 AI x Software Survey
+Private SaaS, all stages (2026 est.)1%KeyBanc 2026 AI x Software Survey
+Public enterprise SaaS (2025)19.8%PitchBook Q4
+
+---

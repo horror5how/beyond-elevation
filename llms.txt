@@ -739,5 +739,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Five Levers That Move an AI Startup From a 5x to a 20x Revenue Multiple](https://beyondelevation.com/insights/increase-ai-startup-revenue-multiple) — /insights/md/increase-ai-startup-revenue-multiple.md
 - [How Long Does It Take to Close a Patent Licensing Deal?](https://beyondelevation.com/insights/how-long-to-close-patent-licensing-deal) — /insights/md/how-long-to-close-patent-licensing-deal.md
 - [Accounting firm KPIs: the 7 numbers a managing partner should see live](https://beyondelevation.com/insights/accounting-firm-kpis) — /insights/md/accounting-firm-kpis.md
+- [Can EBITDA Be Higher Than Revenue? Only When the Numbers Are Wrong](https://beyondelevation.com/insights/can-ebitda-be-higher-than-revenue) — /insights/md/can-ebitda-be-higher-than-revenue.md
 
 > Full blog content available at /llms-full.txt
