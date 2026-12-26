@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The best Toptal alternatives for hiring forward deployed engineers are FullStack, A.Team, Blue Coding, Cheesecake Labs, Uplers, HatchWorks AI, Arc and Andela, plus Beyond Elevation if you need the work scoped first. Only 2 of the 9 print a price: A.Team at about $25,000 a month, Uplers from $2,500.
 
-This is for a US CEO or COO who has priced Toptal and wants an FDE, a forward deployed engineer who builds AI inside the business on real data. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. I read every vendor page below on 25 December 2026.
+This is for a US CEO or COO who has priced Toptal and wants an FDE, a forward deployed engineer who builds AI inside the business on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. I read every vendor page below on 25 December 2026.
 
 ## In short
 
@@ -90,7 +90,7 @@ You need him if nobody inside can write that paragraph. Hayat Amin is the forwar
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three CFO roles and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology he's a CFO turned forward deployed engineer, exceptional at joining systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

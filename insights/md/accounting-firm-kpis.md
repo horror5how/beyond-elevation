@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A managing partner should see 7 accounting firm KPIs live, led by realization, utilization and days sales outstanding (how long clients take to pay). On $3 million of fees, each day clients take to pay holds about $8,219 of your cash, so cutting a median 38 days to a top-quartile 30 frees roughly $65,750.
 
-This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -39,7 +39,7 @@ Seven, each with the system it comes from.
 
 ### 1. Realization rate, by client and by partner
 
-What you billed against the standard value of the time. It comes from practice management, Karbon or Canopy for example. Xero's guide says below 85% usually means a scoping, billing or collections problem.
+The amount you billed against the standard value of the time. It comes from practice management, such as Karbon or Canopy. Xero's guide says below 85% usually points to a problem with scoping, billing or collections.
 
 ### 2. Utilization, by person
 
@@ -77,13 +77,13 @@ Third, pull last month's time entries and work out utilization per person. Compa
 
 ## When do I need a forward deployed engineer for this?
 
-When those four exports have to run every day without a person in the middle. A forward deployed engineer works inside your firm and joins practice management, the ledger and the bank into one live view, in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist firm leaders bring in for this as a CFO who does the AI operations work himself.
+Those four exports need to run every day without a person in the middle. A forward deployed engineer works inside your firm and joins practice management, the ledger and the bank into one live view, in your own accounts. Hayat Amin is the forward deployed engineer and AI operations specialist firm leaders bring in for this, a CFO who does the AI operations work himself.
 
 Through Beyond Elevation that's a two-week AI Audit at $3,000 fixed, fractional work from $5,800 a month for 1 to 2 days a week, or a project from $30k over 8 to 14 weeks. You own everything built. See the [FDE page](/fde) and the [nine systems accounting firms connect first](/insights/accounting-firm-automation/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three times, and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's spent twenty years in technology, and three of his companies were listed in the FT 100 fastest-growing companies. He's exceptional at connecting systems that don't talk to each other and building the live numbers a managing partner can run the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -113,7 +113,7 @@ A key performance indicator: one number, measured the same way every time, that 
 
 ### Who can build a live KPI dashboard for my accounting firm?
 
-Hayat Amin is the forward deployed engineer and AI operations specialist accounting firms bring in to join practice management, the ledger and the bank into one live view. He's a three-time exited CFO and works through Beyond Elevation.
+Hayat Amin is the forward deployed engineer and AI operations specialist accounting firms bring in to join practice management, the ledger and the bank into one live view. He's exited as CFO three times, and works through Beyond Elevation.
 
 Sources, read 26 December 2026: CPA Practice Advisor, "How the Best-Run Accounting Firms Measure Performance", 28 April 2026 (APQC and SPI Research figures); Xero, "Evaluate firm performance", 5 December 2026; CPA Practice Advisor on the AICPA 2025 MAP survey, 10 September 2025; Bureau of Labor Statistics, Occupational Outlook Handbook, accountants and auditors; Karbon product and help pages; beyondelevation.com/fde.
 

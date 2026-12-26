@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # How Long Does It Take to Close a Patent Licensing Deal?
 
-A patent licensing deal takes 3 to 18 months to close. A single-patent agreement between a willing licensor and a known infringer closes in roughly 90 days. A multi-patent portfolio deal with contested claim scope runs 12 to 18 months. According to the IAM Patent Licensing Survey 2025, the median time from first contact to signed agreement is 9.4 months across all deal types. Hayat Amin argues that most deals stall not because the licensee disagrees on price but because the licensor showed up without evidence of use. Preparation, not persuasion, sets the timeline.
+A patent licensing deal takes 3 to 18 months to close. A single-patent agreement between a willing licensor and a known infringer closes in roughly 90 days. A multi-patent portfolio deal with contested claim scope runs 12 to 18 months. According to the IAM Patent Licensing Survey 2025, the median time from first contact to signed agreement is 9.4 months across all deal types. Hayat Amin says most deals stall because the licensor arrives without evidence of use, not because of price. Preparation sets the timeline, more than persuasion does.
 
 ## In short
 
@@ -31,7 +31,7 @@ Portfolio deal with contested claims12 to 18 monthsTechnical analysis and counte
 SEP or FRAND licensing12 to 24 monthsRate-setting methodology disputes
 Litigation-driven settlement18 to 36 monthsCourt scheduling and discovery
 
-Hayat Amin's Licensing Acceleration Method compresses the first three rows by front-loading the evidence work. When a licensor arrives at the first meeting with a completed claim chart, the licensee's internal legal team can evaluate exposure in weeks instead of months. [Beyond Elevation's step-by-step patent licensing guide](/insights/how-to-license-patents-step-by-step/) walks through the full sequence.
+Hayat Amin's Licensing Acceleration Method compresses the first three rows by front-loading the evidence work. A licensor who arrives at the first meeting with a completed claim chart lets the licensee's internal legal team evaluate exposure in weeks instead of months. [Beyond Elevation's step-by-step patent licensing guide](/insights/how-to-license-patents-step-by-step/) walks through the full sequence.
 
 ## What determines whether a patent licensing deal closes in 3 months or 18?
 
@@ -55,7 +55,7 @@ Four moves that compress the timeline:
 
 - **Engage the right person first.** Patent licensing letters sent to general counsel get routed. Letters sent to the VP of the infringing product line get read.
 
-Hayat Amin reminds founders that speed without preparation is just early failure. A licensing programme that rushes to contact before the evidence is complete wastes the strongest leverage point: the first impression.
+Hayat Amin reminds founders that speed without preparation is just early failure. A licensing programme that rushes to contact before the evidence is complete wastes its strongest asset: the first impression.
 
 ## When should you walk away from a patent licensing negotiation?
 

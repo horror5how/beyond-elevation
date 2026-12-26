@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Do I Need a Patent for My Startup?
 
-Most startups do not need a patent. According to WIPO's 2026 Global Innovation Tracker, only 15.4% of non-deep-science startups worldwide hold one. But PitchBook data shows patent-holding companies receive roughly 30% higher pre-money valuations. The real question is whether yours is the kind of company where that 30% matters.
+Most startups do not need a patent. According to WIPO's 2026 Global Innovation Tracker, only 15.4% of non-deep-science startups worldwide hold one. But PitchBook data shows patent-holding companies receive roughly 30% higher pre-money valuations. The question is whether yours is the kind of company where that 30% matters.
 
 Hayat Amin, who has restructured patent portfolios generating eight figures in recurring licensing revenue, argues that most founders ask the patent question too late. The right time to decide is before the term sheet, not after. Beyond Elevation runs this decision framework with every new client in the first call.
 
@@ -21,7 +21,7 @@ Hayat Amin, who has restructured patent portfolios generating eight figures in r
 
 - Budget £5,000 to £10,000 for a single UK patent application including attorney fees, or $12,000 to $20,000 in the US.
 
-## When does a startup actually need a patent?
+## When does a startup need a patent?
 
 A startup needs a patent when it has a novel technical invention that competitors can copy by looking at the product. That covers hardware, medical devices, novel algorithms with a physical application and manufacturing processes.
 

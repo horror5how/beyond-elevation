@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A forward deployed engineer builds AI inside the business systems and customer data your company runs on. A platform engineer builds the internal tools your own developers ship code with. If your AI work stalls on the ERP, the CRM or messy customer files, you need the first. A full time US platform engineer costs about $191,000 a year once benefits are added, and a forward deployed engineer about $307,000, on the sums below.
 
-This is for the CEO or COO of a US company with an AI budget and a backlog that isn't moving. [Hayat Amin](https://meethayat.com) wrote it. He's a CFO who has exited three companies and now works as an AI operations specialist, based between London, New York and Dubai. He does the forward deployed work himself, and the test below is the one he runs first.
+This is for the CEO or COO of a US company with an AI budget and a backlog that isn't moving. [Hayat Amin](https://meethayat.com) wrote it. He's a CFO who has exited three companies and is now an AI operations specialist, based between London, New York and Dubai. He does the forward deployed work himself, and the test below is the one he runs first.
 
 ## In short
 

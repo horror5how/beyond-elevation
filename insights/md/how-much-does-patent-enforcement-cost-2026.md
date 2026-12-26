@@ -32,7 +32,7 @@ Through appeal$1,300,000+
 
 Two numbers stand out. First, most of the cost lands before trial, in discovery. Electronic document review and expert depositions drive the spend. Second, cases involving non-practising entities cost 35 per cent more than competitor disputes, because NPE claims tend to involve broader discovery requests and larger document sets.
 
-Hayat Amin&rsquo;s Patent Enforcement ROI Test at [Beyond Elevation](https://beyondelevation.com) starts here: if enforcement cost exceeds 15 per cent of the realistic settlement range, the economics do not work. A five-minute calculation stops a founder from spending $1 million to recover $800,000. We have helped founders across dozens of enforcement decisions using this framework — see our [case studies](https://beyondelevation.com/case-studies) for the results.
+Hayat Amin&rsquo;s Patent Enforcement ROI Test at [Beyond Elevation](https://beyondelevation.com) starts here: if enforcement cost exceeds 15 per cent of the realistic settlement range, the economics do not work. A five-minute calculation stops a founder from spending $1 million to recover $800,000. See our [case studies](https://beyondelevation.com/case-studies) for how this has played out across other enforcement decisions.
 
 ## How much cheaper is UK patent enforcement?
 
@@ -48,7 +48,7 @@ Enforcement pays when expected recovery, multiplied by the probability of succes
 
 Three signals enforcement will pay:
 
-- The infringer earns over $5 million per year from the infringing product — enough to justify the litigation spend and ensure a meaningful award.
+- The infringer earns over $5 million a year from the infringing product, enough to justify the litigation spend and ensure a meaningful award.
 
 - Your patent claims are specific, well-drafted and have survived prior art challenges or reexamination.
 
@@ -58,7 +58,7 @@ Three signals to walk away:
 
 - The infringer is too small or early-stage to pay a meaningful award.
 
-- Your patent expires within three years — damages shrink with remaining patent life.
+- Your patent expires within three years, so damages shrink with the remaining patent life.
 
 - A voluntary licensing deal would return more. Hayat Amin showed this in a recent engagement: the founder was weeks from filing suit when a structured licensing approach returned more than double the projected litigation recovery, with zero discovery cost.
 
@@ -84,11 +84,11 @@ US patent cases take a median of two to three years from filing to resolution. U
 
 ### Can a startup afford to enforce a patent?
 
-Yes, if the case economics clear the three-times threshold. The IPEC was designed for smaller claimants with capped costs. In the US, contingency and hybrid fee structures reduce upfront spend. The test is expected recovery versus expected cost.
+Yes, if the case economics clear the three-times threshold. The IPEC was designed for smaller claimants with capped costs. In the US, contingency and hybrid fee structures reduce upfront spend. Weigh what you expect to recover against what you expect to spend.
 
 ### Is licensing cheaper than litigation?
 
-Almost always. Licensing costs &pound;5,000 to &pound;50,000 in legal fees. Litigation costs ten to a hundred times more. Hayat Amin argues that licensing should be the default enforcement strategy, with litigation held in reserve as leverage.
+Almost always. Licensing costs &pound;5,000 to &pound;50,000 in legal fees. Litigation costs ten to a hundred times more. Hayat Amin argues that licensing should be the default enforcement strategy, with litigation kept in reserve as a threat.
 
 **Hayat Amin prices patent enforcement decisions for founders at [Beyond Elevation](https://beyondelevation.com).** Before you spend on enforcement, know whether the numbers work.
 

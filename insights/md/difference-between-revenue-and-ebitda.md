@@ -9,13 +9,13 @@ site: Beyond Elevation
 
 # Difference Between Revenue and EBITDA: The Number Your Board Actually Cares About
 
-Revenue is total sales. EBITDA is what remains after you strip out operating costs but before interest, taxes, depreciation and amortisation. According to Bessemer Venture Partners' 2026 Cloud Index, the median public SaaS company runs a 16 per cent EBITDA margin on revenue growth of 22 per cent — a combination Hayat Amin calls the fastest way to tell whether a founder actually understands the difference between revenue and EBITDA or is flying blind on the number that prices their exit.
+Revenue is total sales. EBITDA is what remains after you strip out operating costs but before interest, taxes, depreciation and amortisation. According to Bessemer Venture Partners' 2026 Cloud Index, the median public SaaS company runs a 16 per cent EBITDA margin on revenue growth of 22 per cent, a combination Hayat Amin calls the fastest way to tell whether a founder understands the difference between revenue and EBITDA or is flying blind on the number that prices their exit.
 
 ## In short
 
-- Revenue is the top line — every pound or dollar of sales before any costs come off.
+- Revenue is the top line, every pound or dollar of sales before any costs come off.
 
-- EBITDA is operating profit before interest, taxes, depreciation and amortisation — the cash the business generates from operations.
+- EBITDA is operating profit before interest, taxes, depreciation and amortisation, the cash the business generates from operations.
 
 - Investors use revenue multiples for high-growth companies and EBITDA multiples for profitable ones. Using the wrong one misprices your exit by 30 to 50 per cent.
 
@@ -23,17 +23,17 @@ Revenue is total sales. EBITDA is what remains after you strip out operating cos
 
 Revenue is every pound of sales your company collects. EBITDA takes that number, subtracts the cost of goods sold, salaries, rent and other operating expenses, then adds back interest, taxes, depreciation and amortisation. The result shows how much cash the core business produces before financing decisions and accounting choices enter the picture.
 
-A worked example makes it concrete. A company with £5M in revenue, £3M in operating costs, £200K in depreciation and £50K in interest expense reports EBITDA of £2.2M. That is a 44 per cent EBITDA margin — strong for a Series B SaaS company, thin for an enterprise software firm at scale.
+A worked example makes it concrete. A company with £5M in revenue, £3M in operating costs, £200K in depreciation and £50K in interest expense reports EBITDA of £2.2M. That is a 44 per cent EBITDA margin, strong for a Series B SaaS company, thin for an enterprise software firm at scale.
 
 The difference between revenue and EBITDA matters because each number answers a different question. Revenue answers "how big is this business." EBITDA answers "does this business make money from its core operations."
 
 ## Why do investors switch from revenue to EBITDA?
 
-Net profit includes interest payments, tax jurisdiction choices and depreciation schedules — none of which reflect how well the company operates. EBITDA strips those out so investors can compare two businesses on the same terms regardless of how they are financed or where they are incorporated.
+Net profit includes interest payments, tax jurisdiction choices and depreciation schedules, none of which reflect how well the company operates. EBITDA strips those out so investors can compare two businesses on the same terms regardless of how they are financed or where they are incorporated.
 
 Hayat Amin argues that most founders over-index on revenue because growth is the story they tell in a pitch deck. "Your board cares about revenue when you are pre-profit," Hayat Amin says. "The moment you cross break-even, every serious investor flips to EBITDA. Founders who do not make that switch get repriced in the data room."
 
-Beyond Elevation's fractional CFOs see this disconnect in nine out of ten board packs: a detailed revenue waterfall and no EBITDA bridge. That gap signals to a buyer that finance is not investor-ready. See our guide on [the 7 EBITDA adjustments a fractional CFO makes before a raise](/insights/ebitda-adjustments-fractional-cfo-fundraise/).
+Beyond Elevation's fractional CFOs see this disconnect in nine out of ten board packs: a detailed revenue waterfall and no EBITDA bridge. That gap tells a buyer the finance function isn't ready for investors. See our guide on [the 7 EBITDA adjustments a fractional CFO makes before a raise](/insights/ebitda-adjustments-fractional-cfo-fundraise/).
 
 ## When should you value a company on revenue vs EBITDA?
 
@@ -56,7 +56,7 @@ Start with net income. Add back interest expense, income tax, depreciation and a
 
 Or start from revenue: subtract cost of goods sold and operating expenses, then add back depreciation and amortisation. Both routes reach the same number.
 
-The pitfall is adjusted EBITDA. Founders strip out one-off costs — legal fees, restructuring, founder salary — to show a higher number. Investors strip them back in. Hayat Amin says the gap between founder-adjusted EBITDA and investor-adjusted EBITDA is the single biggest source of pricing surprise in a sale process.
+The pitfall is adjusted EBITDA. Founders strip out one-off costs, legal fees, restructuring, founder salary, to show a higher number. Investors strip them back in. Hayat Amin says the gap between founder-adjusted EBITDA and investor-adjusted EBITDA is the single biggest source of pricing surprise in a sale process.
 
 ## What EBITDA margin should your company target?
 
@@ -98,7 +98,7 @@ No. EBITDA approximates operating cash flow but ignores working capital changes,
 
 Revenue matters more at pre-profit stages. EBITDA matters more once the company is profitable. Most acquirers of companies above £10M in revenue model their offer on EBITDA.
 
-Hayat Amin runs the finance function for founders who need their numbers investor-ready before the board asks. [Book a call with Beyond Elevation](https://beyondelevation.com) to see which number your exit will trade on.
+Hayat Amin runs the finance function for founders who need their numbers ready for the board before it asks. [Book a call with Beyond Elevation](https://beyondelevation.com) to see which number your exit will trade on.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*
