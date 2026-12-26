@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-25 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-26 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -57,24 +57,24 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1319 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1216 impressions, position 4.7)
 - best exit strategy for startups (107 impressions, position 12.0)
 - alternative to plative (100 impressions, position 24.2)
-- derwent data feeds (84 impressions, position 7.5)
-- ai startup valuation (82 impressions, position 5.3)
-- derwent patent analytics (75 impressions, position 6.1)
-- derwent patent analytics software (72 impressions, position 5.7)
-- derwent innovation pricing (68 impressions, position 6.3)
-- compare chemical patent search tools for substance extraction and speed (55 impressions, position 7.9)
-- ai company valuation (52 impressions, position 6.4)
-- ai startup valuations 2026 (42 impressions, position 6.6)
-- hayat amin (41 impressions, position 6.4)
+- ai startup valuation (85 impressions, position 5.2)
+- derwent data feeds (85 impressions, position 7.7)
+- derwent patent analytics (73 impressions, position 6.1)
+- derwent patent analytics software (67 impressions, position 5.6)
+- compare chemical patent search tools for substance extraction and speed (58 impressions, position 8.1)
+- derwent innovation pricing (55 impressions, position 7.7)
+- ai company valuation (49 impressions, position 6.4)
+- hayat amin (42 impressions, position 6.3)
+- ai startup valuations 2026 (42 impressions, position 6.5)
 - ai impact on startup valuations (39 impressions, position 6.9)
-- best novelty search tools (39 impressions, position 20.1)
-- clarivate competitors (35 impressions, position 8.5)
-- 409a valuation price (30 impressions, position 23.2)
-- ai training for small businesses (30 impressions, position 26.1)
-- derwent data analyzer (28 impressions, position 19.2)
+- best novelty search tools (38 impressions, position 20.2)
+- 409a valuation price (31 impressions, position 23.1)
+- ai training for small businesses (31 impressions, position 26.5)
+- accounting software implementation firm (29 impressions, position 28.3)
+- can ebitda be higher than revenue (28 impressions, position 8.6)
 - ai valuation multiples (27 impressions, position 28.1)
 - billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
 
@@ -96,22 +96,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- houston texans (GB, 100+ searches)
-- stock market today (GB, 500+ searches)
-- eastenders lauren (GB, 500+ searches)
-- nike (GB, 200+ searches)
-- coach (GB, 5000+ searches)
-- weather forecast (GB, 100+ searches)
-- h (GB, 200+ searches)
-- google gemini (GB, 100+ searches)
-- florence pugh (US, 2000+ searches)
-- gabriel iglesias (US, 200+ searches)
-- chicago weather (US, 1000+ searches)
-- flight attendant assists united landing (US, 200+ searches)
-- roblox (US, 5000+ searches)
-- countdown to christmas (US, 500+ searches)
-- what time is it (US, 500+ searches)
-- countdown (US, 200+ searches)
+- stock market today (GB, 200+ searches)
+- warriors vs nuggets (GB, 500+ searches)
+- cuba (GB, 200+ searches)
+- satoshi nakamoto (GB, 100+ searches)
+- white (GB, 100+ searches)
+- la rams (GB, 100+ searches)
+- monsoon (GB, 100+ searches)
+- james garner (GB, 100+ searches)
+- anya taylor-joy (US, 2000+ searches)
+- anderson cooper (US, 200+ searches)
+- stephen amell (US, 500+ searches)
+- paddy pimblett (US, 500+ searches)
+- iren (US, 200+ searches)
+- nfl standings seahawks (US, 20000+ searches)
+- masked singer (US, 1000+ searches)
+- jenny mccarthy (US, 500+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
