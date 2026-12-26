@@ -13278,3 +13278,35 @@ AI Sub-SectorLowMedianTop Quartile
 Foundation Models & AI Infrastructure25x35x50x
 
 ---
+
+## Dataset and Software Licensing: The $4.7 Billion Recurring Income Opportunity in 2026
+
+URL: https://beyondelevation.com/insights/dataset-software-licensing-market-2026
+
+The global data monetisation market is projected to reach $4.7 billion in 2026, growing at roughly 18 per cent a year, according to Mordor Intelligence. Add software licensing and the addressable pool exceeds $400 billion. Hayat Amin argues that most founders sit on licensable datasets or software and never collect a penny of recurring income from them — because their lawyers structure IP for protection, not revenue.
+
+## In short
+
+- Data licensing alone is a $4.7 billion market in 2026, growing at 18% CAGR (Mordor Intelligence)
+
+- 68% of new enterprise software spend now goes to subscription contracts, up from 54% two years ago (IDC, 2025)
+
+- A single dataset licence can generate $400K to $5M a year in recurring revenue when structured correctly
+
+## What does the licensing market look like by asset type?
+
+The numbers vary by what you are licensing. Here is what founders can benchmark against in 2026.
+
+Asset typeTypical annual licence rangeMarket growth (CAGR)
+
+Proprietary dataset$400K – $5M18.8%
+Software (SaaS model)$120K – $2M per licensee12.9%
+AI training data$200K – $3M per contract30.4%
+
+Sources: Mordor Intelligence (data monetisation, 2026), Precedence Research (SaaS, 2026), Knowledge Sourcing Intelligence (AI training data, 2026). Ranges reflect enterprise licensing; smaller deals exist below these floors.
+
+## Why is the licensing market growing faster than product sales?
+
+Subscription licensing grows faster because buyers want predictable cost and sellers want predicta
+
+---
