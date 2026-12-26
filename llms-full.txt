@@ -13191,3 +13191,35 @@ Portfolio deal with contested claims12 to 18 monthsTechnical analysis and counte
 SEP or FRAND licensing12 to 24 monthsRate-setting m
 
 ---
+
+## Accounting firm KPIs: the 7 numbers a managing partner should see live
+
+URL: https://beyondelevation.com/insights/accounting-firm-kpis
+
+A managing partner should see 7 accounting firm KPIs live, led by realization, utilization and days sales outstanding (how long clients take to pay). On $3 million of fees, each day clients take to pay holds about $8,219 of your cash, so cutting a median 38 days to a top-quartile 30 frees roughly $65,750.
+
+This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+
+## In short
+
+- APQC puts median days sales outstanding at about 38 days, with the top quarter at 30 days or less and the bottom quarter at 46 or more.
+
+- SPI Research found firm utilization closer to 68%, below the 75% many firms still plan around.
+
+- Xero says a realization rate below 85% usually points to problems with scoping, billing or collections.
+
+## What is a day of slow payment worth to my firm?
+
+Your annual fees divided by 365. Run this sum first, because it turns a ratio into cash.
+
+Annual feesCash per day of DSOMedian 38 daysTop quarter 30 daysCash freed
+
+$1,000,000$2,740$104,110$82,192$21,918
+$3,000,000$8,219$312,329$246,575$65,753
+$5,000,000$13,699$520,548$410,959$109,589
+
+The 30 and 38 day benchmarks are APQC's, as reported by CPA Practice Advisor on 28 April 2026. The sums are our arithmetic. Put your own fees in the first column.
+
+## Which KPIs belong on an accounting firm das
+
+---
