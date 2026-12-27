@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-26 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-27 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -33,10 +33,6 @@ This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt 
 Rules: the title answers the search in the searcher's own words. Skip anything `data/posts.json` already covers. Three runs a day must take three different rows, and across a week every buyer in section A gets a post. Only a CEO, founder or board member hiring help would search it. Never a loan topic. If every row is taken, fall back to Tier 6 and Tier 7.
 
 **A. What our buyers will search next (the living buyer model)**
-
-*CEO who raised a Series A or B*
-
-- what revenue multiple do ai startups get at series b (number to carry: multiples table by stage and sector; predicted from buyer signals)
 
 *company that wants an AI operations expert*
 
@@ -52,31 +48,31 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - /insights/how-does-ip-make-money (1 visitor)
 - /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
 - /insights/patent-litigation-funding-startup-guide-2026 (1 visitor)
-- /insights/what-is-a-chief-ip-officer (1 visitor)
 - /insights/4-types-of-intellectual-property (1 visitor)
+- /insights/what-is-a-chief-ip-officer (1 visitor)
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1216 impressions, position 4.7)
+- 2026 dataset template software licensing recurring income market opportunity (1096 impressions, position 4.7)
 - best exit strategy for startups (107 impressions, position 12.0)
 - alternative to plative (100 impressions, position 24.2)
-- ai startup valuation (85 impressions, position 5.2)
-- derwent data feeds (85 impressions, position 7.7)
-- derwent patent analytics (73 impressions, position 6.1)
-- derwent patent analytics software (67 impressions, position 5.6)
-- compare chemical patent search tools for substance extraction and speed (58 impressions, position 8.1)
-- derwent innovation pricing (55 impressions, position 7.7)
-- ai company valuation (49 impressions, position 6.4)
-- hayat amin (42 impressions, position 6.3)
+- ai startup valuation (84 impressions, position 5.2)
+- derwent data feeds (84 impressions, position 7.7)
+- derwent patent analytics (75 impressions, position 5.9)
+- derwent patent analytics software (65 impressions, position 5.6)
+- compare chemical patent search tools for substance extraction and speed (60 impressions, position 8)
+- ai company valuation (52 impressions, position 6.8)
+- derwent innovation pricing (49 impressions, position 6.3)
 - ai startup valuations 2026 (42 impressions, position 6.5)
+- hayat amin (40 impressions, position 6.2)
 - ai impact on startup valuations (39 impressions, position 6.9)
 - best novelty search tools (38 impressions, position 20.2)
-- 409a valuation price (31 impressions, position 23.1)
-- ai training for small businesses (31 impressions, position 26.5)
-- accounting software implementation firm (29 impressions, position 28.3)
-- can ebitda be higher than revenue (28 impressions, position 8.6)
-- ai valuation multiples (27 impressions, position 28.1)
-- billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
+- 409a valuation price (33 impressions, position 22.9)
+- accounting software implementation firm (30 impressions, position 28.4)
+- ai training for small businesses (29 impressions, position 26.0)
+- consumer data assets (29 impressions, position 10.5)
+- ai valuation multiples (28 impressions, position 28)
+- average startup runway before series a (27 impressions, position 5.9)
 
 **D. Questions typed into Google**
 
@@ -96,22 +92,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- stock market today (GB, 200+ searches)
-- warriors vs nuggets (GB, 500+ searches)
-- cuba (GB, 200+ searches)
-- satoshi nakamoto (GB, 100+ searches)
-- white (GB, 100+ searches)
-- la rams (GB, 100+ searches)
-- monsoon (GB, 100+ searches)
-- james garner (GB, 100+ searches)
-- anya taylor-joy (US, 2000+ searches)
-- anderson cooper (US, 200+ searches)
-- stephen amell (US, 500+ searches)
-- paddy pimblett (US, 500+ searches)
-- iren (US, 200+ searches)
-- nfl standings seahawks (US, 20000+ searches)
-- masked singer (US, 1000+ searches)
-- jenny mccarthy (US, 500+ searches)
+- h (GB, 100+ searches)
+- todd murphy (GB, 200+ searches)
+- david suchet ludwig christmas special (GB, 10000+ searches)
+- mavericks vs suns (GB, 500+ searches)
+- donald trump cuba news (GB, 2000+ searches)
+- bulls vs pistons (GB, 200+ searches)
+- paddy pimblett (GB, 200+ searches)
+- canadiens vs maple leafs (GB, 200+ searches)
+- lucien laviscount (US, 200+ searches)
+- baba miller (US, 200+ searches)
+- sj sharks (US, 200+ searches)
+- sean o&apos;malley (US, 200+ searches)
+- playoff picture (US, 2000+ searches)
+- joan rivers (US, 200+ searches)
+- john mulaney (US, 2000+ searches)
+- moon jupiter and mars (US, 1000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
