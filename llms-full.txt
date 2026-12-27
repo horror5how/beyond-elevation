@@ -13310,3 +13310,30 @@ Sources: Mordor Intelligence (data monetisation, 2026), Precedence Research (Saa
 Subscription licensing grows faster because buyers want predictable cost and sellers want predicta
 
 ---
+
+## What does dedicated support with a forward deployed engineer cost from a voice AI vendor?
+
+URL: https://beyondelevation.com/insights/voice-ai-vendor-forward-deployed-engineer-cost
+
+Dedicated support with a forward deployed engineer from a voice AI vendor is rarely priced on its own. You pay for it through a spending commitment. Telnyx gives its forward deployed engineering free to Voice AI customers who spend at least $5,000 a month, which is $60,000 a year. Retell, Vapi, Smallest.ai and Stream keep it on custom enterprise plans.
+
+This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
+
+## In short
+
+- Telnyx: forward deployed engineering is free for Voice AI customers with a $5,000 monthly communications spend.
+
+- Vapi: Pro has a $999 a month minimum and dedicated Slack. The "FDE Advisor" sits only on Premier, sold by direct sales at a custom price.
+
+- Retell, Smallest.ai and Stream list forward deployed engineers on enterprise plans only, with no published price.
+
+## Where does each vendor put its forward deployed engineer?
+
+Every one of them puts it behind the top plan. This is what each pricing page said when I read it on 27 December 2026.
+
+VendorWhere the engineer sitsPublished floor
+
+TelnyxFree forward deployed engineering for Voice AI use cases$5,000 a month communications spend
+Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a month minimum, with Slack 
+
+---
