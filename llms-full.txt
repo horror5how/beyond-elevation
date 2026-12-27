@@ -13391,3 +13391,23 @@ A typical week includes:
 - Review
 
 ---
+
+## Consumer Data Assets: What They Are Worth and How to Turn Them Into Revenue
+
+URL: https://beyondelevation.com/insights/consumer-data-assets-what-they-are-worth
+
+Consumer data assets — the first-party records your customers generate through transactions, usage and behaviour — sit inside a global data monetisation market worth $4.7 billion in 2025 and growing at 19% a year, according to [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/data-monetization-market). Hayat Amin argues that most companies own consumer data worth six figures in annual licensing income and have never counted it.
+
+## In short
+
+- A consumer data asset is any first-party dataset your business collects directly from customers that has commercial value to a third party: transaction histories, usage logs, preference signals, behavioural patterns.
+
+- 90% of S&P 500 market value sits in intangible assets and 83% of that intangible value never appears on a balance sheet ([Ocean Tomo, 2025](https://www.aap.com.au/aapreleases/cision20260212ae86540)). Data is the fastest-growing unmeasured category.
+
+- 64% of companies do not actively seek monetisation opportunities across their intellectual property, including data ([Deloitte Legal, 2024](https://www.deloitte.com/content/dam/assets-shared/docs/services/legal/2024/deloitte-legal-the-impact-of-intangibles-unlock-unseen-value-feb2024.pdf)). The gap between what companies own and what they earn from it is the opportunity.
+
+## What counts as a consumer data asset?
+
+A consumer data asset is any structured dataset collected directly from your customers that a third party would pay to access. First-party 
+
+---
