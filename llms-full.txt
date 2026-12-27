@@ -13365,3 +13365,29 @@ Fractional CTOAI Operations Operator
 **Manages**Engineers and architects
 
 ---
+
+## What Does an AI Operations Specialist Do? The Role That Turns AI Pilots Into Production
+
+URL: https://beyondelevation.com/insights/what-does-an-ai-operations-specialist-do
+
+An AI operations specialist designs, deploys and maintains AI systems inside a company's day-to-day workflows. According to Gartner, more than 30 per cent of generative AI projects are abandoned after proof of concept — not because the technology fails, but because nobody owns the work between a successful demo and a running production system.
+
+## In short
+
+- An AI operations specialist selects, deploys, monitors and maintains AI systems so they run reliably in production, not just in a demo.
+
+- The role covers vendor evaluation, data pipeline design, process automation, model monitoring and staff training.
+
+- Companies pay &pound;3,000–&pound;10,000 a month for a fractional AI operations operator, or &pound;100,000–&pound;180,000 a year for a full-time hire in the UK.
+
+Hayat Amin, who places fractional AI operations operators through [Beyond Elevation](https://beyondelevation.com), argues the role is closer to a plant manager than a data scientist: &ldquo;You are not building models. You are running a production system that happens to include them.&rdquo;
+
+## What does an AI operations specialist do day to day?
+
+An AI operations specialist maps business processes to AI tools, deploys the tools, and measures whether they save time or money. If an invoice-processing agent drifts from 97 per cent accuracy to 89 per cent, the specialist diagnoses whether the problem is data drift, a prompt change or a vendor update — and fixes it the same day.
+
+A typical week includes:
+
+- Review
+
+---
