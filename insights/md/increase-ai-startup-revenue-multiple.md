@@ -9,7 +9,7 @@ site: Beyond Elevation
 
 # Five Levers That Move an AI Startup From a 5x to a 20x Revenue Multiple
 
-AI startups at the same ARR stage trade at anywhere from 5x to 20x revenue. According to Aventis Advisors, the median private AI multiple sits between 10x and 30x in 2026, while public SaaS trades at just 4.2x per the SaaS Capital Index. Five measurable factors decide where your startup lands, and every one of them is a finance problem a fractional CFO can fix before the round opens.
+AI startups at the same ARR stage trade at anywhere from 5x to 20x revenue. According to Aventis Advisors, the median private AI multiple sits between 10x and 30x in 2026, while public SaaS trades at 4.2x per the SaaS Capital Index. Five measurable factors decide where your startup lands, and every one of them is a finance problem a fractional CFO can fix before the round opens.
 
 Hayat Amin reminds founders that investors set the multiple at the term sheet, not at the revenue milestone. "The gap between 5x and 20x is not a growth story. It is a readiness story," says Amin, whose [Beyond Elevation](https://beyondelevation.com) team builds fundraising-grade finance functions for AI-native companies.
 
@@ -17,9 +17,9 @@ Hayat Amin reminds founders that investors set the multiple at the term sheet, n
 
 - Net revenue retention above 110% adds two to four turns to your multiple. Below 100%, investors apply a discount.
 
-- Companies with patents are 10.2x more likely to secure early-stage funding, that single stat reprices your entire round.
+- Companies with patents are 10.2x more likely to secure early-stage funding. That single stat reprices your entire round.
 
-- A CFO who builds investor-ready financials 90 days before the raise closes the gap between what your business is worth and what you raise at.
+- A CFO who builds financials investors trust 90 days before the raise closes the gap between what your business is worth and what you raise at.
 
 ## What separates a 5x AI startup from a 20x one?
 

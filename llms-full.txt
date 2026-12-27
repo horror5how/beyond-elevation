@@ -13088,7 +13088,7 @@ URL: https://beyondelevation.com/insights/toptal-alternatives-forward-deployed-e
 
 The best Toptal alternatives for hiring forward deployed engineers are FullStack, A.Team, Blue Coding, Cheesecake Labs, Uplers, HatchWorks AI, Arc and Andela, plus Beyond Elevation if you need the work scoped first. Only 2 of the 9 print a price: A.Team at about $25,000 a month, Uplers from $2,500.
 
-This is for a US CEO or COO who has priced Toptal and wants an FDE, a forward deployed engineer who builds AI inside the business on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and now works as an AI operations specialist, based between London, New York and Dubai. I read every vendor page below on 25 December 2026.
+This is for a US CEO or COO who has priced Toptal and wants an FDE, a forward deployed engineer who builds AI inside the business on real data. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and is now an AI operations specialist, based between London, New York and Dubai. I read every vendor page below on 25 December 2026.
 
 ## In short
 
@@ -13111,7 +13111,7 @@ Blue CodingOnboard in 1 to 2 weeksNone stated30 to 40% below US hiring
 Uplers3 to 5 profiles in 2 days30 day cancellationFrom $2,500 a month
 ArcFreelancers in 72 hoursNone stated$0 until you hire
 
-The sum to run: monthly fee times months, plus yo
+The sum to run: monthly fee times months, plus your tea
 
 ---
 
@@ -13143,7 +13143,7 @@ The commercial trigger matters as much as the technical one. According to PitchB
 
 URL: https://beyondelevation.com/insights/increase-ai-startup-revenue-multiple
 
-AI startups at the same ARR stage trade at anywhere from 5x to 20x revenue. According to Aventis Advisors, the median private AI multiple sits between 10x and 30x in 2026, while public SaaS trades at just 4.2x per the SaaS Capital Index. Five measurable factors decide where your startup lands, and every one of them is a finance problem a fractional CFO can fix before the round opens.
+AI startups at the same ARR stage trade at anywhere from 5x to 20x revenue. According to Aventis Advisors, the median private AI multiple sits between 10x and 30x in 2026, while public SaaS trades at 4.2x per the SaaS Capital Index. Five measurable factors decide where your startup lands, and every one of them is a finance problem a fractional CFO can fix before the round opens.
 
 Hayat Amin reminds founders that investors set the multiple at the term sheet, not at the revenue milestone. "The gap between 5x and 20x is not a growth story. It is a readiness story," says Amin, whose [Beyond Elevation](https://beyondelevation.com) team builds fundraising-grade finance functions for AI-native companies.
 
@@ -13151,9 +13151,9 @@ Hayat Amin reminds founders that investors set the multiple at the term sheet, n
 
 - Net revenue retention above 110% adds two to four turns to your multiple. Below 100%, investors apply a discount.
 
-- Companies with patents are 10.2x more likely to secure early-stage funding, that single stat reprices your entire round.
+- Companies with patents are 10.2x more likely to secure early-stage funding. That single stat reprices your entire round.
 
-- A CFO who builds investor-ready financials 90 days before the raise closes the gap between what your business is worth and what you raise at.
+- A CFO who builds financials investors trust 90 days before the raise closes the gap between what your business is worth and what you raise at.
 
 ## What separates a 5x AI startup from a 20x one?
 
@@ -13161,7 +13161,8 @@ Five inputs explain most of the spread: revenue quality, gross margin, net reten
 
 LeverBelow averageTop quartileMultiple impact
 
-Recurring revenue shareUnder 70%Above 90%+3
+Recurring revenue shareUnder 70%Above 90%+3–5x
+
 
 ---
 
@@ -13199,7 +13200,7 @@ URL: https://beyondelevation.com/insights/accounting-firm-kpis
 
 A managing partner should see 7 accounting firm KPIs live, led by realization, utilization and days sales outstanding (how long clients take to pay). On $3 million of fees, each day clients take to pay holds about $8,219 of your cash, so cutting a median 38 days to a top-quartile 30 frees roughly $65,750.
 
-This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai.
+This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) has exited three companies as CFO. He's an AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -13221,7 +13222,7 @@ $5,000,000$13,699$520,548$410,959$109,589
 
 The 30 and 38 day benchmarks are APQC's, as reported by CPA Practice Advisor on 28 April 2026. The sums are our arithmetic. Put your own fees in the first column.
 
-## Which KPIs belong on an 
+## Which KPIs belong on an account
 
 ---
 
@@ -13229,7 +13230,7 @@ The 30 and 38 day benchmarks are APQC's, as reported by CPA Practice Advisor on 
 
 URL: https://beyondelevation.com/insights/can-ebitda-be-higher-than-revenue
 
-No. In standard accounting, EBITDA cannot be higher than revenue. EBITDA starts from revenue and subtracts costs, so it always sits below the top line. According to PitchBook, the median EBITDA margin for public SaaS companies in 2025 was 19.8% of revenue — nowhere near 100%. When a financial model shows EBITDA above revenue, the add-backs are wrong.
+No. In standard accounting, EBITDA cannot be higher than revenue. EBITDA starts from revenue and subtracts costs, so it always sits below the top line. According to PitchBook, the median EBITDA margin for public SaaS companies in 2025 was 19.8% of revenue, nowhere near 100%. If a financial model shows EBITDA above revenue, the add-backs are wrong.
 
 Hayat Amin, who reviews founder financial models as a fractional CFO at Beyond Elevation, puts it bluntly: "If your EBITDA is higher than your top line, someone has added back items that should never have left."
 
@@ -13237,19 +13238,19 @@ Hayat Amin, who reviews founder financial models as a fractional CFO at Beyond E
 
 - EBITDA is derived from revenue minus costs, plus limited add-backs for depreciation, amortisation, interest and tax. It cannot exceed the revenue it starts from.
 
-- When EBITDA appears higher than revenue, the cause is almost always overstated add-backs, non-operating income mixed in, or a classification error.
+- EBITDA appearing higher than revenue almost always comes down to overstated add-backs, non-operating income mixed in, or a classification error.
 
 - The median EBITDA margin for private SaaS companies turned positive in 2026 at 1%, according to the KeyBanc AI x Software Survey. Even at scale, 20% to 35% is the healthy range.
 
 ## What does a normal EBITDA margin look like?
 
-A normal EBITDA margin is positive and well below 50% of revenue. The table below shows 2025–2026 benchmarks from two of the most cited surveys in SaaS.
+A normal EBITDA margin is positive and well below 50% of revenue. The table below shows 2025 to 2026 benchmarks from two of the most cited surveys in SaaS.
 
 SegmentMedian EBITDA marginSource
 
 Private SaaS, all stages (2025)-3%KeyBanc 2026 AI x Software Survey
 Private SaaS, all stages (2026 est.)1%KeyBanc 2026 AI x Software Survey
-Public enterprise SaaS (2025)19.8%PitchBook Q4
+Public enterprise SaaS (2025)19.8%PitchBook Q4 20
 
 ---
 
@@ -13259,13 +13260,13 @@ URL: https://beyondelevation.com/insights/what-revenue-multiple-ai-startups-seri
 
 AI startups at Series B trade at 15x to 41x trailing revenue in 2026. The median sits near 25x, according to PitchBook's Q1 2026 US VC Valuations Report and Carta's Q3 2026 State of Private Markets data. That range is wide because sub-sector, defensibility and net revenue retention matter more than ARR growth alone at this stage.
 
-Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line — it is the IP, the data moat and the switching cost underneath it.
+Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line, it is the IP, the data moat and the switching cost underneath it.
 
 ## In short
 
 - **Median Series B AI multiple: roughly 25x trailing revenue,** an 84% premium over non-AI peers at the same stage (PitchBook Q1 2026).
 
-- **AI agent and infrastructure companies sit at the top** (30x–41x). AI-enabled SaaS and vertical AI sit in the 15x–25x range.
+- **AI agent and infrastructure companies sit at the top** (30x, 41x). AI-enabled SaaS and vertical AI sit in the 15x, 25x range.
 
 - **Net revenue retention above 130% and documented IP defensibility** are the two strongest predictors of a top-quartile multiple.
 
@@ -13275,7 +13276,7 @@ It depends on where you sit in the AI stack. Here are the 2026 ranges, drawn fro
 
 AI Sub-SectorLowMedianTop Quartile
 
-Foundation Models & AI Infrastructure25x35x50x
+Foundation Models & AI Infrastructure25x35x50
 
 ---
 
@@ -13283,7 +13284,7 @@ Foundation Models & AI Infrastructure25x35x50x
 
 URL: https://beyondelevation.com/insights/dataset-software-licensing-market-2026
 
-The global data monetisation market is projected to reach $4.7 billion in 2026, growing at roughly 18 per cent a year, according to Mordor Intelligence. Add software licensing and the addressable pool exceeds $400 billion. Hayat Amin argues that most founders sit on licensable datasets or software and never collect a penny of recurring income from them — because their lawyers structure IP for protection, not revenue.
+The global data monetisation market is projected to reach $4.7 billion in 2026, growing at roughly 18 per cent a year, according to Mordor Intelligence. Add software licensing and the addressable pool exceeds $400 billion. Hayat Amin argues that most founders sit on licensable datasets or software and never collect a penny of recurring income from them, because their lawyers structure IP for protection, not revenue.
 
 ## In short
 
@@ -13307,7 +13308,7 @@ Sources: Mordor Intelligence (data monetisation, 2026), Precedence Research (Saa
 
 ## Why is the licensing market growing faster than product sales?
 
-Subscription licensing grows faster because buyers want predictable cost and sellers want predicta
+Subscription licensing grows faster because buyers want predictable cost and sellers want predictab
 
 ---
 
@@ -13317,7 +13318,7 @@ URL: https://beyondelevation.com/insights/voice-ai-vendor-forward-deployed-engin
 
 Dedicated support with a forward deployed engineer from a voice AI vendor is rarely priced on its own. You pay for it through a spending commitment. Telnyx gives its forward deployed engineering free to Voice AI customers who spend at least $5,000 a month, which is $60,000 a year. Retell, Vapi, Smallest.ai and Stream keep it on custom enterprise plans.
 
-This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
+This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. He has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
 
 ## In short
 
@@ -13334,6 +13335,6 @@ Every one of them puts it behind the top plan. This is what each pricing page sa
 VendorWhere the engineer sitsPublished floor
 
 TelnyxFree forward deployed engineering for Voice AI use cases$5,000 a month communications spend
-Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a month minimum, with Slack 
+Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a month minimum, 
 
 ---

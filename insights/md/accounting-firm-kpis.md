@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 A managing partner should see 7 accounting firm KPIs live, led by realization, utilization and days sales outstanding (how long clients take to pay). On $3 million of fees, each day clients take to pay holds about $8,219 of your cash, so cutting a median 38 days to a top-quartile 30 frees roughly $65,750.
 
-This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai.
+This is for the managing partner or COO of a US accounting or bookkeeping firm whose time, billing and receivables only meet in a Monday spreadsheet. [Hayat Amin](https://meethayat.com) has exited three companies as CFO. He's an AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -83,7 +83,7 @@ Through Beyond Elevation that's a two-week AI Audit at $3,000 fixed, fractional 
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited as CFO three times, and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three times. He's an AI operations specialist who has worked for some of the fastest-growing companies in the world, and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.
 
 He's spent twenty years in technology, and three of his companies were listed in the FT 100 fastest-growing companies. He's exceptional at connecting systems that don't talk to each other and building the live numbers a managing partner can run the week on. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

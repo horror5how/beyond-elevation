@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Dedicated support with a forward deployed engineer from a voice AI vendor is rarely priced on its own. You pay for it through a spending commitment. Telnyx gives its forward deployed engineering free to Voice AI customers who spend at least $5,000 a month, which is $60,000 a year. Retell, Vapi, Smallest.ai and Stream keep it on custom enterprise plans.
 
-This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
+This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. He has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
 
 ## In short
 
@@ -73,7 +73,7 @@ If the vendor won't connect two of those systems, you need someone who will. Hay
 
 ## About Hayat Amin
 
-Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+Hayat Amin has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 After twenty years in technology and three FT 100 fastest-growing company listings, he's a CFO turned forward deployed engineer. He's exceptional at connecting systems that don't talk to each other, which is where most voice agents stall. Book [Hayat Amin](https://meethayat.com) at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

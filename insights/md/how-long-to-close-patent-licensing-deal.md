@@ -55,7 +55,7 @@ Four moves that compress the timeline:
 
 - **Engage the right person first.** Patent licensing letters sent to general counsel get routed. Letters sent to the VP of the infringing product line get read.
 
-Hayat Amin reminds founders that speed without preparation is just early failure. A licensing programme that rushes to contact before the evidence is complete wastes its strongest asset: the first impression.
+Hayat Amin reminds founders that speed without preparation is early failure. A licensing programme that rushes to contact before the evidence is complete wastes its strongest asset: the first impression.
 
 ## When should you walk away from a patent licensing negotiation?
 
