@@ -106,3 +106,16 @@ Live at the start: `/api/slots?s=call` 576 slots in Europe/London (first 21 Dec 
 Closed: the zone note from 24 Nov. Mail HQ 50ef7d6 (17 Dec) fills a link's empty time zone from where Hayat's device says he is, so `/call` now runs on London time instead of the Google Calendar setting (still Dubai). The link's 09:00-23:00 hours now read as London wall clock, which is why slots run to 22:30 London; that is the link's own setting, not changed here.
 
 Still open: `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:165`, latent while both links have no daily cap); B22 (slots and submit read settings separately, `lib/booking.js:459`); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); new, low: if Mail HQ cannot be reached on a cold instance, `BASE_LINK` has no zone and `slots()` falls back to `calendarTz()` (`lib/booking.js:212`), which is the Google setting still on Dubai, so 9-18 would be offered in Dubai hours until Mail HQ answers again. Not changed: the right fallback zone is Hayat's call (update the Google Calendar setting, or pin `BASE_LINK.tz`).
+
+## cto-weekly, 28 Dec 2026
+
+Live at the start: `/api/slots?s=call` 558 slots in Europe/London (first 28 Dec 09:00 UTC, last 27 Jan 22:30 UTC, matching the link's 09:00-23:00 hours), `/call` 200 with `book.js?v=8`, deploys green. No engine change since 7 Dec; this pass re-read `lib/booking.js` and `api/`.
+
+Fixed (pushed to main 28 Dec 2026 in 1de28496, `node --check`, run by hand against a stubbed Google; slots and page re-checked live after the deploy):
+
+| Severity | Where | Finding |
+|---|---|---|
+| medium | `lib/booking.js:434` (sendDueReminders) | one event Google refused to mark threw out of the loop, so every later meeting in that run got no reminder from Clara, again on each tick while it failed. Stubbed run: before, threw with 0 sent; after, the failure is logged and the next meeting's reminder goes |
+| low | `lib/booking.js:271` (addr) | a guest name outside ASCII (José, 李) went raw into the To header of the confirmation and the reminders, which is not valid mail. Now RFC 2047 encoded words, each under 75 characters; plain names unchanged |
+
+Still open: `/api/book` rate limit (needs a store); B17 (cap counted from mailed confirmations, `lib/booking.js:165`, latent while both links have no daily cap); B22 (slots and submit read settings separately); the daily cap stops counting a meeting once it has ended and switches off when the Gmail search fails (latent, no cap set); with Mail HQ unreachable on a cold instance the page falls back to the Google Calendar zone (`lib/booking.js:212`; the setting was Dubai when last read); new, low: `npm audit` lists 14 advisories (11 high, mostly undici) in packages only `scripts/` can use; the booking engine and `api/` load nothing but Node's own `crypto`.
