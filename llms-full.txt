@@ -13496,3 +13496,29 @@ These numbers assume a standard cloud ERP such as Xero, QuickBooks or Sage and o
 Start with accounts payable. AP has the highest manual-hour count and the most structure
 
 ---
+
+## How Fast Should a Startup Grow After Series A?
+
+URL: https://beyondelevation.com/insights/how-fast-should-a-startup-grow-after-series-a
+
+The median Series A startup grows revenue 77% year over year, according to SVB data on US venture-backed tech companies raising since 2024. The top quartile grows 219% or faster. But the number your board cares about is not the median — it is the rate that keeps your runway above 18 months while the unit economics hold.
+
+## In short
+
+- Median post-Series A revenue growth is 77% YoY; top quartile is 219%+, per SVB's 2025 dataset.
+
+- The T2D3 framework — triple, triple, double, double, double — sets the five-year bar most VCs still reference.
+
+- Growth rate without burn context is meaningless. A 150% grower burning $800K a month is less fundable than a 60% grower burning $200K.
+
+Hayat Amin argues that the first question every Series A founder should answer is not "how fast are we growing" but "how much does each point of growth cost us." As a fractional CFO who sits inside post-raise companies, Hayat sees the same mistake quarterly: boards celebrate a headline growth number while the cash runway shrinks to single digits. Beyond Elevation's fractional CFOs build the reporting that shows both numbers on the same page, every month.
+
+## What growth rate do Series A investors actually expect?
+
+Series A investors expect 2x to 3x annual revenue growth for B2B SaaS companies between $2M and $5M ARR. Below $2M, they judge rate of change month over month. Above $5M, they want growth to hold while margins improve.
+
+ARR bandMedian YoY growthTop quartile YoY growthWhat investors watch
+
+Unde
+
+---
