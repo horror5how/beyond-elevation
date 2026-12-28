@@ -13438,3 +13438,26 @@ ControlOWASP risks it coversThe test
 2. Human approval before it pays, sends, deletes or 
 
 ---
+
+## Does a Seed Stage Startup Need a CFO? The Revenue and Burn Trigger Table
+
+URL: https://beyondelevation.com/insights/does-a-seed-stage-startup-need-a-cfo
+
+A seed stage startup needs a CFO when monthly burn passes £75,000 or monthly revenue passes £50,000. Below those lines, a bookkeeper and an accountant cover it. Above them, cash decisions happen weekly, investor questions need clean numbers, and the founder's spreadsheet stops being reliable. Hayat Amin, who has built the finance function inside more than a dozen post-seed companies, argues that the right move is almost never a full-time hire — it is a fractional CFO at £2,000 to £4,000 a month.
+
+ ## In short
+
+ 
+ - The trigger is burn rate or revenue, not the round name. A seed startup burning £40,000 a month needs a bookkeeper. One burning £80,000 needs a CFO.
+ - A fractional CFO at seed stage costs £2,000 to £4,000 a month for 8 to 12 hours of work — roughly 3 to 5 per cent of a typical seed burn rate.
+ - A full-time CFO before Series A wastes six figures on a role that needs fewer than 10 hours a week at this stage.
+ 
+ ## What monthly burn rate triggers the need for a CFO?
+
+ The trigger is a number, not a stage name. According to a 2026 analysis of Carta portfolio data, the median seed stage startup burns between £60,000 and £85,000 a month gross. Once burn crosses £75,000, the financial decisions — runway modelling, vendor negotiations, board reporting — stack up faster than a founder can handle in spare hours.
+
+ Hayat Amin's CFO Trigger Table, used at [Beyond Elevation](https://beyondelevation.com) during every new engagement, maps it this way:
+
+   Monthly burnMonthly re
+
+---
