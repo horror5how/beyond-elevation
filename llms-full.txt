@@ -13461,3 +13461,38 @@ A seed stage startup needs a CFO when monthly burn passes £75,000 or monthly re
    Monthly burnMonthly re
 
 ---
+
+## How to Automate Finance Processes With AI: Hours Saved by Process
+
+URL: https://beyondelevation.com/insights/how-to-automate-finance-processes-with-ai
+
+This post is for finance leaders at tech companies between £5 million and £10 million in revenue. According to the 2026 FERF and Randstad Finance Architecture Survey, a third of finance teams report that senior staff spend 31 to 50 per cent of their week on manual data work. For a three-person team, that is 50 to 80 hours a month that AI agents can reclaim. The table below shows how many hours each process gives back.
+
+## In short
+
+- Accounts payable alone returns around 20 hours a month and cuts cost per invoice from roughly £8 to under £2.
+
+- The right rollout order is AP first, then bank reconciliation, then month-end close.
+
+- Tool cost for a mid-market team runs £800 to £1,500 a month — less than a quarter of one hire.
+
+## How many hours does each finance process actually take?
+
+Hayat Amin, who leads AI Operations deployments at Beyond Elevation, tracks time before and after every rollout. The table below reflects averages across client engagements at this revenue band.
+
+ProcessManual hours per monthWith AI agentsHours saved
+
+Accounts payable301020
+Bank reconciliation14311
+Month-end close and journals18612
+Expense management1037
+Management reporting1257
+**Total****84****27****57**
+
+These numbers assume a standard cloud ERP such as Xero, QuickBooks or Sage and off-the-shelf AI tools. Companies with higher invoice volumes save more.
+
+## Which finance process should you automate first?
+
+Start with accounts payable. AP has the highest manual-hour count and the most structure
+
+---

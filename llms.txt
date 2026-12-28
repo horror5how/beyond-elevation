@@ -748,5 +748,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Consumer Data Assets: What They Are Worth and How to Turn Them Into Revenue](https://beyondelevation.com/insights/consumer-data-assets-what-they-are-worth) — /insights/md/consumer-data-assets-what-they-are-worth.md
 - [How to secure AI agents in the enterprise: 10 risks, 6 controls](https://beyondelevation.com/insights/how-to-secure-ai-agents-in-the-enterprise) — /insights/md/how-to-secure-ai-agents-in-the-enterprise.md
 - [Does a Seed Stage Startup Need a CFO? The Revenue and Burn Trigger Table](https://beyondelevation.com/insights/does-a-seed-stage-startup-need-a-cfo) — /insights/md/does-a-seed-stage-startup-need-a-cfo.md
+- [How to Automate Finance Processes With AI: Hours Saved by Process](https://beyondelevation.com/insights/how-to-automate-finance-processes-with-ai) — /insights/md/how-to-automate-finance-processes-with-ai.md
 
 > Full blog content available at /llms-full.txt
