@@ -33,13 +33,13 @@ Sources: Mordor Intelligence (data monetisation, 2026), Precedence Research (Saa
 
 ## Why is the licensing market growing faster than product sales?
 
-Subscription licensing grows faster because buyers want predictable cost and sellers want predictable revenue. IDC reports that 68 per cent of new enterprise software spend in 2025 went to subscription contracts, up from 54 per cent in 2023. That structural shift is a tailwind for any founder who can wrap a dataset or software module into a recurring licence.
+Subscription licensing grows faster because buyers want predictable cost and sellers want predictable revenue. IDC reports that 68 per cent of new enterprise software spend in 2025 went to subscription contracts, up from 54 per cent in 2023. That shift works in favour of any founder who can wrap a dataset or software module into a recurring licence.
 
 [Beyond Elevation](https://beyondelevation.com) starts with the revenue model, not the patent filing. "Protection is a cost. Licensing is a business model," says Hayat Amin. Work backwards from who would pay to access your data or software, then build the IP structure around that income stream.
 
 ## What recurring income can a founder expect?
 
-A single proprietary dataset licensed to three to five enterprise buyers typically generates $400,000 to $5 million a year in recurring revenue. Beyond Elevation has deployed these structures across multiple industries, see the full [data licensing pricing formula](/insights/data-licensing-pricing-formula-2026/) for the worked maths.
+A single proprietary dataset licensed to three to five enterprise buyers typically generates $400,000 to $5 million a year in recurring revenue. Beyond Elevation has deployed these structures across multiple industries. See the full [data licensing pricing formula](/insights/data-licensing-pricing-formula-2026/) for the worked maths.
 
 **Worked example.** A SaaS company owns a proprietary analytics engine. It licences the underlying dataset to two non-competing verticals at $600K a year each. That is $1.2 million in incremental recurring revenue from an asset that was sitting in a database costing money to store.
 
@@ -67,11 +67,11 @@ The standard template has five elements:
 
 - **Audit and compliance clause**, protects against revenue leakage
 
-For the seven clauses that separate revenue machines from free data giveaways, see the [data licensing agreement guide](/insights/data-licensing-agreement-7-clauses-2026/).
+For the seven clauses that separate a licence that pays from one that gives your data away for free, see the [data licensing agreement guide](/insights/data-licensing-agreement-7-clauses-2026/).
 
 ## When should you not license your data or software?
 
-Licensing is wrong when the data is your core product and licensing it would arm a competitor. It is also wrong when you cannot enforce the terms, if the dataset is easily replicable from public sources, the licence has no teeth.
+Licensing is wrong when the data is your core product and licensing it would arm a competitor. It's also wrong when you cannot enforce the terms. If the dataset is easily replicable from public sources, the licence has no teeth.
 
 Hayat Amin reminds founders that the 10.2x stat still holds: companies with patents are 10.2 times more likely to secure early-stage funding. That applies to data IP too. Investors price the defensibility of your data moat when they write the cheque. If you cannot defend it, licensing it is a short game.
 

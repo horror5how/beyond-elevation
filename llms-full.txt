@@ -13260,7 +13260,7 @@ URL: https://beyondelevation.com/insights/what-revenue-multiple-ai-startups-seri
 
 AI startups at Series B trade at 15x to 41x trailing revenue in 2026. The median sits near 25x, according to PitchBook's Q1 2026 US VC Valuations Report and Carta's Q3 2026 State of Private Markets data. That range is wide because sub-sector, defensibility and net revenue retention matter more than ARR growth alone at this stage.
 
-Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line, it is the IP, the data moat and the switching cost underneath it.
+Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line. It's the IP, the data moat and the switching cost underneath it.
 
 ## In short
 
@@ -13276,7 +13276,7 @@ It depends on where you sit in the AI stack. Here are the 2026 ranges, drawn fro
 
 AI Sub-SectorLowMedianTop Quartile
 
-Foundation Models & AI Infrastructure25x35x50
+Foundation Models & AI Infrastructure25x35x50x
 
 ---
 
@@ -13318,7 +13318,7 @@ URL: https://beyondelevation.com/insights/voice-ai-vendor-forward-deployed-engin
 
 Dedicated support with a forward deployed engineer from a voice AI vendor is rarely priced on its own. You pay for it through a spending commitment. Telnyx gives its forward deployed engineering free to Voice AI customers who spend at least $5,000 a month, which is $60,000 a year. Retell, Vapi, Smallest.ai and Stream keep it on custom enterprise plans.
 
-This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. He has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
+This is for the US CEO or COO buying a voice agent and working out what the vendor's engineer costs. [Hayat Amin](https://meethayat.com) wrote it. He's exited three companies as CFO and now works in AI operations, based between London, New York and Dubai. He reads these contracts as a CFO and builds the integrations himself.
 
 ## In short
 
@@ -13335,7 +13335,7 @@ Every one of them puts it behind the top plan. This is what each pricing page sa
 VendorWhere the engineer sitsPublished floor
 
 TelnyxFree forward deployed engineering for Voice AI use cases$5,000 a month communications spend
-Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a month minimum, 
+Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a month minimum, with Slack b
 
 ---
 
@@ -13343,7 +13343,7 @@ Vapi"FDE Advisor" in a named support team, Premier onlyCustom. Pro is $999 a mon
 
 URL: https://beyondelevation.com/insights/fractional-cto-vs-ai-operations-operator
 
-Most companies that think they need a fractional CTO actually need an AI operations operator. According to Lightcast's 2026 data, 97% of fractional executive postings come from small and mid-sized companies — exactly the companies where the CTO-versus-operator confusion costs the most time and money. Hayat Amin, founder of [Beyond Elevation](https://beyondelevation.com), says the question is not which title sounds better. It is which problem you are solving.
+Most companies that think they need a fractional CTO need an AI operations operator instead. According to Lightcast's 2026 data, 97% of fractional executive postings come from small and mid-sized companies, exactly the companies where the CTO-versus-operator confusion costs the most time and money. Hayat Amin, founder of [Beyond Elevation](https://beyondelevation.com), says the real question is which problem you're solving, not which title sounds better.
 
 ## In short
 
@@ -13353,16 +13353,16 @@ Most companies that think they need a fractional CTO actually need an AI operati
 
 - The wrong hire wastes 6 to 12 months because the person solves a problem your company does not have.
 
-## What does each role actually do?
+## What does each role do?
 
 A fractional CTO designs your technical architecture, hires and manages engineers, and owns the product roadmap. This role fits companies that sell a software product and need someone to lead the engineering team 2 to 4 days a month.
 
-An AI operations operator connects your existing tools with AI agents, automates manual workflows, and measures the hours and costs saved. This role fits companies that run on spreadsheets, email, and off-the-shelf software — and want AI to handle the repetitive work.
+An AI operations operator connects your existing tools with AI agents, automates manual workflows, and measures the hours and costs saved. This role fits companies that run on spreadsheets, email, and off-the-shelf software, and want AI to handle the repetitive work.
 
 Fractional CTOAI Operations Operator
 
 **Primary job**Build and ship a tech productWire AI into existing business processes
-**Manages**Engineers and architects
+**Manages**Engineers and architectsTools, agents,
 
 ---
 
@@ -13370,25 +13370,25 @@ Fractional CTOAI Operations Operator
 
 URL: https://beyondelevation.com/insights/what-does-an-ai-operations-specialist-do
 
-An AI operations specialist designs, deploys and maintains AI systems inside a company's day-to-day workflows. According to Gartner, more than 30 per cent of generative AI projects are abandoned after proof of concept — not because the technology fails, but because nobody owns the work between a successful demo and a running production system.
+An AI operations specialist designs, deploys and maintains AI systems inside a company's day-to-day workflows. According to Gartner, more than 30 per cent of generative AI projects are abandoned after proof of concept. The technology usually works. Nobody owns the work between a successful demo and a running production system.
 
 ## In short
 
-- An AI operations specialist selects, deploys, monitors and maintains AI systems so they run reliably in production, not just in a demo.
+- An AI operations specialist selects, deploys, monitors and maintains AI systems so they keep running reliably in production, long after the demo is over.
 
 - The role covers vendor evaluation, data pipeline design, process automation, model monitoring and staff training.
 
-- Companies pay &pound;3,000–&pound;10,000 a month for a fractional AI operations operator, or &pound;100,000–&pound;180,000 a year for a full-time hire in the UK.
+- Companies pay £3,000, £10,000 a month for a fractional AI operations operator, or £100,000, £180,000 a year to employ someone full-time in the UK.
 
 Hayat Amin, who places fractional AI operations operators through [Beyond Elevation](https://beyondelevation.com), argues the role is closer to a plant manager than a data scientist: &ldquo;You are not building models. You are running a production system that happens to include them.&rdquo;
 
 ## What does an AI operations specialist do day to day?
 
-An AI operations specialist maps business processes to AI tools, deploys the tools, and measures whether they save time or money. If an invoice-processing agent drifts from 97 per cent accuracy to 89 per cent, the specialist diagnoses whether the problem is data drift, a prompt change or a vendor update — and fixes it the same day.
+An AI operations specialist maps business processes to AI tools, deploys the tools, and measures whether they save time or money. If an invoice-processing agent drifts from 97 per cent accuracy to 89 per cent, the specialist diagnoses whether the problem is data drift, a prompt change or a vendor update, and fixes it the same day.
 
 A typical week includes:
 
-- Review
+- Reviewing model perfo
 
 ---
 
@@ -13396,7 +13396,7 @@ A typical week includes:
 
 URL: https://beyondelevation.com/insights/consumer-data-assets-what-they-are-worth
 
-Consumer data assets — the first-party records your customers generate through transactions, usage and behaviour — sit inside a global data monetisation market worth $4.7 billion in 2025 and growing at 19% a year, according to [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/data-monetization-market). Hayat Amin argues that most companies own consumer data worth six figures in annual licensing income and have never counted it.
+Consumer data assets, the first-party records your customers generate through transactions, usage and behaviour, sit inside a global data monetisation market worth $4.7 billion in 2025 and growing at 19% a year, according to [Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/data-monetization-market). Hayat Amin argues that most companies own consumer data worth six figures in annual licensing income and have never counted it.
 
 ## In short
 
@@ -13408,7 +13408,7 @@ Consumer data assets — the first-party records your customers generate through
 
 ## What counts as a consumer data asset?
 
-A consumer data asset is any structured dataset collected directly from your customers that a third party would pay to access. First-party 
+A consumer data asset is any structured dataset collected directly from your customers that a third party would pay to access. First-party da
 
 ---
 
@@ -13418,13 +13418,13 @@ URL: https://beyondelevation.com/insights/how-to-secure-ai-agents-in-the-enterpr
 
 To secure AI agents in the enterprise, put six controls in place before an agent touches live systems: its own login, human approval for risky actions, untrusted inputs, approved connectors only, a sandbox, and an off switch that works in under an hour. Together they cover all 10 risks on the OWASP agent list.
 
-This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. He's exited three CFO roles, now works as an AI operations specialist, and is based between London, New York and Dubai.
 
 ## In short
 
 - 40.7% of organizations say an AI agent has already led to a security incident, in RSA's December 2026 survey of 2,551 leaders.
 
-- Where access can be cut within the hour, 22% had an incident. Where it takes more than a week, 70% did.
+- Organizations that can cut access within the hour had a 22% incident rate. Those that take more than a week had 70%.
 
 - Only 33% have more than half of their agents tied to a named human owner with proper access controls.
 
@@ -13435,6 +13435,6 @@ Six controls cover all ten. OWASP, a non-profit software security community, pub
 ControlOWASP risks it coversThe test
 
 1. Own login, narrow access, named ownerTool misuse (ASI02), identity and privilege abuse (ASI03)Can you name the person who owns each agent?
-2. Human approval before it pays, sends, deletes or publishesHuman-agent tr
+2. Human approval before it pays, sends, deletes or 
 
 ---

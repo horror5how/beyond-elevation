@@ -50,7 +50,7 @@ It appears higher in three scenarios. All of them are errors or misclassificatio
 
 **2. Non-operating income mixed into the numerator.** An asset sale, a legal settlement or investment gains included above the EBITDA line. These inflate the figure without reflecting how the core business runs. Strip them out and EBITDA drops back below revenue.
 
-**3. Stock-based compensation (SBC) treated as invisible.** It's a real cost, since it dilutes shareholders. Adding it back inflates EBITDA margins by 15 to 25 percentage points at growth-stage companies. Investors see through it.
+**3. Stock-based compensation (SBC) added back as if it cost nothing.** It's a real cost, because it dilutes shareholders. Adding it back inflates EBITDA margins by 15 to 25 percentage points at growth-stage companies. Investors see through it.
 
 ## What should you do when EBITDA appears higher than revenue?
 
@@ -92,7 +92,7 @@ Standard EBITDA does not add back SBC. Many companies exclude it in their adjust
 
 ### Why do investors use EBITDA instead of net income?
 
-EBITDA strips out financing decisions, tax structures and depreciation methods, making companies with different capital structures comparable. It is not perfect, it ignores real cash costs, but it is the standard starting point for valuation.
+EBITDA strips out financing decisions, tax structures and depreciation methods, so companies with different capital structures become comparable. It ignores real cash costs, but it's still the standard starting point for valuation.
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

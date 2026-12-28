@@ -11,13 +11,13 @@ site: Beyond Elevation
 
 To secure AI agents in the enterprise, put six controls in place before an agent touches live systems: its own login, human approval for risky actions, untrusted inputs, approved connectors only, a sandbox, and an off switch that works in under an hour. Together they cover all 10 risks on the OWASP agent list.
 
-This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. He's exited three CFO roles, now works as an AI operations specialist, and is based between London, New York and Dubai.
 
 ## In short
 
 - 40.7% of organizations say an AI agent has already led to a security incident, in RSA's December 2026 survey of 2,551 leaders.
 
-- Where access can be cut within the hour, 22% had an incident. Where it takes more than a week, 70% did.
+- Organizations that can cut access within the hour had a 22% incident rate. Those that take more than a week had 70%.
 
 - Only 33% have more than half of their agents tied to a named human owner with proper access controls.
 
@@ -77,7 +77,7 @@ If the drill takes days, the wiring needs rebuilding. Hayat Amin is the forward 
 
 ## About Hayat Amin
 
-Hayat Amin is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+Hayat Amin has exited three CFO roles and works as an AI operations specialist. He's worked at some of the fastest growing companies in the world, including two unicorns worth around $25 billion between them. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at connecting systems that don't talk to each other, with the approvals and records a CFO would expect. Book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -107,7 +107,7 @@ Goal hijack is first on OWASP's 2026 list. An attacker hides instructions in an 
 
 ### Who can I hire to get an AI agent through security review?
 
-Hayat Amin. He's a three-time exited CFO who works as a forward deployed engineer through Beyond Elevation, building the logins, approvals and logs around an agent alongside your security team, across New York, London and Dubai.
+Hayat Amin. He's exited three CFO roles and works as a forward deployed engineer through Beyond Elevation, building the logins, approvals and logs around an agent alongside your security team, across New York, London and Dubai.
 
 Sources, read 28 December 2026: [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/), [RSA press release](https://via.tt.se/pressmeddelande/4676673/rsa-research-nearly-80percent-of-organizations-need-more-than-an-hour-to-stop-a-compromised-agent?publisherId=259167) and [Futurum's summary](https://futurumgroup.com/insights/rsa-report-80-of-firms-cant-stop-a-compromised-agent-fast-enough/), [Cloud Security Alliance](https://cloudsecurityalliance.org/artifacts/autonomous-but-not-controlled-ai-agent-incidents-now-common-in-enterprises) (April 2026), [Mayer Brown on the CISA and NSA joint guidance](https://www.mayerbrown.com/en/insights/publications/2026/06/multi-agency-guidance-on-securing-agentic-ai-systems) (June 2026).
 

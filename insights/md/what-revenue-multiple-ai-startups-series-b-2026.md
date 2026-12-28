@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 AI startups at Series B trade at 15x to 41x trailing revenue in 2026. The median sits near 25x, according to PitchBook's Q1 2026 US VC Valuations Report and Carta's Q3 2026 State of Private Markets data. That range is wide because sub-sector, defensibility and net revenue retention matter more than ARR growth alone at this stage.
 
-Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line, it is the IP, the data moat and the switching cost underneath it.
+Hayat Amin argues that most Series B founders walk into investor meetings quoting a revenue number when they should be quoting a defensibility number. "The multiple is not a reward for growth. It is a price the market puts on the probability you keep the growth," Hayat says. Beyond Elevation's work with AI founders at this stage consistently shows that the gap between a 15x and a 35x multiple is almost never the ARR line. It's the IP, the data moat and the switching cost underneath it.
 
 ## In short
 
@@ -35,7 +35,7 @@ AI Services & Professional Services6x10x15x
 
 *Sources: PitchBook Q1 2026 US VC Valuations Report, Carta State of Private Markets Q1, Q3 2026, agentmarketcap.ai stage-specific analysis.*
 
-The pattern is clear: the closer you sit to the infrastructure layer, the higher the multiple. But Hayat Amin's view is that this is a temporary shape. "In 18 months the infrastructure layer compresses. The companies that hold their multiples are the ones with proprietary data or enforceable IP, not the ones with the best GPU allocation," Hayat argues.
+The closer you sit to the infrastructure layer, the higher the multiple. But Hayat Amin thinks this shape is temporary. "In 18 months the infrastructure layer compresses. The companies that hold their multiples are the ones with proprietary data or enforceable IP, not the ones with the best GPU allocation," Hayat argues.
 
 ## What drives the gap between 15x and 41x at Series B?
 
@@ -43,7 +43,7 @@ Three factors explain almost all of the variance at this stage.
 
 **1. Net revenue retention.** Companies above 130% NRR command multiples 40 to 60% higher than those below 110%. At Series B, investors treat NRR as a proxy for product-market fit that compounds.
 
-**2. IP defensibility.** Companies with patents are 10.2x more likely to secure early-stage funding, and the premium holds at Series B. A documented patent portfolio, trade secret register or exclusive data licence shifts the conversation from "can you grow" to "can anyone else copy this." Beyond Elevation's fractional Chief IP Officers run this assessment, see our [case studies](https://beyondelevation.com/case-studies) for how the defensibility gap translates to real multiples.
+**2. IP defensibility.** Companies with patents are 10.2x more likely to secure early-stage funding, and the premium holds at Series B. A documented patent portfolio, trade secret register or exclusive data licence shifts the conversation from "can you grow" to "can anyone else copy this." Beyond Elevation's fractional Chief IP Officers run this assessment. See our [case studies](https://beyondelevation.com/case-studies) for how the defensibility gap translates to real multiples.
 
 **3. Gross margin.** AI companies with gross margins above 70% trade at roughly 2x the multiple of those below 50%. GPU costs, inference spend and human-in-the-loop labour are the three margin killers investors flag at Series B diligence.
 
