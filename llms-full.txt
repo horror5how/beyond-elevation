@@ -13411,3 +13411,30 @@ Consumer data assets — the first-party records your customers generate through
 A consumer data asset is any structured dataset collected directly from your customers that a third party would pay to access. First-party 
 
 ---
+
+## How to secure AI agents in the enterprise: 10 risks, 6 controls
+
+URL: https://beyondelevation.com/insights/how-to-secure-ai-agents-in-the-enterprise
+
+To secure AI agents in the enterprise, put six controls in place before an agent touches live systems: its own login, human approval for risky actions, untrusted inputs, approved connectors only, a sandbox, and an off switch that works in under an hour. Together they cover all 10 risks on the OWASP agent list.
+
+This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
+
+## In short
+
+- 40.7% of organizations say an AI agent has already led to a security incident, in RSA's December 2026 survey of 2,551 leaders.
+
+- Where access can be cut within the hour, 22% had an incident. Where it takes more than a week, 70% did.
+
+- Only 33% have more than half of their agents tied to a named human owner with proper access controls.
+
+## What are the 10 risks, and which control covers each?
+
+Six controls cover all ten. OWASP, a non-profit software security community, published its Top 10 for Agentic Applications in December 2025. We've grouped its fixes into six jobs. Score one point for each test you pass today.
+
+ControlOWASP risks it coversThe test
+
+1. Own login, narrow access, named ownerTool misuse (ASI02), identity and privilege abuse (ASI03)Can you name the person who owns each agent?
+2. Human approval before it pays, sends, deletes or publishesHuman-agent tr
+
+---
