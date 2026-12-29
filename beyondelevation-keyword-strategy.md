@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2026-12-28 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2026-12-29 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
 
@@ -36,8 +36,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *CEO who raised a Series A or B*
 
-- how fast should a startup grow after series a (number to carry: growth rate benchmark by ARR band; typed into Google)
-- does a seed stage startup need a cfo (number to carry: cost and revenue trigger table; typed into Google)
 - how much should a series a company spend on headcount (number to carry: payroll as share of spend; predicted from buyer signals)
 - what revenue per employee should a series a have (number to carry: revenue per employee benchmark by stage; predicted from buyer signals)
 - what goes in a board pack after series a (number to carry: board pack page list and metric count; predicted from buyer signals)
@@ -59,9 +57,7 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 *company that wants an AI operations expert*
 
-- how to secure ai agents in the enterprise (number to carry: risk list with control count; typed into Google)
 - how to automate accounts payable with ai agents (number to carry: cost per invoice before and after; typed into Google)
-- how to automate finance processes with ai (number to carry: hours saved by process; typed into Google)
 - do you need clean data before using ai agents (number to carry: readiness score and weeks needed; typed into Google)
 - how many ai pilots fail to reach production (number to carry: failure rate table by cause; typed into Google)
 - how to measure ai agent accuracy in production (number to carry: override rate benchmark; typed into Google)
@@ -71,37 +67,37 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 - /insights/ai-startup-revenue-multiples-by-stage-2026 (2 visitors)
 - /insights/is-10-percent-royalty-good (2 visitors)
-- /insights/is-ai-generated-content-copyrightable-2026 (1 visitor)
 - /insights/ai-operations-vs-hiring-developers (1 visitor)
 - /insights/how-to-license-patents-step-by-step (1 visitor)
 - /insights/how-does-ip-make-money (1 visitor)
 - /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
 - /insights/patent-litigation-funding-startup-guide-2026 (1 visitor)
-- /insights/what-is-a-chief-ip-officer (1 visitor)
 - /insights/4-types-of-intellectual-property (1 visitor)
+- /insights/what-is-a-chief-ip-officer (1 visitor)
+- /insights/patent-data-visualization-compared (1 visitor)
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (1000 impressions, position 4.7)
-- best exit strategy for startups (107 impressions, position 12.0)
-- alternative to plative (96 impressions, position 24.3)
-- ai startup valuation (83 impressions, position 5.3)
-- derwent data feeds (80 impressions, position 7.7)
-- derwent patent analytics (71 impressions, position 5.8)
-- derwent patent analytics software (66 impressions, position 5.7)
-- compare chemical patent search tools for substance extraction and speed (64 impressions, position 8.0)
-- derwent innovation pricing (53 impressions, position 10.3)
-- ai company valuation (50 impressions, position 6.8)
-- ai startup valuations 2026 (42 impressions, position 6.6)
-- hayat amin (40 impressions, position 6.2)
+- 2026 dataset template software licensing recurring income market opportunity (896 impressions, position 4.7)
+- best exit strategy for startups (109 impressions, position 12.3)
+- alternative to plative (95 impressions, position 24.3)
+- derwent data feeds (81 impressions, position 7.7)
+- ai startup valuation (80 impressions, position 4.9)
+- compare chemical patent search tools for substance extraction and speed (67 impressions, position 8.3)
+- ai company valuation (51 impressions, position 6.9)
+- ai startup valuations 2026 (43 impressions, position 6.5)
+- hayat amin (40 impressions, position 5.9)
 - ai impact on startup valuations (39 impressions, position 6.9)
 - best novelty search tools (37 impressions, position 20.5)
-- 409a valuation price (35 impressions, position 22.7)
-- accounting software implementation firm (31 impressions, position 28.5)
-- ai training for small businesses (30 impressions, position 26.3)
+- 409a valuation price (36 impressions, position 23.1)
+- clarivate competitors (35 impressions, position 9.1)
+- accounting software implementation firm (32 impressions, position 28.6)
+- ai training for small businesses (31 impressions, position 26.3)
 - ai valuation multiples (29 impressions, position 27.9)
 - average startup runway before series a (29 impressions, position 6.0)
 - carta 409a valuation cost (28 impressions, position 15.1)
+- billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
+- derwent data analyzer (27 impressions, position 20)
 
 **D. Questions typed into Google**
 
@@ -120,22 +116,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 **Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
 
-- australia vs new zealand (GB, 2000+ searches)
-- donald trump cuba news (GB, 10000+ searches)
-- m (GB, 100+ searches)
-- tiakola (GB, 200+ searches)
-- sheikh hasina (GB, 100+ searches)
-- nuggets vs pacers (GB, 100+ searches)
-- clippers vs 76ers (GB, 500+ searches)
-- lakers vs grizzlies (GB, 1000+ searches)
-- brad pitt streaming movie number one (US, 200+ searches)
-- joe biden (US, 200+ searches)
-- weather los angeles (US, 200+ searches)
-- joe russo doomsday credits scene (US, 200+ searches)
-- isaiah likely (US, 200+ searches)
-- 내일 날씨 (US, 500+ searches)
-- army vs virginia tech prediction (US, 200+ searches)
-- terry crews (US, 200+ searches)
+- australia vs new zealand (GB, 1000+ searches)
+- nuggets vs timberwolves (GB, 200+ searches)
+- twitch (GB, 200+ searches)
+- 2027 (GB, 200+ searches)
+- suns vs warriors (GB, 500+ searches)
+- dwp payments (GB, 1000+ searches)
+- jake weatherald (GB, 100+ searches)
+- lions vs giants (GB, 2000+ searches)
+- spider man brand new day netflix (US, 500+ searches)
+- geraldo rivera (US, 200+ searches)
+- nate bargatze (US, 200+ searches)
+- kona fire (US, 200+ searches)
+- powerball winning numbers (US, 1000+ searches)
+- nikola jokic (US, 500+ searches)
+- rudy gobert (US, 500+ searches)
+- nuggets (US, 10000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
