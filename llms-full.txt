@@ -13555,3 +13555,33 @@ This is our arithmetic, and it assumes the gaps fall at random. For your own num
 ## What are the 7 checks to run fi
 
 ---
+
+## What Revenue Per Employee Should a Series A Startup Have? The 2026 Benchmarks
+
+URL: https://beyondelevation.com/insights/what-revenue-per-employee-series-a-startup
+
+A good Series A startup produces about $130,000 in annual revenue per employee. Top-quartile companies hit $200,000 or more. The number tells investors how efficiently you turn headcount into revenue, and it matters more after a raise because every new hire either compounds that efficiency or dilutes it.
+
+This post is for the CEO or CFO who just closed a Series A and needs to know whether the team is the right size for the revenue. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and works as a fractional CFO, based between London, New York and Dubai. He tracks this metric in every board pack he builds.
+
+## In short
+
+- Median revenue per employee at Series A is about $130,000, based on SaaS Capital and ICONIQ benchmarks for companies under $25 million ARR.
+
+- Top quartile is $200,000 or higher. Bottom quartile is below $70,000.
+
+- The number should rise with each funding stage. If it falls after you hire, you are adding cost faster than revenue.
+
+## What are the revenue per employee benchmarks by stage?
+
+Benchmarks climb with each funding round because later-stage companies have had more time to build repeatable revenue on a fixed team. The table below uses annualised revenue divided by average full-time headcount.
+
+StageBottom quartileMedianTop quartile
+
+Seed$40,000$94,000$150,000
+Series A$68,000$130,000$214,000
+Series B$100,000$158,000$280,000
+
+Sources: SaaS Capital 2025 annual survey, ICONIQ Growth Compass, and aggregated 2026 startup benchmarks. Figures 
+
+---

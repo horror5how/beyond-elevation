@@ -751,5 +751,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How to Automate Finance Processes With AI: Hours Saved by Process](https://beyondelevation.com/insights/how-to-automate-finance-processes-with-ai) — /insights/md/how-to-automate-finance-processes-with-ai.md
 - [How Fast Should a Startup Grow After Series A?](https://beyondelevation.com/insights/how-fast-should-a-startup-grow-after-series-a) — /insights/md/how-fast-should-a-startup-grow-after-series-a.md
 - [Do you need clean data before using AI agents? 7 checks to run first](https://beyondelevation.com/insights/do-you-need-clean-data-before-using-ai-agents) — /insights/md/do-you-need-clean-data-before-using-ai-agents.md
+- [What Revenue Per Employee Should a Series A Startup Have? The 2026 Benchmarks](https://beyondelevation.com/insights/what-revenue-per-employee-series-a-startup) — /insights/md/what-revenue-per-employee-series-a-startup.md
 
 > Full blog content available at /llms-full.txt
