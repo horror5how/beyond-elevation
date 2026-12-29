@@ -9,19 +9,19 @@ site: Beyond Elevation
 
 # How Fast Should a Startup Grow After Series A?
 
-The median Series A startup grows revenue 77% year over year, according to SVB data on US venture-backed tech companies raising since 2024. The top quartile grows 219% or faster. But the number your board cares about is not the median — it is the rate that keeps your runway above 18 months while the unit economics hold.
+The median Series A startup grows revenue 77% year over year, according to SVB data on US venture-backed tech companies raising since 2024. The top quartile grows 219% or faster. But what your board actually tracks is the rate that keeps your runway above 18 months while the unit economics hold, not the median.
 
 ## In short
 
 - Median post-Series A revenue growth is 77% YoY; top quartile is 219%+, per SVB's 2025 dataset.
 
-- The T2D3 framework — triple, triple, double, double, double — sets the five-year bar most VCs still reference.
+- The T2D3 framework, triple, triple, double, double, double, sets the five-year bar most VCs still reference.
 
 - Growth rate without burn context is meaningless. A 150% grower burning $800K a month is less fundable than a 60% grower burning $200K.
 
-Hayat Amin argues that the first question every Series A founder should answer is not "how fast are we growing" but "how much does each point of growth cost us." As a fractional CFO who sits inside post-raise companies, Hayat sees the same mistake quarterly: boards celebrate a headline growth number while the cash runway shrinks to single digits. Beyond Elevation's fractional CFOs build the reporting that shows both numbers on the same page, every month.
+Hayat Amin argues that the first question every Series A founder should answer is "how much does each point of growth cost us," not "how fast are we growing." As a fractional CFO who sits inside post-raise companies, Hayat sees the same mistake quarterly: boards celebrate a headline growth number while the cash runway shrinks to single digits. Beyond Elevation's fractional CFOs build the reporting that shows both numbers on the same page, every month.
 
-## What growth rate do Series A investors actually expect?
+## What growth rate do Series A investors expect?
 
 Series A investors expect 2x to 3x annual revenue growth for B2B SaaS companies between $2M and $5M ARR. Below $2M, they judge rate of change month over month. Above $5M, they want growth to hold while margins improve.
 
@@ -39,11 +39,11 @@ AI-native startups in 2026 often grow faster because their cost of delivery scal
 
 ## What is the T2D3 growth framework?
 
-T2D3 means triple your ARR twice, then double it three times in a row — the five-year path from $1M to $72M ARR. Forum VC describes it as the most common growth expectation among Series A and B investors.
+T2D3 means triple your ARR twice, then double it three times in a row, the five-year path from $1M to $72M ARR. Forum VC describes it as the most common growth expectation among Series A and B investors.
 
 Year one: $1M to $3M. Year two: $3M to $9M. Year three: $9M to $18M. Year four: $18M to $36M. Year five: $36M to $72M. In practice, fewer than 10% of companies complete it.
 
-Hayat Amin's view is direct: T2D3 is a venture capital sales pitch, not a planning tool. "I have never built a finance model around T2D3," Hayat says. "I build around what the sales data supports next quarter, not what a framework says you should do in year four." Beyond Elevation uses what Hayat Amin calls the **Growth-Burn Diagnostic** — a quarterly check that pairs the actual growth rate against the marginal cost of the last $100K in new ARR. If the cost is rising while the rate is flat, the model is breaking before the board deck shows it.
+Hayat Amin's view is direct: T2D3 is a venture capital sales pitch, not a planning tool. "I have never built a finance model around T2D3," Hayat says. "I build around what the sales data supports next quarter, not what a framework says you should do in year four." Beyond Elevation uses what Hayat Amin calls the **Growth-Burn Diagnostic**, a quarterly check that pairs the actual growth rate against the marginal cost of the last $100K in new ARR. If the cost is rising while the rate is flat, the model is breaking before the board deck shows it.
 
 ## When does burn rate matter more than growth rate?
 
@@ -55,7 +55,7 @@ The metric to track is **burn multiple**: net burn divided by net new ARR. Under
 
 ## How do you know if you are growing fast enough after Series A?
 
-You are growing fast enough when your growth rate and your burn together score above 40 on the Rule of 40 — revenue growth percentage plus free cash flow margin. SaaS Capital's 2026 survey puts the median Rule of 40 score at 15%, with top quartile at 35%.
+You are growing fast enough when your growth rate and your burn together score above 40 on the Rule of 40, revenue growth percentage plus free cash flow margin. SaaS Capital's 2026 survey puts the median Rule of 40 score at 15%, with top quartile at 35%.
 
 If your score is below 15%, you are either growing too slowly or spending too much to grow. Hayat Amin runs this calculation monthly for every fractional CFO engagement. The diagnostic takes ten minutes with a clean P&L and tells you whether to press on growth or cut burn before the next board meeting.
 
@@ -85,7 +85,7 @@ Below 50% growth, most Series B investors will pass unless your margins are exce
 
 ### Does the growth benchmark change for AI startups?
 
-AI startups in 2026 trade at higher multiples, so investors expect faster growth — often 3x or more in the first year post-raise. But the efficiency bar is higher too. An AI company burning $1M a month with no gross margin improvement will not get a pass on growth alone.
+AI startups in 2026 trade at higher multiples, so investors expect faster growth, often 3x or more in the first year post-raise. But the efficiency bar is higher too. An AI company burning $1M a month with no gross margin improvement will not get a pass on growth alone.
 
 Beyond Elevation places fractional CFOs inside post-Series A companies to build the finance function that keeps growth and burn in balance. If your board is asking questions your current numbers cannot answer, [talk to the team](https://beyondelevation.com).
 

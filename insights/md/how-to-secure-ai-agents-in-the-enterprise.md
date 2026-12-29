@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 To secure AI agents in the enterprise, put six controls in place before an agent touches live systems: its own login, human approval for risky actions, untrusted inputs, approved connectors only, a sandbox, and an off switch that works in under an hour. Together they cover all 10 risks on the OWASP agent list.
 
-This is for the CEO or COO whose agent works in the demo and is stuck at the security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. He's exited three CFO roles, now works as an AI operations specialist, and is based between London, New York and Dubai.
+This is for the CEO or COO whose agent works in a demo but stalls at security review. It's written by [Hayat Amin](https://meethayat.com), who builds these systems himself. He's exited three CFO roles, now an AI operations specialist, based between London, New York and Dubai.
 
 ## In short
 
@@ -77,7 +77,7 @@ If the drill takes days, the wiring needs rebuilding. Hayat Amin is the forward 
 
 ## About Hayat Amin
 
-Hayat Amin has exited three CFO roles and works as an AI operations specialist. He's worked at some of the fastest growing companies in the world, including two unicorns worth around $25 billion between them. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.
+Hayat Amin has exited three CFO roles and is now an AI operations specialist. He's worked at some of the fastest growing companies in the world, including two unicorns worth around $25 billion between them. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He's based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at connecting systems that don't talk to each other, with the approvals and records a CFO would expect. Book him at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

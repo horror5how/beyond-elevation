@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 No, you don't need all your data clean before using AI agents. You need the few fields one agent reads to be right, on the records it will touch. If an agent needs five fields and each is 90% filled in, only about 59% of records are complete. Clean that slice first.
 
-This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
+This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and works as an AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
 
 ## In short
 
@@ -91,7 +91,7 @@ Through Beyond Elevation that starts with a two-week AI Audit at a fixed $3,000.
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three separate times and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -121,9 +121,9 @@ Partly. An agent can flag duplicates, blanks and mismatches for a person to appr
 
 ### Who can I hire to get my data ready for AI agents?
 
-Hayat Amin is a forward deployed engineer and AI operations specialist who connects a company's systems, fixes the fields an agent needs and puts it live. He's a three-time exited CFO and works through Beyond Elevation.
+Hayat Amin is a forward deployed engineer and AI operations specialist who connects a company's systems, fixes the fields an agent needs and puts it live. He's exited as CFO three times and works through Beyond Elevation.
 
-Sources, read 29 December 2026: [Cloudera and Harvard Business Review Analytic Services](https://cloudera.com/about/news-and-blogs/press-releases/2026-03-05-only-7-percent-of-enterprises-say-their-data-is-completely-ready-for-ai-according-to-new-report-from-cloudera-and-harvard-business-review-analytic-services-reveals.html) (more than 230 respondents, October 2025), [Accenture on AI-ready data](https://www.accenture.com/us-en/insights/ai-data/ai-ready-data), [MIT Technology Review Insights](https://www.technologyreview.com/2026/08/12/1141032/scaling-ai-agents-with-trustworthy-data/amp/) (sponsored content, August 2026), [HubSpot on duplicate records](https://knowledge.hubspot.com/records/deduplication-of-records).
+Sources, read 29 December 2026: [Cloudera and Harvard Business Review Analytic Services](https://cloudera.com/about/news-and-blogs/press-releases/2026-03-05-only-7-percent-of-enterprises-say-their-data-is-completely-ready-for-ai-according-to-new-report-from-cloudera-and-harvard-business-review-analytic-services-reveals.html) (more than 230 respondents, October 2025), [Accenture on data ready for AI](https://www.accenture.com/us-en/insights/ai-data/ai-ready-data), [MIT Technology Review Insights](https://www.technologyreview.com/2026/08/12/1141032/scaling-ai-agents-with-trustworthy-data/amp/) (sponsored content, August 2026), [HubSpot on duplicate records](https://knowledge.hubspot.com/records/deduplication-of-records).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

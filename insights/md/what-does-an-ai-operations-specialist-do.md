@@ -19,7 +19,7 @@ An AI operations specialist designs, deploys and maintains AI systems inside a c
 
 - Companies pay £3,000, £10,000 a month for a fractional AI operations operator, or £100,000, £180,000 a year to employ someone full-time in the UK.
 
-Hayat Amin, who places fractional AI operations operators through [Beyond Elevation](https://beyondelevation.com), argues the role is closer to a plant manager than a data scientist: &ldquo;You are not building models. You are running a production system that happens to include them.&rdquo;
+Hayat Amin, who places fractional AI operations operators through [Beyond Elevation](https://beyondelevation.com), argues the role is closer to a plant manager than a data scientist: "You are not building models. You are running a production system that happens to include them."
 
 ## What does an AI operations specialist do day to day?
 
@@ -27,7 +27,7 @@ An AI operations specialist maps business processes to AI tools, deploys the too
 
 A typical week includes:
 
-- Reviewing model performance dashboards — accuracy, latency, cost per call
+- Reviewing model performance dashboards: accuracy, latency, cost per call
 
 - Building or adjusting the data pipelines that feed production models
 
@@ -35,7 +35,7 @@ A typical week includes:
 
 - Running a training session with the team that uses the system
 
-Hayat Amin calls it &ldquo;the unsexy side of AI,&rdquo; the work nobody talks about at conferences but every company needs once the pilot works.
+Hayat Amin calls it "the unsexy side of AI," the work nobody talks about at conferences but every company needs once the pilot works.
 
 ## What is the difference between an AI operations specialist and an AI operations strategist?
 
@@ -45,7 +45,7 @@ Beyond Elevation's approach starts every AI engagement with a 15-day audit: map 
 
 ## How much does it cost to hire an AI operations specialist in 2026?
 
-The cost depends on whether you hire someone full-time, bring in a fractional operator, or go through a consultancy. Here are the 2026 numbers.
+The cost depends on whether you hire someone full time, bring in a fractional operator, or go through a consultancy. Here are the 2026 numbers.
 
 Hiring modelUK costUS costBest for
 
@@ -53,11 +53,11 @@ Full-time hire&pound;100K–&pound;180K/year$140K–$220K/year5+ AI systems in p
 Fractional operator (2–3 days/week)&pound;3K–&pound;10K/month$4K–$12K/month1–4 AI projects to ship
 AI consultancy (project basis)&pound;1,500–&pound;3,000/day$2,000–$4,000/dayOne-off audit or vendor selection
 
-Hayat Amin's rule: if you have fewer than five AI systems in production, a fractional operator costs less and ships faster than hiring someone full-time. The operator brings playbooks from previous deployments. A new hire spends six months building them from scratch.
+Hayat Amin's rule: if you have fewer than five AI systems in production, a fractional operator costs less and ships faster than hiring someone full time. The operator brings playbooks from previous deployments. A new hire spends six months building them from scratch.
 
 ## When does a company need an AI operations specialist?
 
-The moment you have one AI pilot that works and nobody tasked with putting it into daily use. That gap, between &ldquo;the demo impressed the board&rdquo; and &ldquo;it runs every morning,&rdquo; is where most AI investment dies.
+The moment you have one AI pilot that works and nobody tasked with putting it into daily use. That gap, between "the demo impressed the board" and "it runs every morning," is where most AI investment dies.
 
 Five signals you need one now:
 
@@ -69,7 +69,7 @@ Five signals you need one now:
 
 - Your data scientist builds models but nobody maintains them live
 
-- The board has asked &ldquo;where is the AI ROI?&rdquo; and nobody has numbers
+- The board has asked "where is the AI ROI?" and nobody has numbers
 
 Beyond Elevation's AI operations operators start with a process audit and a 90-day deployment sprint that delivers a production AI system with measured savings inside the first quarter. Read more about [how to measure AI operations ROI](/insights/ai-operations-roi-measurement/).
 

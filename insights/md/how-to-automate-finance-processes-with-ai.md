@@ -17,9 +17,9 @@ This post is for finance leaders at tech companies between £5 million and £10 
 
 - The right rollout order is AP first, then bank reconciliation, then month-end close.
 
-- Tool cost for a mid-market team runs £800 to £1,500 a month — less than a quarter of one hire.
+- Tool cost for a mid-market team runs £800 to £1,500 a month, less than a quarter of one hire.
 
-## How many hours does each finance process actually take?
+## How many hours does each finance process take?
 
 Hayat Amin, who leads AI Operations deployments at Beyond Elevation, tracks time before and after every rollout. The table below reflects averages across client engagements at this revenue band.
 
@@ -38,25 +38,25 @@ These numbers assume a standard cloud ERP such as Xero, QuickBooks or Sage and o
 
 Start with accounts payable. AP has the highest manual-hour count and the most structured data, so AI agents reach reliable accuracy within weeks. Hayat Amin's Finance Automation Sequence, the rollout order Beyond Elevation uses with every AI Operations client, runs like this:
 
-- **Accounts payable** — invoice capture, three-way matching, approval routing. Weeks one to three.
+- **Accounts payable**, invoice capture, three-way matching, approval routing. Weeks one to three.
 
-- **Bank reconciliation** — transaction matching and exception flagging. Weeks three to five.
+- **Bank reconciliation**, transaction matching and exception flagging. Weeks three to five.
 
-- **Month-end close** — accruals, prepayments, reclassifications. Weeks five to eight.
+- **Month-end close**, accruals, prepayments, reclassifications. Weeks five to eight.
 
-- **Expense management** — receipt capture, policy checks, coding. Weeks eight to ten.
+- **Expense management**, receipt capture, policy checks, coding. Weeks eight to ten.
 
-- **Management reporting** — variance commentary and board pack drafts. Weeks ten to twelve.
+- **Management reporting**, variance commentary and board pack drafts. Weeks ten to twelve.
 
 Hayat Amin argues that most companies fail because they automate reporting first. Reporting sits on top of data entry. Fix the entry layer and the reports clean themselves.
 
 ## How much does it cost to automate finance with AI?
 
-A company at this revenue band should budget £800 to £1,500 a month for the five processes above. That is less than a quarter of one full-time finance hire.
+A company at this revenue band should budget £800 to £1,500 a month for the five processes above. That's under a quarter of the cost of hiring one finance person full time.
 
-According to Ardent Partners' 2025 State of ePayables report, the average cost to process one invoice manually is $9.40. Best-in-class teams using automation bring that down to $2.78 — a 70 per cent drop. The gap is not the software. It is the human time each invoice eats.
+According to Ardent Partners' 2025 State of ePayables report, the average cost to process one invoice manually is $9.40. The best teams using automation bring that down to $2.78, a 70 per cent drop. That gap comes down to the human time each invoice eats, not the software.
 
-Hayat Amin reminds founders that the real saving is not just speed. It is errors. A manual three-way match in AP carries a 4 to 8 per cent error rate. An AI agent drops that below 1 per cent. Fewer errors mean fewer audit queries and a faster month-end close.
+Hayat Amin reminds founders that the real saving is fewer errors, not speed. A manual three-way match in AP carries a 4 to 8 per cent error rate. An AI agent drops that below 1 per cent. Fewer errors mean fewer audit queries and a faster month-end close.
 
 ## What if your data is not clean enough for AI agents?
 
@@ -84,7 +84,7 @@ Accounts payable. It saves roughly 20 hours a month at a tool cost of £300 to �
 
 ### Do you need a developer to set up AI finance agents?
 
-No. Modern AP and reconciliation tools are no-code. You need someone who understands the finance workflow. That is what an [AI-native finance function](/insights/ai-native-finance-function/) looks like — operators wiring agents, not engineers writing code.
+No. Modern AP and reconciliation tools are no-code. You need someone who understands the finance workflow. That is what an [AI-native finance function](/insights/ai-native-finance-function/) looks like, operators wiring agents, not engineers writing code.
 
 ### How long does a full finance automation rollout take?
 
