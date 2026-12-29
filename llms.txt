@@ -750,5 +750,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Does a Seed Stage Startup Need a CFO? The Revenue and Burn Trigger Table](https://beyondelevation.com/insights/does-a-seed-stage-startup-need-a-cfo) — /insights/md/does-a-seed-stage-startup-need-a-cfo.md
 - [How to Automate Finance Processes With AI: Hours Saved by Process](https://beyondelevation.com/insights/how-to-automate-finance-processes-with-ai) — /insights/md/how-to-automate-finance-processes-with-ai.md
 - [How Fast Should a Startup Grow After Series A?](https://beyondelevation.com/insights/how-fast-should-a-startup-grow-after-series-a) — /insights/md/how-fast-should-a-startup-grow-after-series-a.md
+- [Do you need clean data before using AI agents? 7 checks to run first](https://beyondelevation.com/insights/do-you-need-clean-data-before-using-ai-agents) — /insights/md/do-you-need-clean-data-before-using-ai-agents.md
 
 > Full blog content available at /llms-full.txt

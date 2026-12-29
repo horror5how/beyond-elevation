@@ -13522,3 +13522,38 @@ ARR bandMedian YoY growthTop quartile YoY growthWhat investors watch
 Unde
 
 ---
+
+## Do you need clean data before using AI agents? 7 checks to run first
+
+URL: https://beyondelevation.com/insights/do-you-need-clean-data-before-using-ai-agents
+
+No, you don't need all your data clean before using AI agents. You need the few fields one agent reads to be right, on the records it will touch. If an agent needs five fields and each is 90% filled in, only about 59% of records are complete. Clean that slice first.
+
+This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
+
+## In short
+
+- Only 7% of people involved in their company's AI data decisions call that data completely ready for AI, in a Harvard Business Review Analytic Services survey published with Cloudera.
+
+- Siloed data was the top obstacle at 56%. Data quality came third at 41%.
+
+- Cleaning 500 live records can take about 7 hours. Cleaning all 5,000 takes about 68, on the sum below.
+
+## How clean does the data need to be?
+
+Clean enough that most records have every field the agent needs. Small gaps multiply, so the number of fields matters as much as the quality of each one.
+
+Each field is filled in and rightAgent needs 3 fieldsAgent needs 5 fieldsAgent needs 8 fields
+
+99% of the time97% of records usable95%92%
+95%86%77%66%
+90%73%59%43%
+80%51%33%17%
+
+This is our arithmetic, and it assumes the gaps fall at random. For your own number, multiply the fill rates of your fields together.
+
+## What are the 7 checks to run first?
+
+Pick one j
+
+---
