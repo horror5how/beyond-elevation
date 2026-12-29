@@ -23,7 +23,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 <!-- LIVE-BOARD:START -->
 ### LIVE DEMAND BOARD, rebuilt 2026-12-29 (pick from here first)
 
-This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. Pick today's topic from it, in this order, first hit wins:
+This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. The day's mix: the first post comes from section T (the news), the second from the order below, and the third is a refresh from section R. For a new post, pick in this order, first hit wins:
 
 1. A search from section A: what our four buyers are predicted to search next, each one checked against Google. Write for the buyer named on the row and carry the number it names.
 2. A new question on the same subject as a post in section B (those posts were read right before someone opened the booking page).
@@ -32,18 +32,77 @@ This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt 
 
 Rules: the title answers the search in the searcher's own words. Skip anything `data/posts.json` already covers. Three runs a day must take three different rows, and across a week every buyer in section A gets a post. Only a CEO, founder or board member hiring help would search it. Never a loan topic. If every row is taken, fall back to Tier 6 and Tier 7.
 
+**T. In the news today (the first post of the day comes from here)**
+
+If no post has gone out today, take one story below and write the CFO number behind it. Pick the one with the biggest company a founder has heard of. Search the headline and read the story at the publisher first: every figure in the post comes from the story or another source you opened, named in the post. The title is the question a founder would type after reading the news, never the headline. If none fits one of our four buyers, skip this section.
+
+- Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest (Entrackr, carried by 11 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- FarEye Files DRHP For 4.82 Crore-Share IPO; Microsoft, DHL Among Investors Selling Stake (NDTV Profit, carried by 7 outlets) 
+  Angle: What the listing says about private valuations: the public multiple against what Series A and B companies raise at. One table.
+- Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding (TechNode, carried by 5 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- US IPOs Raised A Record $230 Billion. Three Deals Made Up Nearly 80% (The Tech Buzz, carried by 5 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- Proofpoint Completes $6.3 Billion Acquisition of Varonis (Wowtale, carried by 5 outlets) 
+  Angle: The CFO number behind the deal: the price as a multiple of revenue, what the buyer paid for, and what a founder who wants to sell in the next two years should get ready now. One table.
+- Cypher Games Raises $75 Million To Chase Three Top 50 Global Mobile Games in 2027 (Ventureburn, carried by 4 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- AZIO AI Holdings Enters Letter of Intent to Acquire 5% of TexOil Holdings Inc. at a $200 Million Third-Party Valuation, Advancing Its Gas-to-Compute Strategy: Land, Power, Then AI (The Manila Times, carried by 4 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- Microsoft, DHL-backed delivery software firm FarEye Technologies files IPO papers with Sebi (The Economic Times, carried by 6 outlets) 
+  Angle: What the listing says about private valuations: the public multiple against what Series A and B companies raise at. One table.
+
+**R. Refresh list (when two posts have already gone out today, refresh one of these instead of writing a new post)**
+
+A refresh keeps the slug and the URL. Never delete what is there. Add a dated update section with one new sourced number, bring the year and figures up to date, and link to two newer posts on the same subject. For a page under 'shown but not clicked', also rewrite the title and the first two sentences so they answer the search outright, and leave the rest alone. Take the first one not refreshed in the last 30 days.
+
+*Proven posts (most read, last 28 days)*
+
+- /insights/top-patent-holding-companies-2026 (86 views)
+- /insights/patent-royalty-rates-by-industry-2026 (57 views)
+- /insights/best-patent-search-software-2026 (36 views)
+- /insights/ai-startup-revenue-multiples-by-stage-2026 (35 views)
+- /insights/ev-battery-patent-landscape-2026 (30 views)
+- /insights/mrna-delivery-patent-landscape (28 views)
+- /insights/license-company-data-buyers (27 views)
+- /insights/fractional-executive-trend-2026-data (27 views)
+- /insights/software-royalty-rates-2026 (25 views)
+- /insights/how-does-ip-make-money (24 views)
+- /insights/how-ai-startups-are-valued-scorecard (23 views)
+- /insights/ip-holdco-structure-guide (23 views)
+- /insights/forward-deployed-engineer-vs-product-manager (20 views)
+- /insights/patent-data-visualization-compared (18 views)
+- /insights/patent-citation-analysis-portfolio-value (18 views)
+
+*Shown but not clicked (Google position 4 to 10)*
+
+- /insights/best-patent-search-software-2026 (8563 times shown, 17 clicks, position 8.9)
+- /insights/top-patent-holding-companies-2026 (4338 times shown, 48 clicks, position 6.1)
+- /insights/how-ai-startups-are-valued-scorecard (3416 times shown, 10 clicks, position 8.7)
+- /insights/how-much-is-my-patent-worth (2488 times shown, 10 clicks, position 7.1)
+- /insights/ai-startup-revenue-multiples-by-stage-2026 (2085 times shown, 15 clicks, position 6.3)
+- /insights/revenue-multiple-vs-ebitda-multiple (1143 times shown, 1 clicks, position 7.9)
+- /insights/startup-financial-benchmarks-by-stage (1085 times shown, 4 clicks, position 6.4)
+- /insights/know-how-vs-patent (1055 times shown, 1 clicks, position 6.6)
+- /insights (1019 times shown, 0 clicks, position 7.0)
+- /insights/what-is-a-patent-family (980 times shown, 4 clicks, position 7.4)
+- /insights/fractional-executive-trend-2026-data (975 times shown, 4 clicks, position 5.0)
+- /insights/forward-deployed-engineer-vs-product-manager (942 times shown, 12 clicks, position 8.4)
+- /insights/beyond-elevation-vs-burkland-vs-kruze (911 times shown, 0 clicks, position 5.4)
+- /insights/how-to-price-ip-license-royalty-stack (900 times shown, 4 clicks, position 8.3)
+- /insights/data-licensing-agreement-7-clauses-2026 (851 times shown, 0 clicks, position 5.4)
+
 **A. What our buyers will search next (the living buyer model)**
 
 *CEO who raised a Series A or B*
 
 - how much should a series a company spend on headcount (number to carry: payroll as share of spend; predicted from buyer signals)
-- what revenue per employee should a series a have (number to carry: revenue per employee benchmark by stage; predicted from buyer signals)
 - what goes in a board pack after series a (number to carry: board pack page list and metric count; predicted from buyer signals)
 - how to build an annual budget after raising series a (number to carry: budget split percentages by function; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
-- how to improve cash flow forecast accuracy (number to carry: forecast error benchmark by week; typed into Google)
 - how to calculate budget vs actual variance percentage (number to carry: variance formula worked sum; typed into Google)
 - what is a good revenue per employee for software (number to carry: revenue per employee by revenue band; typed into Google)
 - how to calculate ebitda from income statement (number to carry: worked sum line by line; typed into Google)
@@ -58,7 +117,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 *company that wants an AI operations expert*
 
 - how to automate accounts payable with ai agents (number to carry: cost per invoice before and after; typed into Google)
-- do you need clean data before using ai agents (number to carry: readiness score and weeks needed; typed into Google)
 - how many ai pilots fail to reach production (number to carry: failure rate table by cause; typed into Google)
 - how to measure ai agent accuracy in production (number to carry: override rate benchmark; typed into Google)
 - who should own ai in a mid size company (number to carry: ownership table by role; predicted from buyer signals)
@@ -72,8 +130,8 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - /insights/how-does-ip-make-money (1 visitor)
 - /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
 - /insights/patent-litigation-funding-startup-guide-2026 (1 visitor)
-- /insights/4-types-of-intellectual-property (1 visitor)
 - /insights/what-is-a-chief-ip-officer (1 visitor)
+- /insights/4-types-of-intellectual-property (1 visitor)
 - /insights/patent-data-visualization-compared (1 visitor)
 
 **C. Searches Google already shows us for (last 28 days)**
@@ -113,25 +171,6 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 - ai agents for d365 finance and operations
 - how much do forward deployed engineers travel
 - what does a forward deployed engineer mean
-
-**Mass trends today (optional hook: tie a post to one only if the link to the buyer is real)**
-
-- australia vs new zealand (GB, 1000+ searches)
-- nuggets vs timberwolves (GB, 200+ searches)
-- twitch (GB, 200+ searches)
-- 2027 (GB, 200+ searches)
-- suns vs warriors (GB, 500+ searches)
-- dwp payments (GB, 1000+ searches)
-- jake weatherald (GB, 100+ searches)
-- lions vs giants (GB, 2000+ searches)
-- spider man brand new day netflix (US, 500+ searches)
-- geraldo rivera (US, 200+ searches)
-- nate bargatze (US, 200+ searches)
-- kona fire (US, 200+ searches)
-- powerball winning numbers (US, 1000+ searches)
-- nikola jokic (US, 500+ searches)
-- rudy gobert (US, 500+ searches)
-- nuggets (US, 10000+ searches)
 
 ### HOW EVERY POST IS WRITTEN (replaces any longer word count below or in the task brief)
 
