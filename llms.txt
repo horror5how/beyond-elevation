@@ -1,6 +1,6 @@
 # Beyond Elevation
 
-> Beyond Elevation places exited C-suite operators into fractional executive seats, with AI systems running underneath them. It fills exactly three seats: Chief Financial Officer, Chief IP Officer, and AI Operations. Founded and run by Hayat Amin, a three-time exited founder and three-time FT 100 CxO with twenty years in the C-suite across New York, London and Dubai.
+> Beyond Elevation places exited C-suite operators into fractional executive seats, with AI systems running underneath them. It fills exactly three seats: Chief Financial Officer, Chief IP Officer, and AI Operations. It is run by Hayat Amin (https://meethayat.com). Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai.
 
 ## What it does
 - /cfo: Fractional CFO + AI. Month end closed in days, cash, margin and runway answered live, board packs built from source data.
