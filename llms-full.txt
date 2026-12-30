@@ -13612,3 +13612,31 @@ Forecast horizonTarget accuracyTypical SME actualMain driver of error
 26 weeks80%+60–
 
 ---
+
+## How much did Proofpoint pay for Varonis? $6.3 billion, or 8.4x revenue
+
+URL: https://beyondelevation.com/insights/how-much-did-proofpoint-pay-for-varonis
+
+Proofpoint paid about $6.3 billion in cash for Varonis, or $49.75 a share. That's 8.4 times the last twelve months of revenue, on the companies' own figures. A private security software company usually sells for less: the median is 5.77 times at $5 million to $20 million of revenue.
+
+This is for the founder or CEO who saw the news and wants to sell in the next two years. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he's sat on the seller's side of this sum.
+
+## In short
+
+- The deal closed on 28 December 2026 at 8.4x revenue and about 53x free cash flow, the cash left after running costs and equipment.
+
+- Varonis asked for $54 a share and got $49.75, which is 8% less. None of the eight strategic buyers it approached made an offer.
+
+- At $10 million of revenue, using 8.4x and not the 5.77x median overstates your price by about $26 million.
+
+## What would the Varonis multiple mean for my company?
+
+Use it as a ceiling to test, and start from the median for your size. The medians below come from Aventis Advisors, which tracks sales of private security software companies from 2015 to 2025.
+
+Your yearly revenueMedian multiple for that sizePrice at the medianPrice at 8.4xGap
+
+$3 million4.60x (18 deals)$13.8 million$25.2 million$11.4 million
+$10 million5.77x (13 deals)$57.7 million$84.0 million$26.3 million
+$50 million4.17x (13 deals)$208.5 m
+
+---
