@@ -1,7 +1,7 @@
 ---
 title: "Patent Royalty Rates in 2026: The Industry-by-Industry Breakdown That Shows Most Founders Price 3x Too Low"
 slug: patent-royalty-rates-by-industry-2026
-date: 2026-05-11
+date: 2026-12-30
 url: https://beyondelevation.com/insights/patent-royalty-rates-by-industry-2026
 author: Hayat Amin
 site: Beyond Elevation
@@ -47,7 +47,7 @@ Most founders underprice their patent licences because they negotiate from ignor
 
 **First-deal desperation.** Founders who have never closed a licensing deal overvalue the certainty of any signed agreement. A licensee who offers 2% and a quick close knows the founder will take it rather than risk a six-month negotiation for 8%. Hayat Amin calls this the "first-deal trap" — accepting a below-market rate that becomes the ceiling for every subsequent licence because licensees share notes and demand most-favoured-licensee treatment.
 
-**Lawyer-led pricing.** Patent attorneys are trained to win claims arguments, not to price commercial deals. When a founder asks their attorney what royalty rate to charge, the answer is usually "it depends" or a conservative number designed to avoid scaring off the first licensee. [Building a patent licensing revenue model](/blog/posts/patent-licensing-revenue-model/) that generates real returns requires commercial pricing, not legal caution.
+**Lawyer-led pricing.** Patent attorneys are trained to win claims arguments, not to price commercial deals. When a founder asks their attorney what royalty rate to charge, the answer is usually "it depends" or a conservative number designed to avoid scaring off the first licensee. [Building a patent licensing revenue model](/insights/patent-licensing-revenue-model/) that generates real returns requires commercial pricing, not legal caution.
 
 ## How Does Hayat Amin's Royalty Stack Framework Price a Licence?
 
@@ -67,7 +67,7 @@ Hayat Amin showed one portfolio company that their 3% software licence — accep
 
 Your patent royalty rate is determined by a combination of legal precedent, market economics, and negotiation leverage. The Georgia-Pacific framework — the US standard for reasonable royalty determination — identifies fifteen factors, but five matter most in commercial licensing negotiations.
 
-**Claim strength and breadth.** Broad claims that are difficult to design around command higher rates because the licensee has no alternative. Narrow claims that can be engineered around have less pricing power. A [strong claim chart](/blog/posts/how-to-license-patents-step-by-step/) is the foundation of every rate negotiation.
+**Claim strength and breadth.** Broad claims that are difficult to design around command higher rates because the licensee has no alternative. Narrow claims that can be engineered around have less pricing power. A [strong claim chart](/insights/how-to-license-patents-step-by-step/) is the foundation of every rate negotiation.
 
 **Market adoption.** Patents covering industry-standard techniques or widely adopted methods have more licensing leverage than patents covering niche applications. If 80% of the market uses your patented method, every player is a potential licensee — and that demand supports premium rates.
 
@@ -84,6 +84,14 @@ The gap between what founders charge and what the market supports is not a round
 Get the benchmark data before you set a rate. Use the Royalty Stack Framework to price against margin, not revenue. Set your first licence at the right rate because every deal after it will reference the precedent. And bring commercial pricing expertise to the table — not just legal advice.
 
 Book a licensing strategy session at [beyondelevation.com](https://beyondelevation.com) to benchmark your patent royalty rates against the 2026 industry data. If you are licensing below the numbers on this page, you are leaving money on the table with every deal you sign.
+
+## December 2026 Update: What Changed in Patent Royalty Rates
+
+Three court rulings in 2026 moved the goalposts on standard-essential patent royalties. The Munich Regional Court adopted an 8% aggregate royalty burden for 5G patents, setting a per-device rate of $13.60 on a standardised smartphone value of $170 (Samsung v ZTE, 2026). The UK High Court set a $392 million global FRAND royalty in the same dispute. These rulings matter beyond SEPs because they anchor the rate expectations that filter into every commercial licensing negotiation.
+
+For non-SEP proprietary patents, the benchmarks in the table above still hold. Software rates remain at 8–12%, and SaaS continues to command 15%+. The shift is in automotive and connected devices: as software content per vehicle rises, Hayat Amin argues that automotive royalty rates are drifting upward from the 3–4% anchor toward 5–6% for ADAS and connectivity patents — a trend the Munich court’s $170-per-device baseline reinforces.
+
+Two related deep dives published since this post first ran: [software royalty rate benchmarks](/insights/software-royalty-rates-2026/) breaks down SaaS and enterprise software rates in detail, and [lump sum vs running royalty structures](/insights/lump-sum-vs-running-royalty-patent-licensing/) covers how the payment structure changes the effective rate.
 
 
 
