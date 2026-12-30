@@ -754,5 +754,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [What Revenue Per Employee Should a Series A Startup Have? The 2026 Benchmarks](https://beyondelevation.com/insights/what-revenue-per-employee-series-a-startup) — /insights/md/what-revenue-per-employee-series-a-startup.md
 - [How to Improve Cash Flow Forecast Accuracy: The 90% Target Most Finance Teams Miss](https://beyondelevation.com/insights/how-to-improve-cash-flow-forecast-accuracy) — /insights/md/how-to-improve-cash-flow-forecast-accuracy.md
 - [How much did Proofpoint pay for Varonis? $6.3 billion, or 8.4x revenue](https://beyondelevation.com/insights/how-much-did-proofpoint-pay-for-varonis) — /insights/md/how-much-did-proofpoint-pay-for-varonis.md
+- [What ARR Do You Need to Raise a Series B? The 2026 Threshold Table](https://beyondelevation.com/insights/what-arr-do-you-need-to-raise-series-b) — /insights/md/what-arr-do-you-need-to-raise-series-b.md
 
 > Full blog content available at /llms-full.txt

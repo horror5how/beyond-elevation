@@ -13640,3 +13640,21 @@ $10 million5.77x (13 deals)$57.7 million$84.0 million$26.3 million
 $50 million4.17x (13 deals)$208.5 m
 
 ---
+
+## What ARR Do You Need to Raise a Series B? The 2026 Threshold Table
+
+URL: https://beyondelevation.com/insights/what-arr-do-you-need-to-raise-series-b
+
+Most Series B investors in 2026 want $5 million to $10 million in annual recurring revenue (ARR), 80 percent or more year-over-year growth, and net revenue retention (NRR) above 110 percent. That is the median bar across B2B SaaS, based on the [2026 SaaS Funding Guide](https://www.saasrise.com/p/8fd9073d-e677-443e-b998-e4b7136ac033) and [ValueAdd VC sector data](https://valueaddvc.com/blog/average-series-b-funding-amount-in-2025-what-the-data-shows-by-sector). AI-native companies sometimes close below $5 million if growth tops 150 percent.
+
+This post is for the CEO or founder who closed a Series A and is planning the next raise. [Hayat Amin](https://meethayat.com), a fractional CFO and AI operations specialist, argues that the ARR number by itself is the wrong thing to fixate on. "Investors underwrite retention and efficiency, not a top-line number," Hayat Amin says. "A company at $4 million ARR with 130 percent NRR is more fundable than one at $8 million with 95 percent." That is the first thing [Beyond Elevation](https://beyondelevation.com) checks in a Series B readiness review.
+
+## In short
+
+- The median Series B ARR threshold is $5 million to $10 million, up from $3 million to $5 million in 2021.
+
+- Growth rate and NRR move the bar more than the ARR figure alone. A company growing 120 percent year-over-year can raise at half the ARR of one growing 30 percent.
+
+- AI-native companies raise at lower ARR but higher growth: 120 percent or more year-over-year is the floor most
+
+---
