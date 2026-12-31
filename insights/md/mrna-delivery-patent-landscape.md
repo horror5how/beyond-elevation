@@ -1,7 +1,7 @@
 ---
 title: "The mRNA Delivery Patent Landscape Post-COVID: 7 LNP Filers, 3 Lipid Chemistries, and the Patent Cliff Coming in 2028"
 slug: mrna-delivery-patent-landscape
-date: 2026-06-13
+date: 2026-12-31
 url: https://beyondelevation.com/insights/mrna-delivery-patent-landscape
 author: Hayat Amin
 site: Beyond Elevation
@@ -64,6 +64,16 @@ Moderna filed three IPR petitions against Arbutus’s LNP patents between 2020 a
 The strategic lesson is direct. [Freedom-to-operate analysis](/blog/posts/freedom-to-operate-analysis-guide/) is not optional in the mRNA delivery space — it is a prerequisite for any serious product development. Beyond Elevation runs patent landscape analyses that identify exactly which claims a product practices, which are vulnerable to IPR challenge, and which create licensing leverage. For founders entering the mRNA space, the first call should be to an IP strategist who maps the landscape — not a patent attorney who files new claims without knowing what is already claimed.
 
 Book a patent landscape analysis at [beyondelevation.com](https://beyondelevation.com) before your next filing, licensing negotiation, or fundraise.
+
+## December 2026 Update: The $2.25 Billion Settlement That Repriced mRNA Delivery IP
+
+Moderna settled its global LNP patent litigation with Arbutus Biopharma and Genevant Sciences in March 2026 for up to $2.25 billion — $950 million upfront plus a contingent $1.3 billion tied to a Federal Circuit appeal. If the full amount is paid, it would be the largest disclosed patent settlement in pharmaceutical history, according to the Arbutus and Genevant joint announcement.
+
+The settlement resolves all worldwide litigation over Spikevax, mRESVIA, and Moderna's pipeline infectious disease vaccines, with no future royalties owed. Hayat Amin argues this deal proves the thesis the original analysis laid out: foundational delivery patents command outsized value because every downstream product depends on them. A single LNP patent family generated a nine-figure payout — the kind of return that makes filing before the platform scales the highest-leverage move in biotech IP strategy.
+
+For founders building mRNA or LNP-adjacent therapeutics, the settlement resets the landscape in two ways. First, Arbutus's core patents are now licensed to Moderna on a paid-up basis, narrowing the field of potential enforcement targets to smaller entrants. Second, the contingent $1.3 billion turns on whether the government-contractor defence under 28 U.S.C. § 1498 bars patent claims arising from pandemic-era contracts — a ruling that could reshape IP risk for any company supplying government health programmes.
+
+Beyond Elevation's [biotech IP strategy framework](/insights/ip-strategy-biotech-startups/) shows how to build a patent portfolio that captures this kind of platform-level value. For a broader view of how patent landscapes shift when foundational IP reaches end-of-life, see the [ADC competitive landscape analysis](/insights/adc-competitive-landscape-2026/), which maps the same dynamics in antibody-drug conjugates.
 
 
 
