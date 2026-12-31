@@ -13658,3 +13658,33 @@ This post is for the CEO or founder who closed a Series A and is planning the ne
 - AI-native companies raise at lower ARR but higher growth: 120 percent or more year-over-year is the floor most
 
 ---
+
+## AI consultant vs forward deployed engineer: which to hire?
+
+URL: https://beyondelevation.com/insights/ai-consultant-vs-forward-deployed-engineer
+
+Hire a forward deployed engineer if you can already name the job you want AI to do. Hire an AI consultant if you can't. On published 2026 rates, two weeks of a senior freelance consultant costs about $12,800 and leaves you a plan. Eight weeks of a US contract engineer costs $38,080 to $59,200 and should leave you a working system.
+
+This is for the CEO or COO with budget for one of the two. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+
+## In short
+
+- A consultant's work ends with a recommendation. A forward deployed engineer (FDE) works inside your company and stays until the system runs.
+
+- Paying for a plan first adds about $12,800. It earns that back if you think there's more than a 1 in 4 chance of building the wrong thing.
+
+- Whichever you choose, name one person on your own staff who owns the result.
+
+## What does each one cost, and what do you get?
+
+The consultant is cheaper to hire. The engineer is the only one of the two whose price includes the build.
+
+What you buyHoursRateCostWhat you have at the end
+
+Senior freelance AI consultant80$160$12,800A plan and a ranked list of jobs
+Mid-level US contract FDE320$119 to $185$38,080 to $59,200One working system, if the scope holds
+Consultant first, then FDE400Both$50,880 to $72,000A plan and one system
+
+The consultant rate is goLance's worldwide average for
+
+---
