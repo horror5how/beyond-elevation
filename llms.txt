@@ -756,5 +756,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [How much did Proofpoint pay for Varonis? $6.3 billion, or 8.4x revenue](https://beyondelevation.com/insights/how-much-did-proofpoint-pay-for-varonis) — /insights/md/how-much-did-proofpoint-pay-for-varonis.md
 - [What ARR Do You Need to Raise a Series B? The 2026 Threshold Table](https://beyondelevation.com/insights/what-arr-do-you-need-to-raise-series-b) — /insights/md/what-arr-do-you-need-to-raise-series-b.md
 - [AI consultant vs forward deployed engineer: which to hire?](https://beyondelevation.com/insights/ai-consultant-vs-forward-deployed-engineer) — /insights/md/ai-consultant-vs-forward-deployed-engineer.md
+- [How to Measure AI Agent Accuracy in Production: The Override Rate Benchmark](https://beyondelevation.com/insights/how-to-measure-ai-agent-accuracy-in-production) — /insights/md/how-to-measure-ai-agent-accuracy-in-production.md
 
 > Full blog content available at /llms-full.txt
