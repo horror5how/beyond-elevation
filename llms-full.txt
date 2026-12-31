@@ -738,19 +738,19 @@ But speed depends on your situation. A founder with granted patents and identifi
 
 URL: https://beyondelevation.com/insights/patent-royalty-rates-by-industry-2026
 
-Software patent royalty rates in 2026 sit between 8% and 12% of net sales. SaaS and pharma command 15% or higher. Automotive hovers at 3–4%. Electronics lands at 4–6%.
+Software patent royalty rates in 2026 sit between 8% and 12% of net sales. SaaS and pharma command 15% or higher. Automotive hovers at 3 to 4%. Electronics lands at 4 to 6%.
 
-These are the benchmarks. Most founders have never seen them — and that is why they accept the first number a licensee slides across the table, a number that is almost always 40–60% below what the market supports.
+These are the benchmarks. Most founders have never seen them, and that is why they accept the first number a licensee slides across the table, a number that is almost always 40 to 60% below what the market supports.
 
-Hayat Amin argues that underpricing patent licences is the single most expensive mistake in IP monetisation — more costly than filing the wrong claims, more damaging than skipping a jurisdiction. "A bad royalty rate compounds against you for the life of the deal," Amin says. "Ten years at 2% when the benchmark is 8% is not a rounding error. It is millions in lost revenue."
+Hayat Amin argues that underpricing patent licences is the single most expensive mistake in IP monetisation, more costly than filing the wrong claims, more damaging than skipping a jurisdiction. "A bad royalty rate compounds against you for the life of the deal," Amin says. "Ten years at 2% when the benchmark is 8% is not a rounding error. It is millions in lost revenue."
 
 Here are the actual patent royalty rates by industry in 2026, the frameworks that determine where your rate should sit, and the negotiation levers that move it.
 
-## What Are Typical Patent Royalty Rates in 2026?
+## What are typical patent royalty rates in 2026?
 
 Patent royalty rates in 2026 typically range from 3% to 15%+ of net sales, depending on the industry, the strength of the patent claims, and the commercial value the technology delivers to the licensee. The standard licensing deal anchors between 3% and 7% of net sales across most technology categories, with significant variation at the top end for high-margin verticals like software and pharmaceuticals.
 
-These rates are not arbitrary. They reflect decades of licensing precedent, court-determined reasonable royalties, an
+These rates are not arbitrary. They reflect decades of licensing precedent, court-determined reasonable royalt
 
 ---
 
@@ -13529,7 +13529,7 @@ URL: https://beyondelevation.com/insights/do-you-need-clean-data-before-using-ai
 
 No, you don't need all your data clean before using AI agents. You need the few fields one agent reads to be right, on the records it will touch. If an agent needs five fields and each is 90% filled in, only about 59% of records are complete. Clean that slice first.
 
-This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and works as an AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
+This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and is an AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
 
 ## In short
 
@@ -13552,7 +13552,9 @@ Each field is filled in and rightAgent needs 3 fieldsAgent needs 5 fieldsAgent n
 
 This is our arithmetic, and it assumes the gaps fall at random. For your own number, multiply the fill rates of your fields together.
 
-## What are the 7 checks to run fi
+## What are the 7 checks to run first?
+
+
 
 ---
 
@@ -13574,7 +13576,7 @@ This post is for the CEO or CFO who just closed a Series A and needs to know whe
 
 ## What are the revenue per employee benchmarks by stage?
 
-Benchmarks climb with each funding round because later-stage companies have had more time to build repeatable revenue on a fixed team. The table below uses annualised revenue divided by average full-time headcount.
+Benchmarks climb with each funding round because the companies further along have had more time to build repeatable revenue on a fixed team. The table below divides annualised revenue by average full-time headcount.
 
 StageBottom quartileMedianTop quartile
 
@@ -13582,7 +13584,7 @@ Seed$40,000$94,000$150,000
 Series A$68,000$130,000$214,000
 Series B$100,000$158,000$280,000
 
-Sources: SaaS Capital 2025 annual survey, ICONIQ Growth Compass, and aggregated 2026 startup benchmarks. Figures 
+Sources: SaaS Capital's 2025 annual survey, ICONIQ Growth Compass, and aggregated 2026 startup benchmarks. Figur
 
 ---
 
@@ -13598,7 +13600,7 @@ Companies that hit 90% cash flow forecast accuracy at 13 weeks make faster hirin
 
 - Accuracy collapses after week four because receivables timing, deal slippage and unplanned spend are not modelled as ranges.
 
-- The fix is not a better spreadsheet. It is a weekly rhythm where someone owns the number and reconciles forecast to actual every Friday.
+- The fix is a weekly rhythm where someone owns the number and reconciles forecast to actual every Friday.
 
 ## What is a good cash flow forecast accuracy?
 
@@ -13609,7 +13611,9 @@ Forecast horizonTarget accuracyTypical SME actualMain driver of error
 1 week95%+90–95%Payroll timing, one-off payments
 4 weeks90%+80–88%Receivables collection lag
 13 weeks85%+70–80%Revenue slippage, unplanned hires
-26 weeks80%+60–
+26 weeks80%+60–72%Market shifts, deal timing
+
+I
 
 ---
 
@@ -13619,7 +13623,7 @@ URL: https://beyondelevation.com/insights/how-much-did-proofpoint-pay-for-varoni
 
 Proofpoint paid about $6.3 billion in cash for Varonis, or $49.75 a share. That's 8.4 times the last twelve months of revenue, on the companies' own figures. A private security software company usually sells for less: the median is 5.77 times at $5 million to $20 million of revenue.
 
-This is for the founder or CEO who saw the news and wants to sell in the next two years. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he's sat on the seller's side of this sum.
+This is for the founder or CEO who saw the news and wants to sell in the next two years. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he's sat on the seller's side of this sum.
 
 ## In short
 
@@ -13637,7 +13641,7 @@ Your yearly revenueMedian multiple for that sizePrice at the medianPrice at 8.4x
 
 $3 million4.60x (18 deals)$13.8 million$25.2 million$11.4 million
 $10 million5.77x (13 deals)$57.7 million$84.0 million$26.3 million
-$50 million4.17x (13 deals)$208.5 m
+$50 million4.17x (13 deals)$208.5 million$4
 
 ---
 
@@ -13665,7 +13669,7 @@ URL: https://beyondelevation.com/insights/ai-consultant-vs-forward-deployed-engi
 
 Hire a forward deployed engineer if you can already name the job you want AI to do. Hire an AI consultant if you can't. On published 2026 rates, two weeks of a senior freelance consultant costs about $12,800 and leaves you a plan. Eight weeks of a US contract engineer costs $38,080 to $59,200 and should leave you a working system.
 
-This is for the CEO or COO with budget for one of the two. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+This is for the CEO or COO with budget for one of the two. Hayat Amin has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
 
 ## In short
 
@@ -13679,12 +13683,12 @@ This is for the CEO or COO with budget for one of the two. Hayat Amin is a three
 
 The consultant is cheaper to hire. The engineer is the only one of the two whose price includes the build.
 
-What you buyHoursRateCostWhat you have at the end
+What you buyHoursRateCostThe result you're left with
 
 Senior freelance AI consultant80$160$12,800A plan and a ranked list of jobs
 Mid-level US contract FDE320$119 to $185$38,080 to $59,200One working system, if the scope holds
 Consultant first, then FDE400Both$50,880 to $72,000A plan and one system
 
-The consultant rate is goLance's worldwide average for
+The consultant rate is goLance's
 
 ---

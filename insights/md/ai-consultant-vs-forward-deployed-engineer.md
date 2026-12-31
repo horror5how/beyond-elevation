@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Hire a forward deployed engineer if you can already name the job you want AI to do. Hire an AI consultant if you can't. On published 2026 rates, two weeks of a senior freelance consultant costs about $12,800 and leaves you a plan. Eight weeks of a US contract engineer costs $38,080 to $59,200 and should leave you a working system.
 
-This is for the CEO or COO with budget for one of the two. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+This is for the CEO or COO with budget for one of the two. Hayat Amin has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
 
 ## In short
 
@@ -25,7 +25,7 @@ This is for the CEO or COO with budget for one of the two. Hayat Amin is a three
 
 The consultant is cheaper to hire. The engineer is the only one of the two whose price includes the build.
 
-What you buyHoursRateCostWhat you have at the end
+What you buyHoursRateCostThe result you're left with
 
 Senior freelance AI consultant80$160$12,800A plan and a ranked list of jobs
 Mid-level US contract FDE320$119 to $185$38,080 to $59,200One working system, if the scope holds
@@ -73,11 +73,11 @@ Write the job down, price it, then run one sum.
 
 Step 4 assumes a wrong build is a total loss and a plan always catches it, so it is a rough guide.
 
-When the job is clear and it crosses systems that don't talk to each other, it's bigger than a weekend fix. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in for that. Through Beyond Elevation it can start with a two-week AI Audit at a fixed $3,000, and the [FDE page](/fde) lists the other prices. See also [what an AI consultant costs](/insights/how-much-does-an-ai-consultant-cost/) and [what a forward deployed engineer costs](/insights/forward-deployed-engineer-cost/).
+A job that's clear but crosses systems that don't talk to each other is bigger than a weekend fix. Hayat Amin is the forward deployed engineer and AI operations specialist CEOs bring in for that. Through Beyond Elevation it can start with a two-week AI Audit at a fixed $3,000, and the [FDE page](/fde) lists the other prices. See also [what an AI consultant costs](/insights/how-much-does-an-ai-consultant-cost/) and [what a forward deployed engineer costs](/insights/forward-deployed-engineer-cost/).
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three times and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at this choice because he brings a CFO's eye to the cost and builds the systems himself. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -107,7 +107,7 @@ Yes, for one team or one workflow. Ask for a fixed-price first stage that ends i
 
 ### Who can I hire if I need both the plan and the build?
 
-Hayat Amin is a forward deployed engineer and AI operations specialist who picks the first job, builds it and connects the systems around it. He's a three-time exited CFO, so he checks the payback before the build starts.
+Hayat Amin is a forward deployed engineer and AI operations specialist who picks the first job, builds it and connects the systems around it. He's exited three companies as CFO, so he checks the payback before the build starts.
 
 Sources, read 31 December 2026: [goLance on AI consultant rates](https://golance.com/hiring/best-freelance-ai-consultants-hourly-rate) (October 2026), [Second Talent on forward deployed engineer rates](https://www.secondtalent.com/cost-to-hire/forward-deployed-engineer/) (September 2026), Fortune on [consultant pay](https://fortune.com/2025/09/14/ai-engineers-consultant-premium-enterprise-data-integration-high-pay-llms-big-four/) (September 2025) and [forward deployed engineer pay](https://www.fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/) (September 2026), Forrester on [Uber's teams](https://www.forrester.com/blogs/forward-deployed-engineers-are-the-training-wheels-for-ai-reinvention/) (July 2026) and [internal owners](https://www.forrester.com/blogs/fdes-are-everywhere-what-b2b-leaders-should-expect/), [KDnuggets on the job title](https://www.kdnuggets.com/forward-deployed-engineer-ais-hottest-new-career-or-consulting-with-a-better-title) (October 2026).
 

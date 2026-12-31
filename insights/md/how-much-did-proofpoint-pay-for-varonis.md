@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Proofpoint paid about $6.3 billion in cash for Varonis, or $49.75 a share. That's 8.4 times the last twelve months of revenue, on the companies' own figures. A private security software company usually sells for less: the median is 5.77 times at $5 million to $20 million of revenue.
 
-This is for the founder or CEO who saw the news and wants to sell in the next two years. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he's sat on the seller's side of this sum.
+This is for the founder or CEO who saw the news and wants to sell in the next two years. [Hayat Amin](https://meethayat.com) is a 3x exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he's sat on the seller's side of this sum.
 
 ## In short
 
@@ -76,7 +76,7 @@ If Tuesday takes more than a day, your billing, sales and bank systems don't agr
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at sale preparation because he builds the reporting himself and stays beside the founder until the wire lands. Book Hayat Amin through Beyond Elevation at [meethayat.com/cfo](https://meethayat.com/cfo).
 

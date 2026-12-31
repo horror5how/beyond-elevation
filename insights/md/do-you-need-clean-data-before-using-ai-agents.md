@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 No, you don't need all your data clean before using AI agents. You need the few fields one agent reads to be right, on the records it will touch. If an agent needs five fields and each is 90% filled in, only about 59% of records are complete. Clean that slice first.
 
-This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and works as an AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
+This is for the CEO or COO who's been told to finish a data cleanup before any AI work starts. [Hayat Amin](https://meethayat.com) has exited as CFO twice before and is an AI operations specialist, based between London, New York and Dubai. He builds these agents on the systems companies already have.
 
 ## In short
 
@@ -91,7 +91,7 @@ Through Beyond Elevation that starts with a two-week AI Audit at a fixed $3,000.
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited as CFO three separate times and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three separate times and is an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at connecting systems that don't talk to each other. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

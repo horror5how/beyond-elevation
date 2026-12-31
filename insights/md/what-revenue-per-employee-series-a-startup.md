@@ -23,7 +23,7 @@ This post is for the CEO or CFO who just closed a Series A and needs to know whe
 
 ## What are the revenue per employee benchmarks by stage?
 
-Benchmarks climb with each funding round because later-stage companies have had more time to build repeatable revenue on a fixed team. The table below uses annualised revenue divided by average full-time headcount.
+Benchmarks climb with each funding round because the companies further along have had more time to build repeatable revenue on a fixed team. The table below divides annualised revenue by average full-time headcount.
 
 StageBottom quartileMedianTop quartile
 
@@ -31,27 +31,27 @@ Seed$40,000$94,000$150,000
 Series A$68,000$130,000$214,000
 Series B$100,000$158,000$280,000
 
-Sources: SaaS Capital 2025 annual survey, ICONIQ Growth Compass, and aggregated 2026 startup benchmarks. Figures are ARR per full-time employee for B2B SaaS. Hardware and marketplace companies run lower.
+Sources: SaaS Capital's 2025 annual survey, ICONIQ Growth Compass, and aggregated 2026 startup benchmarks. Figures are ARR per FTE for B2B SaaS. Hardware and marketplace companies run lower.
 
 ## How do you calculate revenue per employee?
 
-Divide your annualised revenue by the average number of full-time employees over the same period. Use ARR if you sell subscriptions. Use trailing twelve months revenue if you sell services or licences.
+Divide your annualised revenue by the average number of full-time staff over the same period. Use ARR if you sell subscriptions, and trailing twelve months revenue if you sell services or licences.
 
 The formula: **Revenue per employee = annualised revenue ÷ average FTE headcount**.
 
-Count every full-time person on payroll. Full-time contractors who work exclusively for you go in. Part-time and agency staff do not. Using end-of-period headcount instead of the average inflates the denominator and makes the number look worse than it is after a hiring sprint.
+Count every full-time person on payroll. Full-time contractors who work exclusively for you count too. Part-time and agency staff don't. Using end-of-period headcount instead of the average inflates the denominator and makes the number look worse than it is after a hiring sprint.
 
-## What does the number actually tell investors?
+## What does the number tell investors?
 
 Revenue per employee tells an investor how much output the company gets from each person it pays. A rising number means revenue is scaling faster than headcount. A falling number means you are hiring ahead of revenue, which is fine for one or two quarters but dangerous if it stays flat.
 
-Hayat Amin argues that this is the metric most founders ignore until a board member asks about it. “Investors do not care how many people you hired. They care how much revenue each person is responsible for,” Hayat says. At [Beyond Elevation](https://beyondelevation.com), the fractional CFO engagement starts with this number because it sets the headcount budget for every department.
+Hayat Amin argues that this is the metric most founders ignore until a board member asks about it. "Investors do not care how many people you hired. They care how much revenue each person is responsible for," Hayat says. At [Beyond Elevation](https://beyondelevation.com), the fractional CFO engagement starts with this number because it sets the headcount budget for every department.
 
 ## When should you worry about revenue per employee?
 
 Worry when the number drops for two consecutive quarters after a hiring round and revenue growth has not accelerated to match. That pattern means you added people without adding the systems, process or pipeline to make them productive.
 
-Hayat Amin’s **Headcount Payback Test** gives founders a simple rule: every new hire should return their fully loaded cost in incremental revenue within 12 months. If the average payback period is longer than that, the team is growing faster than the product can support. This test matters most at Series A because the capital is finite and the next raise depends on proving efficiency, not just growth.
+Hayat Amin's **Headcount Payback Test** gives founders a simple rule: every new hire should return their fully loaded cost in incremental revenue within 12 months. If the average payback period is longer than that, the team is growing faster than the product can support. This test matters most at Series A, when capital is finite and the next raise depends on proving efficiency rather than growth alone.
 
 Three warning signs:
 
@@ -97,7 +97,7 @@ The metric does not apply until you have recurring or repeatable revenue. Before
 
 ### Does a fractional CFO count as an employee in this calculation?
 
-No. A [fractional CFO](/insights/does-a-seed-stage-startup-need-a-cfo/) is not a full-time employee. Count only full-time staff and full-time exclusive contractors. That is one reason fractional hires improve this metric: you get the output without the headcount.
+No. A [fractional CFO](/insights/does-a-seed-stage-startup-need-a-cfo/) isn't a full-time employee. Count only full-time staff and contractors who work exclusively full-time for you. That's one reason fractional hires improve this metric: you get the output without the headcount.
 
 If your revenue per employee is below $130,000 after Series A and you are not sure where the gap is, that is the problem [Beyond Elevation](https://beyondelevation.com) solves. [Hayat Amin](https://meethayat.com) builds the board pack, sets the headcount budget and tracks this number monthly as your fractional CFO. [Book a call](https://beyondelevation.com/cfo).
 

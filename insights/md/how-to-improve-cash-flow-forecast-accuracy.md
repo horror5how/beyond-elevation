@@ -17,7 +17,7 @@ Companies that hit 90% cash flow forecast accuracy at 13 weeks make faster hirin
 
 - Accuracy collapses after week four because receivables timing, deal slippage and unplanned spend are not modelled as ranges.
 
-- The fix is not a better spreadsheet. It is a weekly rhythm where someone owns the number and reconciles forecast to actual every Friday.
+- The fix is a weekly rhythm where someone owns the number and reconciles forecast to actual every Friday.
 
 ## What is a good cash flow forecast accuracy?
 
@@ -34,7 +34,7 @@ If your four-week number sits below 85%, start there. Hayat Amin's rule at [Beyo
 
 ## Why does forecast accuracy collapse after four weeks?
 
-It collapses because most forecasts use a single number for each line instead of a range. A £200,000 receivable due in week six either arrives or it does not. Model it as a probability — 70% on time, 20% one week late, 10% two weeks late — and the 13-week number improves by five to eight percentage points.
+It collapses because most forecasts use a single number for each line instead of a range. A £200,000 receivable due in week six either arrives or it does not. Model it as a probability, 70% on time, 20% one week late, 10% two weeks late, and the 13-week number improves by five to eight percentage points.
 
 Three things cause most of the drift at the £5m to £10m stage:
 
@@ -54,21 +54,21 @@ Run this every Friday for each week in your rolling 13-week model. Track the ave
 
 If your one-week accuracy is below 90%, the problem is data entry. If your four-week accuracy is below 85%, the problem is receivables assumptions. If your 13-week accuracy is below 75%, the problem is that nobody is updating the forecast with pipeline changes.
 
-## What actually improves forecast accuracy in a growing company?
+## What improves forecast accuracy in a growing company?
 
 Five changes move the needle. They cost nothing except discipline.
 
 **1. Weekly reconciliation.** Every Friday, compare last week's forecast to actual. Write down why they differ. This takes 30 minutes once you have the rhythm. It is the single highest-return activity in the finance function.
 
-**2. Receivables probability.** Stop treating invoices as due-date certainties. Assign each one a probability and a likely delay based on customer payment history. A £100,000 invoice at 80% on-time probability is worth £80,000 in the forecast week and £20,000 the next.
+**2. Receivables probability.** Stop treating invoices as due-date certainties. Assign each one a probability and a likely delay based on customer payment history. A £100,000 invoice with an 80% chance of paying on time is worth £80,000 in the forecast week and £20,000 the next.
 
 **3. Pipeline-adjusted revenue.** Weight future revenue by stage. Signed contract: 95%. Verbal yes: 60%. Proposal out: 30%. Multiply the cash value by that probability before it enters the forecast.
 
-**4. A buffer line.** Add a negative buffer of 2 to 3% of weekly operating cost. Not a contingency fund — a modelling assumption that something unplanned will happen every week, because it always does.
+**4. A buffer line.** Add a negative buffer of 2 to 3% of weekly operating cost. Not a contingency fund, a modelling assumption that something unplanned will happen every week, because it always does.
 
 **5. One owner.** Hayat Amin reminds founders that the forecast breaks the moment nobody owns it. One person updates it, one person reconciles it, one person presents it to the leadership team. That person is your fractional CFO, your head of finance or you. It cannot be shared across three people who each assume someone else did it.
 
-At [Beyond Elevation](https://beyondelevation.com), the fractional CFOs Hayat Amin places into growing companies install this rhythm in the first two weeks. The forecast accuracy improvement is typically 10 to 15 percentage points within 90 days. See [how to build the 13-week cash flow model](/insights/cash-flow-forecast-13-week-model/) for the template, and [what normal budget vs actual variance looks like](/insights/budget-vs-actual-variance-how-much-is-normal/) for the context on acceptable drift.
+At [Beyond Elevation](https://beyondelevation.com), the fractional CFOs Hayat Amin places into growing companies install this rhythm in the first two weeks. Forecast accuracy typically improves by 10 to 15 percentage points within 90 days. See [how to build the 13-week cash flow model](/insights/cash-flow-forecast-13-week-model/) for the template, and [what normal budget vs actual variance looks like](/insights/budget-vs-actual-variance-how-much-is-normal/) for the context on acceptable drift.
 
 
 
