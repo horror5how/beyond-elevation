@@ -13744,3 +13744,29 @@ OwnerCan spendCan change how teams workAnswers for the resultOne day a week cost
 5. Chie
 
 ---
+
+## How to Build an Annual Budget After Raising Series A
+
+URL: https://beyondelevation.com/insights/how-to-build-annual-budget-after-series-a
+
+A Series A company at $3 million to $5 million in annual recurring revenue typically allocates about 25 percent of revenue to R&D, 25 percent to sales and marketing, and 19 percent to general and administrative costs. According to SaaS Capital's 2026 spending benchmarks for private B2B SaaS companies, those three lines account for roughly 69 percent of revenue, with customer success and support taking another 10 percent.
+
+Hayat Amin, who builds finance functions for post-raise startups as a fractional CFO, argues that the first annual budget after a Series A is the document your board will judge you by for the next twelve months. Get the split wrong and every board meeting turns into a cost interrogation instead of a growth conversation.
+
+## In short
+
+- Spend roughly 25 percent of revenue on R&D, 25 percent on sales and marketing, and 19 percent on G&A at the $3M to $5M ARR stage (SaaS Capital, 2026).
+
+- Build the budget month by month, not as a single annual number, so the board sees your cash runway at every meeting.
+
+- Keep total operating expense below 130 percent of revenue if you want 18 to 24 months of runway from a typical Series A.
+
+## What does the budget split look like by function?
+
+The table below shows median spend as a percentage of revenue for a private B2B SaaS company at $3M to $5M ARR, drawn from SaaS Capital's 2026 benchmark survey of private B2B SaaS companies.
+
+FunctionPercent of revenueWhat it covers
+
+R&D and engineering25%Product, engineering salaries,
+
+---

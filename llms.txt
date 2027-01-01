@@ -758,5 +758,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [AI consultant vs forward deployed engineer: which to hire?](https://beyondelevation.com/insights/ai-consultant-vs-forward-deployed-engineer) — /insights/md/ai-consultant-vs-forward-deployed-engineer.md
 - [How to Measure AI Agent Accuracy in Production: The Override Rate Benchmark](https://beyondelevation.com/insights/how-to-measure-ai-agent-accuracy-in-production) — /insights/md/how-to-measure-ai-agent-accuracy-in-production.md
 - [Who should own AI in a mid size company? 6 options compared](https://beyondelevation.com/insights/who-should-own-ai-in-a-mid-size-company) — /insights/md/who-should-own-ai-in-a-mid-size-company.md
+- [How to Build an Annual Budget After Raising Series A](https://beyondelevation.com/insights/how-to-build-annual-budget-after-series-a) — /insights/md/how-to-build-annual-budget-after-series-a.md
 
 > Full blog content available at /llms-full.txt
