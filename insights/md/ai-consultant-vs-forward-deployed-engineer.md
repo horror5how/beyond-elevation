@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Hire a forward deployed engineer if you can already name the job you want AI to do. Hire an AI consultant if you can't. On published 2026 rates, two weeks of a senior freelance consultant costs about $12,800 and leaves you a plan. Eight weeks of a US contract engineer costs $38,080 to $59,200 and should leave you a working system.
 
-This is for the CEO or COO with budget for one of the two. Hayat Amin has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+This is for the CEO or COO with budget for one of the two. Hayat Amin has exited three companies as CFO. He's an AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
 
 ## In short
 
@@ -77,7 +77,7 @@ A job that's clear but crosses systems that don't talk to each other is bigger t
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited as CFO three times and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited as CFO three times. He's an AI operations specialist who has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at this choice because he brings a CFO's eye to the cost and builds the systems himself. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 

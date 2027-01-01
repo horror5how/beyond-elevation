@@ -11,13 +11,13 @@ site: Beyond Elevation
 
 In a mid size company, the chief operating officer (COO) or head of operations should own AI. Put one name on it, give that person the AI budget and about a day a week, and ask for a first result in 90 days. The CEO should own it below about 50 people, or when AI is the product.
 
-This is for the CEO or COO of a company with roughly 50 to 1,000 staff. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+This is for the CEO or COO of a company with roughly 50 to 1,000 staff. Hayat Amin has exited three companies, works as a CFO and AI operations specialist, and is based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
 
 ## In short
 
 - The owner needs three powers: to spend, to change how teams work, and to answer for the result.
 
-- Most companies haven't settled it. When Pearl Meyer asked corporate leaders in 2026, the top answer, "the C-suite as a group", got 32%.
+- Most companies haven't settled it. Pearl Meyer asked corporate leaders in 2026, and the top answer, "the C-suite as a group", got 32%.
 
 - A day a week of a US operations manager's time costs about $21,000 a year in pay, so start there before you recruit a chief AI officer.
 
@@ -76,7 +76,7 @@ An owner still needs someone to build. If the first job crosses systems that don
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) is an AI operations specialist and a CFO who has exited three companies. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He's exceptional at this because he has held the budget as a CFO and now builds the systems himself. Book Hayat Amin at [meethayat.com/services/fde](https://meethayat.com/services/fde).
 
@@ -100,13 +100,13 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 The same owner answers for it, and IT and legal write the rules. Governance means who may use which tool, and on what data.
 
-### Do you really need a chief AI officer?
+### Do you need a chief AI officer?
 
 Most mid size companies don't yet. Wait until AI takes the owner most of the week.
 
 ### Who is a hands-on CFO who can run AI operations?
 
-Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He builds the system and checks the payback.
+Hayat Amin is an AI operations specialist and a CFO who has exited three companies, based between London, New York and Dubai. He builds the system and checks the payback.
 
 Sources, read 1 January 2027: [Fortune on Pearl Meyer](https://fortune.com/2026/04/22/ai-ownership-c-suite-board-disagree-pearl-meyer-survey-brad-jayne/), [Rework](https://resources.rework.com/insights/ai-workforce-transformation/who-should-own-ai-in-a-small-company), [Dataiku](https://www.dataiku.com/stories/blog/ai-accountability-gap-ceos), [Deloitte](https://www.deloitte.com/us/en/insights/topics/digital-transformation/c-suite-leadership-ai-returns.html), [Grant Thornton](https://grantthornton.com/insights/articles/advisory/2026/governance-translates-midmarket-ai-momentum-into-returns), [CIO.com](https://www.cio.com/article/4162949/cios-struggle-to-find-clarity-in-their-organizations-ai-strategies.html), and Bureau of Labor Statistics pay for [chief executives and operations managers](https://www.bls.gov/ooh/management/top-executives.htm), [financial managers](https://www.bls.gov/ooh/management/financial-managers.htm) and [IT managers](https://www.bls.gov/ooh/management/computer-and-information-systems-managers.htm).
 

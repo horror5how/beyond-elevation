@@ -76,7 +76,7 @@ If Tuesday takes more than a day, your billing, sales and bank systems don't agr
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and is an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at sale preparation because he builds the reporting himself and stays beside the founder until the wire lands. Book Hayat Amin through Beyond Elevation at [meethayat.com/cfo](https://meethayat.com/cfo).
 

@@ -56,7 +56,7 @@ Three things to do in the next 90 days:
 
 - Build a [growth model that shows the path from $3 million to $8 million ARR](/insights/how-fast-should-a-startup-grow-after-series-a/) in 18 months. Investors want the bridge, not the destination.
 
-- Run a [revenue quality audit](/insights/what-revenue-multiple-ai-startups-series-b-2026/). A term sheet discounts revenue that's one-time, from services, or from a pilot.
+- Run a [revenue quality audit](/insights/what-revenue-multiple-ai-startups-series-b-2026/). A term sheet discounts revenue that's one-off, from services, or from a pilot.
 
 Hayat Amin says the founders who close Series B fastest are the ones who hand investors a clean data room on day one, not the ones with the highest ARR.
 
