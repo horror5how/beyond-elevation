@@ -757,5 +757,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [What ARR Do You Need to Raise a Series B? The 2026 Threshold Table](https://beyondelevation.com/insights/what-arr-do-you-need-to-raise-series-b) — /insights/md/what-arr-do-you-need-to-raise-series-b.md
 - [AI consultant vs forward deployed engineer: which to hire?](https://beyondelevation.com/insights/ai-consultant-vs-forward-deployed-engineer) — /insights/md/ai-consultant-vs-forward-deployed-engineer.md
 - [How to Measure AI Agent Accuracy in Production: The Override Rate Benchmark](https://beyondelevation.com/insights/how-to-measure-ai-agent-accuracy-in-production) — /insights/md/how-to-measure-ai-agent-accuracy-in-production.md
+- [Who should own AI in a mid size company? 6 options compared](https://beyondelevation.com/insights/who-should-own-ai-in-a-mid-size-company) — /insights/md/who-should-own-ai-in-a-mid-size-company.md
 
 > Full blog content available at /llms-full.txt

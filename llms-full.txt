@@ -13714,3 +13714,33 @@ Override rate is the percentage of AI agent decisions where a human reviewer rev
 A 2026 Fixify study reported by Computerworld found that human analysts reject roughly 25 percent of AI-proposed actions in enterprise IT workflows.
 
 ---
+
+## Who should own AI in a mid size company? 6 options compared
+
+URL: https://beyondelevation.com/insights/who-should-own-ai-in-a-mid-size-company
+
+In a mid size company, the chief operating officer (COO) or head of operations should own AI. Put one name on it, give that person the AI budget and about a day a week, and ask for a first result in 90 days. The CEO should own it below about 50 people, or when AI is the product.
+
+This is for the CEO or COO of a company with roughly 50 to 1,000 staff. Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. [Hayat Amin](https://meethayat.com) has spent 20 years in technology and now builds these systems himself.
+
+## In short
+
+- The owner needs three powers: to spend, to change how teams work, and to answer for the result.
+
+- Most companies haven't settled it. When Pearl Meyer asked corporate leaders in 2026, the top answer, "the C-suite as a group", got 32%.
+
+- A day a week of a US operations manager's time costs about $21,000 a year in pay, so start there before you recruit a chief AI officer.
+
+## Who are the six possible owners, and how do they compare?
+
+The COO comes first, because the job is changing how work gets done. We ranked the six on the three powers, then on whether they have the time.
+
+OwnerCan spendCan change how teams workAnswers for the resultOne day a week costs
+
+1. COO or head of operationsYes, if you give them the budgetYesYes$21,154
+2. CEOYesYesYes, but short of time$42,798
+3. CFOYesIn financeYes, on the money$33,314
+4. CIO or CTOOn toolsIn technologyOn risk and uptime$35,028
+5. Chief AI officerOnly if yo
+
+---
