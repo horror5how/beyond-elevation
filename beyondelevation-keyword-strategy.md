@@ -21,7 +21,7 @@ patsnap_injection: 2026-05-21 (40 keywords injected from PatSnap/IP keyword rese
 ## ⚡ EDITORIAL RESET — 2026-08-25 (read this before anything below)
 
 <!-- LIVE-BOARD:START -->
-### LIVE DEMAND BOARD, rebuilt 2027-01-01 (pick from here first)
+### LIVE DEMAND BOARD, rebuilt 2027-01-02 (pick from here first)
 
 This board outranks every tier below, Tier 6 and Tier 7 included. It is rebuilt each morning from what our buyers said, did and searched this month. The day's mix: the first post comes from section T (the news), the second from the order below, and the third is a refresh from section R. For a new post, pick in this order, first hit wins:
 
@@ -36,22 +36,22 @@ Rules: the title answers the search in the searcher's own words. Skip anything `
 
 If no post has gone out today, take one story below and write the CFO number behind it. Pick the one with the biggest company a founder has heard of. Search the headline and read the story at the publisher first: every figure in the post comes from the story or another source you opened, named in the post. The title is the question a founder would type after reading the news, never the headline. If none fits one of our four buyers, skip this section.
 
-- Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump (The Information, carried by 8 outlets) 
-  Angle: The CFO number behind the deal: the price as a multiple of revenue, what the buyer paid for, and what a founder who wants to sell in the next two years should get ready now. One table.
-- Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO (Reuters, carried by 5 outlets) 
+- S&P 500, Nasdaq, Dow Begin Week Higher As Anthropic IPO Filing Rekindles AI Enthusiasm — MSFT, AAPL, CART, VZ In Focus (Stocktwits, carried by 7 outlets) 
   Angle: What the listing says about private valuations: the public multiple against what Series A and B companies raise at. One table.
-- Anthropic announces price of $83 per share for IPO - ABC News (Breaking News, Latest News and Videos, carried by 6 outlets) 
+- Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC (Dailyhunt, carried by 6 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- Chipone Seeks $750 Million in Shanghai STAR Market IPO Filing (Global Banking & Finance Review, carried by 4 outlets) 
   Angle: What the listing says about private valuations: the public multiple against what Series A and B companies raise at. One table.
-- Bengaluru Raises $5.2B in 349 Deals, Mumbai Leads IPOs (shattered.io, carried by 4 outlets) 
-  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
-- Oura revives its IPO filing with $1.75 billion in fiscal 2026 revenue (MLQ.ai, carried by 4 outlets) 
+- Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO (The Manila Times, carried by 4 outlets) 
   Angle: What the listing says about private valuations: the public multiple against what Series A and B companies raise at. One table.
-- Employee commute firm MoveInSync files draft papers for IPO, plans to raise Rs 320 crore via fresh issue (Indian Startup News, carried by 5 outlets) 
+- Zepto Raises Rs 444.36 Cr In First Tranche Of Pre-IPO Placement (BW Disrupt, carried by 5 outlets) 
   Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
-- Forward deployed AI startup AuxoAI raises $20.7 Mn in Series A round led by NTTVC (Dailyhunt, carried by 5 outlets) 
+- Seattle: Startups Raise $3.5 Billion in One Quarter (Brief IA, carried by 3 outlets) 
   Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
-- INTC: Intel May Acquire Chip Startup RosaicLabs (GuruFocus, carried by 5 outlets) 
-  Angle: The CFO number behind the deal: the price as a multiple of revenue, what the buyer paid for, and what a founder who wants to sell in the next two years should get ready now. One table.
+- Google raises Pixel 11 prices by up to $350 (The Verge, carried by 4 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
+- British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal (EU-Startups, carried by 2 outlets) 
+  Angle: The CFO number behind the round: what the size and valuation imply as a revenue multiple, how much the founders likely gave away, and what a company one stage behind should take from it. One table.
 
 **R. Refresh list (when two posts have already gone out today, refresh one of these instead of writing a new post)**
 
@@ -59,39 +59,39 @@ A refresh keeps the slug and the URL. Never delete what is there. Add a dated up
 
 *Proven posts (most read, last 28 days)*
 
-- /insights/top-patent-holding-companies-2026 (91 views)
-- /insights/patent-royalty-rates-by-industry-2026 (53 views)
-- /insights/ai-startup-revenue-multiples-by-stage-2026 (37 views)
+- /insights/top-patent-holding-companies-2026 (90 views)
+- /insights/patent-royalty-rates-by-industry-2026 (49 views)
+- /insights/ai-startup-revenue-multiples-by-stage-2026 (36 views)
 - /insights/best-patent-search-software-2026 (36 views)
 - /insights/mrna-delivery-patent-landscape (31 views)
-- /insights/license-company-data-buyers (29 views)
-- /insights/fractional-executive-trend-2026-data (28 views)
-- /insights/ev-battery-patent-landscape-2026 (27 views)
-- /insights/ip-holdco-structure-guide (25 views)
+- /insights/license-company-data-buyers (27 views)
+- /insights/fractional-executive-trend-2026-data (27 views)
+- /insights/ip-holdco-structure-guide (26 views)
+- /insights/ev-battery-patent-landscape-2026 (25 views)
 - /insights/software-royalty-rates-2026 (25 views)
-- /insights/how-ai-startups-are-valued-scorecard (25 views)
-- /insights/how-does-ip-make-money (24 views)
-- /insights/is-ip-licensing-profitable (22 views)
-- /insights/best-patsnap-alternatives-2026 (19 views)
-- /insights/forward-deployed-engineer-vs-product-manager (18 views)
+- /insights/how-ai-startups-are-valued-scorecard (24 views)
+- /insights/how-does-ip-make-money (22 views)
+- /insights/is-ip-licensing-profitable (20 views)
+- /insights/best-patsnap-alternatives-2026 (18 views)
+- /insights/what-is-a-good-gross-margin-for-software (18 views)
 
 *Shown but not clicked (Google position 4 to 10)*
 
-- /insights/best-patent-search-software-2026 (8510 times shown, 18 clicks, position 9.2)
-- /insights/top-patent-holding-companies-2026 (4243 times shown, 45 clicks, position 6.1)
-- /insights/how-ai-startups-are-valued-scorecard (3188 times shown, 10 clicks, position 8.5)
-- /insights/how-much-is-my-patent-worth (2555 times shown, 9 clicks, position 7.2)
-- /insights/ai-startup-revenue-multiples-by-stage-2026 (2077 times shown, 15 clicks, position 6.1)
-- /insights/revenue-multiple-vs-ebitda-multiple (1209 times shown, 1 clicks, position 7.9)
-- /insights (1015 times shown, 0 clicks, position 7.3)
-- /insights/know-how-vs-patent (1008 times shown, 1 clicks, position 6.6)
-- /insights/startup-financial-benchmarks-by-stage (968 times shown, 4 clicks, position 6.5)
-- /insights/how-to-price-ip-license-royalty-stack (953 times shown, 3 clicks, position 8.6)
-- /insights/what-is-a-patent-family (933 times shown, 3 clicks, position 7.4)
-- /insights/beyond-elevation-vs-burkland-vs-kruze (925 times shown, 0 clicks, position 5.1)
-- /insights/forward-deployed-engineer-vs-product-manager (916 times shown, 12 clicks, position 7.8)
-- /insights/fractional-executive-trend-2026-data (879 times shown, 4 clicks, position 4.9)
-- /insights/how-much-is-claude-ai-for-small-business (840 times shown, 0 clicks, position 6.9)
+- /insights/best-patent-search-software-2026 (8416 times shown, 19 clicks, position 9.2)
+- /insights/top-patent-holding-companies-2026 (4198 times shown, 43 clicks, position 6.1)
+- /insights/how-ai-startups-are-valued-scorecard (3135 times shown, 11 clicks, position 8.4)
+- /insights/how-much-is-my-patent-worth (2570 times shown, 8 clicks, position 7.2)
+- /insights/ai-startup-revenue-multiples-by-stage-2026 (2111 times shown, 17 clicks, position 6.0)
+- /insights/how-does-ip-make-money (1270 times shown, 9 clicks, position 9.9)
+- /insights/revenue-multiple-vs-ebitda-multiple (1235 times shown, 1 clicks, position 8.0)
+- /insights (996 times shown, 0 clicks, position 6.0)
+- /insights/know-how-vs-patent (974 times shown, 1 clicks, position 6.6)
+- /insights/how-to-price-ip-license-royalty-stack (958 times shown, 2 clicks, position 8.5)
+- /insights/startup-financial-benchmarks-by-stage (942 times shown, 5 clicks, position 6.5)
+- /insights/beyond-elevation-vs-burkland-vs-kruze (930 times shown, 0 clicks, position 5.0)
+- /insights/what-is-a-patent-family (909 times shown, 3 clicks, position 7.5)
+- /insights/forward-deployed-engineer-vs-product-manager (901 times shown, 13 clicks, position 7.3)
+- /insights/fractional-executive-trend-2026-data (854 times shown, 4 clicks, position 4.9)
 
 **A. What our buyers will search next (the living buyer model)**
 
@@ -99,7 +99,6 @@ A refresh keeps the slug and the URL. Never delete what is there. Add a dated up
 
 - how much should a series a company spend on headcount (number to carry: payroll as share of spend; predicted from buyer signals)
 - what goes in a board pack after series a (number to carry: board pack page list and metric count; predicted from buyer signals)
-- how to build an annual budget after raising series a (number to carry: budget split percentages by function; predicted from buyer signals)
 
 *tech company at £5m to £10m revenue*
 
@@ -118,43 +117,43 @@ A refresh keeps the slug and the URL. Never delete what is there. Add a dated up
 
 - how to automate accounts payable with ai agents (number to carry: cost per invoice before and after; typed into Google)
 - how many ai pilots fail to reach production (number to carry: failure rate table by cause; typed into Google)
-- who should own ai in a mid size company (number to carry: ownership table by role; predicted from buyer signals)
+- should we build or buy ai agents (number to carry: cost comparison over 12 months; predicted from buyer signals)
 
 **B. Posts read before a booking (last 120 days)**
 
 - /insights/ai-startup-revenue-multiples-by-stage-2026 (2 visitors)
 - /insights/is-10-percent-royalty-good (2 visitors)
 - /insights/how-to-value-ai-company-patents (1 visitor)
-- /insights/ai-operations-vs-hiring-developers (1 visitor)
 - /insights/how-to-license-patents-step-by-step (1 visitor)
 - /insights/how-does-ip-make-money (1 visitor)
 - /insights/patsnap-vs-derwent-vs-orbit-comparison (1 visitor)
 - /insights/patent-litigation-funding-startup-guide-2026 (1 visitor)
 - /insights/4-types-of-intellectual-property (1 visitor)
 - /insights/what-is-a-chief-ip-officer (1 visitor)
+- /insights/patent-data-visualization-compared (1 visitor)
 
 **C. Searches Google already shows us for (last 28 days)**
 
-- 2026 dataset template software licensing recurring income market opportunity (551 impressions, position 4.6)
-- best exit strategy for startups (130 impressions, position 13.0)
+- 2026 dataset template software licensing recurring income market opportunity (496 impressions, position 4.5)
+- best exit strategy for startups (184 impressions, position 11.4)
 - alternative to plative (94 impressions, position 24.4)
-- ai startup valuation (78 impressions, position 4.9)
-- compare chemical patent search tools for substance extraction and speed (72 impressions, position 8.3)
-- ai company valuation (50 impressions, position 7.2)
-- 409a valuation price (44 impressions, position 21.3)
-- ai startup valuations 2026 (43 impressions, position 6.4)
+- ai startup valuation (78 impressions, position 4.5)
+- derwent data feeds (76 impressions, position 7.7)
+- compare chemical patent search tools for substance extraction and speed (73 impressions, position 8.3)
+- ai company valuation (52 impressions, position 7.5)
+- 409a valuation price (48 impressions, position 21.2)
+- ai startup valuations 2026 (45 impressions, position 6.2)
+- ai patent analytics (40 impressions, position 22.6)
 - ai impact on startup valuations (39 impressions, position 6.9)
-- ai patent analytics (37 impressions, position 22.5)
-- ai training for small businesses (36 impressions, position 26.4)
+- ai training for small businesses (38 impressions, position 26.5)
+- accounting software implementation firm (36 impressions, position 28.2)
+- average startup runway before series a (36 impressions, position 6.2)
 - best novelty search tools (36 impressions, position 20.8)
-- accounting software implementation firm (35 impressions, position 28.5)
-- average startup runway before series a (35 impressions, position 6.1)
+- cross-border ip contracting in southern cone (30 impressions, position 14.0)
 - airbnb automated (29 impressions, position 16.7)
 - carta 409a valuation cost (29 impressions, position 15.4)
 - billion dollar build terms conditions ip ownership participants (27 impressions, position 7.4)
-- ai valuation multiples (26 impressions, position 27.3)
-- cross-border ip contracting in southern cone (26 impressions, position 14.8)
-- commercial data assets (24 impressions, position 12.2)
+- commercial data assets (25 impressions, position 11.7)
 
 **D. Questions typed into Google**
 
