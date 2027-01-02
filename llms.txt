@@ -760,5 +760,6 @@ Beyond Elevation publishes straight talking pieces on finance, AI operations, IP
 - [Who should own AI in a mid size company? 6 options compared](https://beyondelevation.com/insights/who-should-own-ai-in-a-mid-size-company) — /insights/md/who-should-own-ai-in-a-mid-size-company.md
 - [How to Build an Annual Budget After Raising Series A](https://beyondelevation.com/insights/how-to-build-annual-budget-after-series-a) — /insights/md/how-to-build-annual-budget-after-series-a.md
 - [Anthropic revenue multiple: 56x sales, and what it means for your company](https://beyondelevation.com/insights/anthropic-revenue-multiple) — /insights/md/anthropic-revenue-multiple.md
+- [How to Calculate EBITDA from Your Income Statement: The Five-Line Walk](https://beyondelevation.com/insights/how-to-calculate-ebitda-from-income-statement) — /insights/md/how-to-calculate-ebitda-from-income-statement.md
 
 > Full blog content available at /llms-full.txt

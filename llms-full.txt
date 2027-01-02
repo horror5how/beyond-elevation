@@ -13799,3 +13799,34 @@ Typical Series A round (our sum, below)about 21x$107 million
 Established AI compani
 
 ---
+
+## How to Calculate EBITDA from Your Income Statement: The Five-Line Walk
+
+URL: https://beyondelevation.com/insights/how-to-calculate-ebitda-from-income-statement
+
+EBITDA equals net income plus interest, tax, depreciation and amortisation. For a £7 million revenue tech company, that sum typically lands between £700,000 and £1.4 million, a 10 to 20 percent margin. Here is the line-by-line calculation you can run on your own income statement in five minutes.
+
+[Hayat Amin](https://meethayat.com), who has walked through this calculation on more than 40 income statements as a fractional CFO, calls it the Five-Line EBITDA Walk. Most tech founders get four lines right and one wrong: amortisation of capitalised development costs. That single line can move your EBITDA by £100,000 to £300,000 at this revenue band.
+
+## In short
+
+- EBITDA adds four items back to net income: interest, tax, depreciation and amortisation.
+
+- For a £7 million SaaS company, the worked sum gives about £950,000, a 13.6 percent margin.
+
+- The line most tech companies miss is amortisation of capitalised development costs.
+
+## What are the five lines when you calculate EBITDA from an income statement?
+
+Start from net income at the bottom of the income statement and add back the four items the market strips out when comparing operating performance. Here is the sum for a £7 million annual revenue SaaS company.
+
+LineAmountWhere to find it
+
+Net income£496,000Bottom of the income statement
++ Interest expense£80,000Below operating income
++ Income tax£124,000Below operating income
++ Depreciation£60,000Cash flow statement or notes
++ Amortisation£190,000Cash flow statement or notes
+*
+
+---
