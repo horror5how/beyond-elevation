@@ -13770,3 +13770,32 @@ FunctionPercent of revenueWhat it covers
 R&D and engineering25%Product, engineering salaries,
 
 ---
+
+## Anthropic revenue multiple: 56x sales, and what it means for your company
+
+URL: https://beyondelevation.com/insights/anthropic-revenue-multiple
+
+Anthropic's revenue multiple was about 56x at the 31 December 2026 close: a $1.98 trillion market value over $35.28 billion of sales in the last twelve months. On its October run rate, the same price is about 24x. Private AI companies sold whole have gone for a median of 7.4x.
+
+This is for the founder or CEO who raised a Series A or B and wants to quote Anthropic in the next investor meeting. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he has sat on the seller's side of this sum.
+
+## In short
+
+- Anthropic (ticker ANT) closed 2026 at $144.70 a share, up 74% on its $83 listing price of 18 November.
+
+- One share price gives three multiples, 56x, 29x or 24x, depending on which revenue you divide by.
+
+- At $5 million of revenue, 56x says your company is worth $280.5 million. The median for a whole-company sale says $37 million.
+
+## What would Anthropic's multiple mean for my company?
+
+Very little as a price. Use it to see how far a headline sits from the deals companies your size sign. Here is $5 million of yearly revenue at each multiple.
+
+YardstickMultipleValue at $5 million of revenue
+
+Private AI company sold whole, 2015 to 2025 (Aventis, 22 deals)7.4x$37.0 million
+AI company acquisitions (Finro, 156 deals reviewed)13.1x$65.5 million
+Typical Series A round (our sum, below)about 21x$107 million
+Well-known AI companies, mostly funding r
+
+---
