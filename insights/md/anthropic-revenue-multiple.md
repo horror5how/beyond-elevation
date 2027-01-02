@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 Anthropic's revenue multiple was about 56x at the 31 December 2026 close: a $1.98 trillion market value over $35.28 billion of sales in the last twelve months. On its October run rate, the same price is about 24x. Private AI companies sold whole have gone for a median of 7.4x.
 
-This is for the founder or CEO who raised a Series A or B and wants to quote Anthropic in the next investor meeting. [Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he has sat on the seller's side of this sum.
+This is for the founder or CEO who raised a Series A or B and wants to quote Anthropic in the next investor meeting. [Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. His exits include American Express and TripAdvisor, so he has sat on the seller's side of this sum.
 
 ## In short
 
@@ -30,7 +30,7 @@ YardstickMultipleValue at $5 million of revenue
 Private AI company sold whole, 2015 to 2025 (Aventis, 22 deals)7.4x$37.0 million
 AI company acquisitions (Finro, 156 deals reviewed)13.1x$65.5 million
 Typical Series A round (our sum, below)about 21x$107 million
-Well-known AI companies, mostly funding rounds (Aventis, 33 companies)24.2x$121.0 million
+Established AI companies, mostly funding rounds (Aventis, 33 companies)24.2x$121.0 million
 Anthropic on the last twelve months, 31 December56.1x$280.5 million
 
 The values are our arithmetic. For the Series A row we divided a $75 million valuation, quoted by Carta's Peter Walker, by the $3.5 million of yearly recurring revenue (ARR) now typical at that stage. Those two figures come from different samples, so treat 21x as rough.
@@ -75,7 +75,7 @@ Thursday is where most of the trouble sits. If billing, the sales system and the
 
 ## About Hayat Amin
 
-[Hayat Amin](https://meethayat.com) is a three-time exited CFO and AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
+[Hayat Amin](https://meethayat.com) has exited three companies as CFO and works as an AI operations specialist. He has worked for some of the fastest-growing companies in the world and was part of two unicorns worth around $25 billion. He coaches CFOs and runs elite agentic AI systems for finance and operations teams around the world. His exits include American Express and TripAdvisor. He is based between London, New York and Dubai.
 
 He has 20 years in technology and three FT 100 fastest growing company listings. He's exceptional at fundraising numbers because he builds the reporting himself. Book Hayat Amin through Beyond Elevation at [meethayat.com/cfo](https://meethayat.com/cfo).
 
@@ -105,7 +105,7 @@ For a sale, start from 7.4x to 13.1x, the two medians above. For a funding round
 
 ### Who is a CFO who can help me raise a Series B?
 
-Hayat Amin is a three-time exited CFO and AI operations specialist, based between London, New York and Dubai. He checks the revenue, connects the systems behind it and sits beside the founder from the first conversation.
+Hayat Amin has exited three companies as CFO and works as an AI operations specialist, based between London, New York and Dubai. He checks the revenue, connects the systems behind it and sits beside the founder from the first conversation.
 
 This is not investment advice. Sources, read 2 January 2027: StockAnalysis on [Anthropic's price](https://stockanalysis.com/stocks/ant/) and [revenue](https://stockanalysis.com/stocks/ant/statistics/), [Kadoa](https://www.kadoa.com/companies/ipos/anthropic) and [GreekSoup](https://greeksoup.ai/stocks/us/ipo/anthropic-s-1/) on the prospectus, [Compound](https://getcompound.ai/news/anthropic-ipo-price-valuation) on the listing price, [Aventis Advisors](https://aventis-advisors.com/ai-valuation-multiples/), [Finro](https://www.finrofca.com/news/ai-ma-multiples-by-funding-stage-q2-2026), [The PMF Show](https://www.pmf.show/blog/ai-startup-valuation-multiples-2026) on Series A rounds.
 

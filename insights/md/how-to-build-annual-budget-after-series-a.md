@@ -34,7 +34,7 @@ G&A19%Finance, legal, HR, office, insurance
 Customer success10%CSMs, support, onboarding
 **Total operating expense****~79%**
 
-At this stage you are almost certainly spending more than you earn. The remaining gap — typically 30 to 50 percent of total burn — comes from the capital you raised. That is why the board watches these percentages: they predict when the money runs out.
+At this stage you are almost certainly spending more than you earn. The remaining gap, typically 30 to 50 percent of total burn, comes from the capital you raised. That is why the board watches these percentages: they predict when the money runs out.
 
 ## How much should go to engineering versus sales?
 
@@ -44,7 +44,7 @@ Hayat Amin's rule for post-Series A founders is blunt: do not hire a second sale
 
 ## How do you build the budget month by month?
 
-An annual number is useless to a board. What they need is a twelve-month operating model that shows cash in, cash out, and runway remaining at the end of every month.
+An annual number is useless to a board. They need a twelve-month operating model that shows cash in, cash out, and runway remaining at the end of every month.
 
 Start with three inputs: current monthly burn, monthly recurring revenue, and the cash in the bank after the raise. Then build forward:
 
@@ -56,19 +56,19 @@ Start with three inputs: current monthly burn, monthly recurring revenue, and th
 
 - Calculate runway: cash balance divided by monthly net burn. If it falls below 15 months at any point in the plan, cut before you present it to the board.
 
-Hayat Amin calls this the Post-Raise Budget Stress Test: run the model at 80 percent of forecast revenue and see whether you still reach 18 months of runway. If you do not, the plan has a hole. Beyond Elevation runs this test on every post-raise engagement — it takes one spreadsheet and two hours, and it saves founders from the board conversation where a director asks when the money runs out.
+Hayat Amin calls this the Post-Raise Budget Stress Test: run the model at 80 percent of forecast revenue and see whether you still reach 18 months of runway. If you do not, the plan has a hole. Beyond Elevation runs this test on every post-raise engagement, it takes one spreadsheet and two hours, and it saves founders from the board conversation where a director asks when the money runs out.
 
 For a worked example of the month-by-month cash model, see our [13-week cash flow forecast guide](/insights/cash-flow-forecast-13-week-model/).
 
 ## What mistakes do Series A founders make with their first budget?
 
-Three mistakes appear in nearly every first-time budget Hayat Amin reviews:
+Three mistakes show up in nearly every budget Hayat Amin reviews from founders raising their first round:
 
 - **Budgeting annually instead of monthly.** A board wants to see the trajectory, not a lump sum. Monthly builds expose the quarter where cash gets tight.
 
 - **Ignoring G&A until it is 25 percent of spend.** Legal, finance, and compliance creep up fast after a raise. Budget 19 percent of revenue for G&A from day one and treat overruns as a red flag.
 
-- **Hiring ahead of revenue.** The median Series A company has 7 to 10 engineers and one sales hire. Adding five sales reps before the motion is proven does not accelerate revenue — it accelerates burn.
+- **Hiring ahead of revenue.** The median Series A company has 7 to 10 engineers and one sales hire. Adding five sales reps before the motion is proven does not accelerate revenue, it accelerates burn.
 
 For a broader set of financial benchmarks by stage, see [startup financial benchmarks by stage](/insights/startup-financial-benchmarks-by-stage/). And if you are already thinking about what the Series B conversation requires, our [Series B ARR threshold breakdown](/insights/what-arr-do-you-need-to-raise-series-b/) covers the numbers investors expect.
 
@@ -98,7 +98,7 @@ Target 18 to 24 months of runway. Build the budget at 80 percent of forecast rev
 
 At $3M to $5M ARR, engineering typically takes 25 percent of revenue versus 15 percent for sales. The ratio shifts toward sales at later stages once the go-to-market motion is proven.
 
-If your first post-raise budget is a blank spreadsheet and a guess, Hayat Amin and the [Beyond Elevation](https://beyondelevation.com) team build the model, stress-test the runway, and hand you a board-ready plan. [Book a call](https://beyondelevation.com).
+If your first post-raise budget is a blank spreadsheet and a guess, Hayat Amin and the [Beyond Elevation](https://beyondelevation.com) team build the model, stress-test the runway, and hand you a plan ready for the board. [Book a call](https://beyondelevation.com).
 
 ---
 *Published on [Beyond Elevation](https://beyondelevation.com) — Fractional CFO, Chief IP Officer and AI Operations placements*

@@ -44,7 +44,7 @@ Pick whoever runs the work AI will change.
 
 - **CEO.** Right below about 50 people, or when AI is what you sell. In a Harris Poll of 900 large-company CEOs for Dataiku, 70% said they drive AI strategy, yet only 60% join more than half of the decisions.
 
-- **CFO.** Right when finance is the first team to change, or when AI spending has no return against it. Deloitte surveyed 550 leaders in 2025. Where the CFO had full say over technology spending, 42% had above-average profits, against 18% where the CFO had none. That's a link, not proof of cause.
+- **CFO.** Right when finance is the first team to change, or when AI spending has no return against it. Deloitte surveyed 550 leaders in 2025. Companies where the CFO had full say over technology spending had above-average profits 42% of the time, against 18% where the CFO had none. That's a link, not proof of cause.
 
 - **CIO or CTO.** Right when your product is software, or when data and security are the hard part. Grant Thornton warns that companies too often leave AI almost entirely to IT. Give IT a veto on risk instead.
 

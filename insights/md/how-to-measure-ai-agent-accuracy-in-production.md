@@ -11,7 +11,7 @@ site: Beyond Elevation
 
 The override rate, the share of AI agent decisions a human reviewer reverses, is the single number that tells you whether your agent belongs in production. Gartner found that 20 to 40 percent of enterprise AI workflow outputs still need human override or supplemental action. A well-tuned agent sits below 15 percent.
 
-Hayat Amin says most companies skip this measurement entirely. They launch an agent, watch it run for a week, and call it ready for production because nothing broke. That isn't measurement, it's hope. At [Beyond Elevation](https://beyondelevation.com), the first question in any AI operations audit is: what is your override rate by workflow?
+Hayat Amin says most companies skip this measurement. They launch an agent, watch it run for a week, and call it ready for production because nothing broke. That's hope, not measurement. At [Beyond Elevation](https://beyondelevation.com), the first question in any AI operations audit is: what is your override rate by workflow?
 
 ## In short
 
@@ -65,7 +65,7 @@ Override rate alone isn't enough. Pair it with three companion metrics to get th
 
 **Time to override:** how long humans take to reverse a decision. If overrides cluster at the end of the week, reviewers are batching instead of catching errors in real time.
 
-Beyond Elevation runs all four metrics on a single dashboard for every AI operations engagement. Hayat Amin reminds founders that the point isn't perfect accuracy. The point is knowing exactly where your agent fails so you can fix it before the board asks.
+Beyond Elevation runs all four metrics on a single dashboard for every AI operations engagement. Hayat Amin tells founders to aim for knowing exactly where the agent fails and fixing it before the board asks, rather than chasing perfect accuracy.
 
 
 
