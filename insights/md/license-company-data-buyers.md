@@ -1,7 +1,7 @@
 ---
 title: "Who Actually Buys Company Data, and What They Pay"
 slug: license-company-data-buyers
-date: 2026-09-17
+date: 2027-01-02
 url: https://beyondelevation.com/insights/license-company-data-buyers
 author: Hayat Amin
 site: Beyond Elevation
@@ -9,9 +9,9 @@ site: Beyond Elevation
 
 # Who Actually Buys Company Data, and What They Pay
 
-Six categories of buyers actively purchase company data in 2026: private equity firms running market diligence, AI companies acquiring training sets, data aggregators building commercial indices, hedge funds seeking alternative alpha, consultancies packaging vertical benchmarks, and corporate development teams mapping acquisition targets. Prices range from £5,000 for aggregated benchmark reports to seven-figure annual licences for proprietary data delivered as it happens.
+Six categories of buyers actively purchase company data in 2027: private equity firms running market diligence, AI companies acquiring training sets, data aggregators building commercial indices, hedge funds seeking alternative alpha, consultancies packaging vertical benchmarks, and corporate development teams mapping acquisition targets. Prices range from £5,000 for aggregated benchmark reports to seven-figure annual licences for proprietary data delivered as it happens.
 
-Most founders never discover these buyers exist. According to Grand View Research, the global data monetisation market hit $4.2 billion in 2025 and is growing at 24% CAGR, yet fewer than 8% of mid-market companies have explored selling or licensing their operational data. Hayat Amin argues this is the single largest uncaptured revenue line in most technology businesses: "Every company with more than two years of operational data is sitting on a licensable asset. The question is not whether buyers exist. The question is whether the company knows what it owns."
+Most founders never discover these buyers exist. According to Grand View Research, the global data monetisation market reached $4.8 billion in 2026 and is growing at 24% CAGR (Grand View Research, 2026), yet fewer than 8% of mid-market companies have explored selling or licensing their operational data. Hayat Amin argues this is the single largest uncaptured revenue line in most technology businesses: "Every company with more than two years of operational data is sitting on a licensable asset. The question is not whether buyers exist. The question is whether the company knows what it owns."
 
 Beyond Elevation built the data licensing framework DGS used to turn a dormant telecom data layer into a seven-figure recurring revenue stream. The same buyer categories that closed that deal are actively purchasing data across every vertical.
 
@@ -25,7 +25,7 @@ Six distinct buyer categories purchase company data, each with different require
 
 **3. Data aggregators and index providers.** Companies such as S&P Global, MSCI, and vertical-specific aggregators purchase raw data feeds to build composite indices, benchmarks, and analytics products they sell to their own clients. Budget: £20,000, £500,000 per annual feed. They want high-frequency, machine-readable data with consistent schema and multi-year history. Volume and consistency matter more than uniqueness.
 
-**4. Hedge funds and alternative data buyers.** Quantitative and systematic hedge funds buy "alternative data", any dataset outside the traditional financial feeds, for trading edge. Satellite imagery, transaction records, web traffic data, supply chain signals and employment data all trade actively. Budget: £100,000, £1M+ per annual licence. Alternativedata.org puts the alternative data market at over $7 billion in 2025. These buyers pay premium prices for exclusivity windows and low latency.
+**4. Hedge funds and alternative data buyers.** Quantitative and systematic hedge funds buy "alternative data", any dataset outside the traditional financial feeds, for trading edge. Satellite imagery, transaction records, web traffic data, supply chain signals and employment data all trade actively. Budget: £100,000, £1M+ per annual licence. Alternativedata.org puts the alternative data market at over $8.5 billion in 2026. These buyers pay premium prices for exclusivity windows and low latency.
 
 **5. Management consultancies.** McKinsey, BCG, Bain and specialist consultancies license proprietary datasets to power client engagements. They want vertical benchmarks, operational KPIs and market sizing data that makes their analysis defensible. Budget: £15,000, £200,000 per dataset. They prefer structured formats analysts can use straight away, with clear methodology documentation.
 
@@ -69,6 +69,12 @@ Three mistakes kill data deals before they close, and all three are preventable 
 
 **Mistake 3: Failing to protect the asset before selling it.** Once you license data without proper contractual protections, the buyer can share it, resell it, or use it to compete against you. Every data licensing agreement needs usage restrictions, redistribution prohibitions, audit rights and termination clauses. Beyond Elevation structures every data licence to preserve the seller's competitive position while maximising revenue, the same framework that protected DGS's data asset through three subsequent licensing expansions.
 
+## January 2027 Update: AI Training Data Is Now the Biggest Buyer Category
+
+Grand View Research projects the AI training dataset market alone reached $3.9 billion in 2026, on track for $16.3 billion by 2033 at 22.6% CAGR. That single buyer segment now rivals the entire data monetisation market from two years ago. Enterprise data licensing, where companies sell proprietary operational data directly to AI labs under multi-year contracts, accounts for roughly half of all deal value in this segment.
+
+For founders weighing whether their data has commercial value, two recent Beyond Elevation analyses sharpen the picture. [Consumer Data Assets: What They Are Worth and How to Turn Them Into Revenue](/insights/consumer-data-assets-what-they-are-worth/) walks through the valuation method Hayat Amin uses on consumer-facing datasets, and [Dataset and Software Licensing: The $4.7 Billion Recurring Income Opportunity](/insights/dataset-software-licensing-market-2026/) breaks down the market structure for recurring data licence revenue. Both reinforce the same point: the buyer pool for proprietary company data is growing faster than most founders realise, and the pricing gap between those who license proactively and those who wait is widening every quarter.
+
 
 
 ---
@@ -87,7 +93,7 @@ Beyond Elevation places exited C-suite operators into fractional executive posit
 
 Yes, provided you own the data, it complies with privacy regulations such as GDPR and CCPA, and it does not violate any contractual obligations to customers or partners. Anonymised, aggregated operational data is almost always licensable. Personal data requires explicit consent and careful structuring. Beyond Elevation audits data rights as the first step in every monetisation engagement.
 
-### Who buys company data most aggressively in 2026?
+### Who buys company data most aggressively in 2027?
 
 AI companies and hedge funds are the most aggressive buyers. AI companies need domain-specific training data that cannot be scraped from the public web, and hedge funds pay premium prices for alternative data that gives them trading edge. Both buyer categories are growing over 20% a year and actively seeking new data sources.
 

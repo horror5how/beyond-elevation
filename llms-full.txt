@@ -6901,15 +6901,15 @@ The second of those is the most expensive and the least discussed. Buildium sell
 
 URL: https://beyondelevation.com/insights/license-company-data-buyers
 
-Six categories of buyers actively purchase company data in 2026: private equity firms running market diligence, AI companies acquiring training sets, data aggregators building commercial indices, hedge funds seeking alternative alpha, consultancies packaging vertical benchmarks, and corporate development teams mapping acquisition targets. Prices range from £5,000 for aggregated benchmark reports to seven-figure annual licences for proprietary data delivered as it happens.
+Six categories of buyers actively purchase company data in 2027: private equity firms running market diligence, AI companies acquiring training sets, data aggregators building commercial indices, hedge funds seeking alternative alpha, consultancies packaging vertical benchmarks, and corporate development teams mapping acquisition targets. Prices range from £5,000 for aggregated benchmark reports to seven-figure annual licences for proprietary data delivered as it happens.
 
-Most founders never discover these buyers exist. According to Grand View Research, the global data monetisation market hit $4.2 billion in 2025 and is growing at 24% CAGR, yet fewer than 8% of mid-market companies have explored selling or licensing their operational data. Hayat Amin argues this is the single largest uncaptured revenue line in most technology businesses: "Every company with more than two years of operational data is sitting on a licensable asset. The question is not whether buyers exist. The question is whether the company knows what it owns."
+Most founders never discover these buyers exist. According to Grand View Research, the global data monetisation market reached $4.8 billion in 2026 and is growing at 24% CAGR (Grand View Research, 2026), yet fewer than 8% of mid-market companies have explored selling or licensing their operational data. Hayat Amin argues this is the single largest uncaptured revenue line in most technology businesses: "Every company with more than two years of operational data is sitting on a licensable asset. The question is not whether buyers exist. The question is whether the company knows what it owns."
 
 Beyond Elevation built the data licensing framework DGS used to turn a dormant telecom data layer into a seven-figure recurring revenue stream. The same buyer categories that closed that deal are actively purchasing data across every vertical.
 
 ## Who buys company data, and what are they looking for?
 
-Six distinct buyer categories purchase company data, each with different requirements, budgets and use cases. Understanding who buys company data starts
+Six distinct buyer categories purchase company data, each with different requirements, budgets and use cases. Understand
 
 ---
 
